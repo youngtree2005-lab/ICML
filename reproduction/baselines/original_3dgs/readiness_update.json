@@ -1,0 +1,23 @@
+{
+  "baseline": "original_3dgs",
+  "record_type": "readiness_update",
+  "hardware_observed_utc": "2026-12-02T16:10:41.145231+00:00",
+  "gpu": {
+    "physical": 4,
+    "total_mib": 32607,
+    "used_mib": 20511,
+    "free_mib": 11600,
+    "utilization_percent": 32,
+    "system_torch_integer_add_passed": false
+  },
+  "cpu_preprocessing_tests": {
+    "fixture": "generated local inputs, no model weights or official images used",
+    "command": "python -B reproduction/scripts/test_preprocessing.py",
+    "passed": [
+      "test_frame_convention",
+      "test_range_bytes",
+      "test_range_rejection"
+    ]
+  },
+  "model_runs_completed": 0
+}
