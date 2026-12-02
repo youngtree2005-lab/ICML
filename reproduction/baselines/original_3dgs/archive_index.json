@@ -1,0 +1,57 @@
+{
+  "verified_utc": "2026-12-02T15:22:37.312947+00:00",
+  "model": {
+    "url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/datasets/pretrained/models.zip",
+    "size": 14660630999,
+    "last_modified": "Wed, 05 Jul 2023 22:10:27 GMT",
+    "central_dir_bytes": 13806,
+    "archive_members": 117,
+    "train_files": 5,
+    "train_compressed_bytes": 338480068,
+    "train_unpacked_bytes": 398327989,
+    "train_models": [
+      {
+        "path": "train/point_cloud/iteration_30000/point_cloud.ply",
+        "compressed": 219441845,
+        "size": 254575516,
+        "crc32": "85d6d4ca"
+      },
+      {
+        "path": "train/point_cloud/iteration_7000/point_cloud.ply",
+        "compressed": 116242519,
+        "size": 138698755,
+        "crc32": "cb6ed59c"
+      }
+    ],
+    "train_paths_sample": [
+      "train/cameras.json",
+      "train/cfg_args"
+    ]
+  },
+  "scene_input": {
+    "url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/datasets/input/tandt_db.zip",
+    "size": 682628995,
+    "last_modified": "Tue, 04 Jul 2023 15:05:13 GMT",
+    "central_dir_bytes": 81256,
+    "archive_members": 1072,
+    "train_files": 305,
+    "train_compressed_bytes": 184199681,
+    "train_unpacked_bytes": 219586001,
+    "train_models": [],
+    "train_paths_sample": [
+      "tandt/train/sparse/0/cameras.bin",
+      "tandt/train/sparse/0/images.bin",
+      "tandt/train/sparse/0/points3D.bin"
+    ]
+  },
+  "upstream": {
+    "sha": "54c035f7834b564019656c3e3fcc3646292f727d",
+    "truncated": false,
+    "submodules": {
+      "SIBR_viewers": "d8856f60c5384cc1975439193bb627d77d917d77",
+      "submodules/diff-gaussian-rasterization": "9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0",
+      "submodules/fused-ssim": "1272e21a282342e89537159e4bad508b19b34157",
+      "submodules/simple-knn": "86710c2d4b46680c02301765dd79e465819c8f19"
+    }
+  }
+}
