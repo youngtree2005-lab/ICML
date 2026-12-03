@@ -1,5 +1,13 @@
 # 服务器复现状态
 
+## 资源与复核入口
+
+最近的公开检出校验命令为 `python3 reproduction/reports/libero-task0-50e-20261203-b/verify_publication.py CHECKOUT libero-task0-50e-20261203-b`。训练和两组闭环使用独立的 LIBERO 环境，原生 20 初态使用物理 GPU 5，原权重复测和双目标诊断在 GPU 4 串行。用户已授权两卡灵活调度。具体设备、磁盘与资源实占见[当前实例清单](reports/libero-task0-50e-20261203-b/recovery_hardware.json)和[运行报告](reports/libero-task0-50e-20261203-b.md)。
+
+## 最终实测与下一步
+
+原始 3DGS 达到单场景 R2。LIBERO BC 在单任务达到 R3；训练 50 轮，20 个固定初态成功 16 个。 配对目标 A 2/3、B 0/3，GPU 4、5 共完成三个预算的诊断与原生评估。PIVOT。先补足两个目标的全输入控制，再检验饱和后的记忆写入。[报告](reports/libero-task0-50e-20261203-b.md)
+
 ## Gate 2 已完成的两项实验
 
 3DGS 已完成 Train 的 38 视角原分辨率评估。LIBERO BC 已完成单任务 100 次优化器更新与 CPU 权重回载。训练后闭环成功率待测。[完整报告](reports/gate2-20261203-a.md)

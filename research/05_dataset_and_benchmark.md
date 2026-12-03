@@ -1,0 +1,25 @@
+# 数据、模拟器与基准定案
+
+**最小组合选 LIBERO-Mem + LIBERO-Spatial**，共享 robosuite/MuJoCo 家族。前者提供记忆依赖、RGB-D、动作和子目标，后者提供可复查的常规成功率与官方 policy 入口。主张涉及的“已饱和后再换目标”需要在合法同一场景状态上新增成对后缀，这属于拟建协议，不能将其报作官方 LIBERO-Mem 成绩。RLBench 作为第二模拟器检验几何载体；待首组证据通过再投入。核查日期 2026-12-02。[LIBERO-Mem 数据卡](https://huggingface.co/datasets/libero-mem/LIBERO-Mem) · [LIBERO 官方仓库](https://github.com/Lifelong-Robot-Learning/LIBERO) · [ReuseMem 附录](https://arxiv.org/html/2611.21115v2)
+
+| 资源 | 规模、任务和示范 | 可用数据／Gaussian 预处理 | 授权、获取、存储与用途 |
+|---|---|---|---|
+| LIBERO-Spatial / Object / Goal / Long | 常用评测四套各 10 项，共 40 项。原基准另按 Spatial、Object、Goal、LIBERO-100 统计，共 130 项；LIBERO-100 拆为 90+10，Long 对应后 10 项。公开人类操作示范，常用十任务套每任务 50 条 | 语言、动作、关节/夹爪，固定及腕部 RGB。官方环境默认 `camera_depths=False`；计划以原状态/动作回放，启用 depth，从 MuJoCo 同步导出 K、世界外参，再生成点/Gaussian | 官方仓库标代码 MIT、数据 CC BY 4.0；作者链接的 HF 数据卡标 Apache-2.0，保留冲突。公共访问；HF 整库显示 100 GB，可选单套。Spatial 主常规控制，Object/Goal 测分布转移，Long 测任务链。[仓库](https://github.com/Lifelong-Robot-Learning/LIBERO) · [环境配置](https://github.com/Lifelong-Robot-Learning/LIBERO/blob/master/libero/libero/envs/env_wrapper.py) · [数据卡](https://huggingface.co/datasets/yifengzhu-hf/LIBERO-datasets) |
+| LIBERO-Mem | 10 项、1,200 条；记忆关于物体运动、顺序、关系、遮挡；原文提供短/长时序、子目标。每任务 100 条训练、20 条验证 | HDF5 双相机 256² RGB、depth、seg、动作及本体；卡列出的字段未确认逐帧外参，腕相机必须回放提取。object id、success、子目标文本和 mask 仅用于评估/训练标签，不给普通 policy | 公开，代码 MIT；仓库数据标 CC BY 4.0，HF 卡标 MIT。处理版整库 HF 显示 211 GB，Raw 另列，不能相加当最低需求。本机约93 GiB，仅取最小任务文件。[项目](https://libero-mem.github.io/) · [卡与字段](https://huggingface.co/datasets/libero-mem/LIBERO-Mem) · [许可及回放说明](https://github.com/libero-mem/libero-mem) |
+| RLBench | 原论文 100 个手工任务，可自动生成任意数量动作示范，有自然语言描述；ManiGaussian 的子集为10任务 | 多 RGB-D、mask、point cloud 配置、相机参数、低维机器人/夹爪；统一 action mode 并记录相机轴、近远平面。生成一个分辨率/视角子集即可，有长任务 | 公开代码/生成器，附自定义研究许可，CoppeliaSim 另有条款；无统一静态全包大小。以2视角128²、200帧、200条、每像素5字节约6.1 GiB 原始 RGB-D 估算，额外状态另计。排第二模拟器。[论文](https://arxiv.org/abs/1909.12271) · [观测定义](https://github.com/stepjam/RLBench/blob/master/rlbench/observation_config.py) · [许可](https://github.com/stepjam/RLBench/blob/master/LICENSE) |
+| CALVIN | 4 环境、34 项语言技能；常用连续五指令。共享 play 数据与语言标注 | static/腕相机 RGB 和 depth、机器人/场景状态、相对或绝对 7D action；相机参数由环境/配置恢复，逐帧校验腕外参。跨布局用 ABC→D，ABCD→D 不等同未见 D | 公开仓库 MIT；数据使用应保留下载页和资产各自条款，未单核统一权利。D→D 166 GB，ABC→D 517 GB，ABCD→D 656 GB，debug 1.3 GB。CALVIN-MAX 另定义中途改变协议。[原文](https://arxiv.org/abs/2112.03227) · [官方数据说明](https://github.com/mees/calvin/blob/main/dataset/README.md) · [CALVIN-MAX](https://arxiv.org/abs/2611.31868) |
+| ManiSkill 3 | 官方论文涵盖12个领域，环境 ID 数会随版本变化，须按锁定 release 的任务注册表计数；有任务特定示范，部分为长序列。语言指令取决于任务 | 可选 RGB+depth/pointcloud、本体、动作、sensor_param（K/T）。默认演示常只存环境状态，需 replay 生成同步图像。深度毫米，须转米 | 公开，代码 Apache-2.0；不同资产/演示按其来源；不存在一个适用所有任务的下载体积。用上行像素公式估本地生成量。用于可控扰动，不作为最低依赖。[论文](https://arxiv.org/abs/2410.00425) · [观测](https://maniskill.readthedocs.io/en/latest/user_guide/concepts/observation.html) · [演示/回放](https://maniskill.readthedocs.io/en/latest/user_guide/datasets/demos.html) |
+| ScanNet | 超过1,500次室内扫描、约250万视图；无操纵任务/机器人示范、动作、本体或逐任务操作指令 | RGB-D、标定/轨迹、重建与实例标注；去无效深度、按姿态取关键帧。可建静态 3DGS，ScanNet++ 须另查授权 | 代码 MIT，数据需用机构邮箱提交签署的 ScanNet Terms。未申请、未下载；本地子集按帧推算，原始发布页此处不填未经核实的全库 GB。仅几何/语义检查。[官方说明与协议入口](https://github.com/ScanNet/ScanNet) |
+| Replica | 18 个高保真室内场景，原始分发为 mesh/纹理/语义；无机器人任务、动作示范或指令 | 由渲染器自定轨迹产生 RGB-D/K/T；事先固定渲染路径，区别原始 Replica 与别人预渲染的 SLAM 子集 | Replica Dataset Research Terms；官方仓提供下载脚本，文件主机可达性未实测。所选轨迹渲染量按分辨率和帧数计算。可复核 GaussLite 建图，不能度量操作成功。[原文](https://arxiv.org/abs/1906.05797) · [仓库与许可](https://github.com/facebookresearch/Replica-Dataset) |
+| 3D-OVS | 10 个实拍场景、每个20–30张 4032×3024 图像、文本类别及测试视图 mask；无操作任务、动作或机器人示范 | RGB+`poses_bounds.npy`（COLMAP）；无已核实传感器深度。可用相机/稀疏 SfM 初始化，测开放词汇分割 | 作者 Drive 公开入口；代码 MIT，未核实对数据的独立再分发授权。300 张纯解码 RGB 上界约10.2 GiB，压缩下载量与 mask/特征另计。仅语义 sanity。[论文附录 A.4](https://arxiv.org/html/2305.14093) · [目录与数据入口](https://github.com/Kunhao-Liu/3D-OVS) |
+
+ManiSkill 3.0.1 文档仅桌面双指夹爪一类就列出 21 个环境 ID，表内逐项标出哪些有示范，适合从中挑可重放的任务。Replica v1.0 官方发布列有 17 个压缩分片，按页面四舍五入后的显示值合计约 31.5 GB；解包和渲染需另留空间。以 ScanNet 子集为例，若选 1,000 帧 640×480 RGB 加 uint16 深度，每条轨迹解码后约 1.43 GiB，再加姿态和标签。[ManiSkill 官方任务表](https://maniskill.readthedocs.io/en/latest/tasks/table_top_gripper/index.html) · [Replica 官方发布分片](https://github.com/facebookresearch/Replica-Dataset/releases/expanded_assets/v1.0) · [ScanNet 文件说明](https://github.com/ScanNet/ScanNet)
+
+## 对齐试验与样本划分
+
+1. 在独立派生协议中选用两个可在同一合法状态启动的后缀，例如记住遮挡前的两个容器位置，再分别按指令取回。每个前缀先检查两种目标均可达、当前图像和动作前史相同，随机化指令揭示时刻；对照普通已知任务、晚提示但无需记忆、确需记忆三种情形。不要把机械复制原演示的错误动作作为新目标标签。[ReuseMem 附录 A](https://arxiv.org/html/2611.21115v2) · [LIBERO-Mem 基准](https://libero-mem.github.io/)
+2. 明确三种 split。相同前缀和其所有分支只能在一个 split；训练/验证/测试分开布局 seed、物体实例与语言模板。单独留出关系组合/任务 ID、整布局、改写指令。机器人初始状态、相机和控制频率保持配对，测试目标不可从任务文件名、轨迹长度、动作模板和物体槽编号猜出。
+3. 以已知静止点的重投影验证 K、T、深度尺度和图像方向；腕相机随步更新，RGB/深度、动作/执行结果相差一帧也会制造伪收益。建议门槛为中位重投影误差 ≤2 px，轨迹中存储/恢复状态后，固定动作短回放逐步核对。记录回放失败数量和原因，不能只留下成功的分叉。该门槛是本项目提议。
+4. 历史库只用当前/过去帧；严格 causal 的静态 GS 用每个采集前缀拟合/冻结，决不能先用整条轨迹、未来相机或后缀画面重建。成对干预可用模拟器特权状态恢复相同前缀；策略从公开的观测通道读入。
+
+存储估算公式（本项目计算）为 `episodes × steps × cameras × H × W × (3 RGB bytes + depth bytes)`。两相机 128²、200步、200条，uint16 深度为 6.10 GiB；256² 会变为 24.4 GiB，float32 深度或多视角进一步扩大。相机参数和小状态开销另记，Gaussian cache、评估视频和多份 checkpoint 单列。许可冲突须在任何再分发前向数据发布者核定；本次仅核公开材料。

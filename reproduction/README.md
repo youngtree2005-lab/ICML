@@ -1,5 +1,9 @@
 # ICML 2027 baseline reproduction records
 
+## 单任务训练和同前缀试验
+
+原始 3DGS 达到单场景 R2。LIBERO BC 在单任务达到 R3；训练 50 轮，20 个固定初态成功 16 个。 [结果、轨迹与预算](reports/libero-task0-50e-20261203-b.md)
+
 ## Gate 1 results
 
 Both native smoke tests completed on 3 December 2026. Each baseline has its own run folder containing version locks, configuration, logs, raw numeric records and a SHA-256 manifest.

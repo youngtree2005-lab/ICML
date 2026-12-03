@@ -1,5 +1,9 @@
 # Gate 1 双基线小试
 
+## 烟测后的完整子集复现
+
+官方 Train 留出视角和 LIBERO 单任务固定初态已完成。配对实验的相机校验、真实字节与新视角烟测均有记录。[阶段报告](reports/libero-task0-50e-20261203-b.md)
+
 运行编号 `gate1-20261203-a`。使用两套独立 Python 3.10.16 环境，均为 PyTorch 2.7.1+cu128。3DGS 仅使用物理 GPU 4，LIBERO BC 的策略仅使用物理 GPU 5。两张卡均为 RTX 5090。[3DGS 逐视角记录](baselines/original_3dgs/runs/gate1-20261203-a/results/subset-1/metrics.json) · [LPIPS 记录](baselines/original_3dgs/runs/gate1-20261203-a/results/lpips.json) · [LIBERO 逐回合记录](baselines/libero_bc/runs/gate1-20261203-a/summary.json) · [逐动作日志示例](baselines/libero_bc/runs/gate1-20261203-a/results/subset-1/init_0/steps.jsonl)
 
 | 验收 | 原始 3DGS | LIBERO BC-Transformer |

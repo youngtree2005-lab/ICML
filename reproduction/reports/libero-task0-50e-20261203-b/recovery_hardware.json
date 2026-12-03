@@ -1,0 +1,38 @@
+{
+  "utc": "2026-12-03T15:27:45.026752+00:00",
+  "physical_allowed_devices": [
+    "4, NVIDIA GeForce RTX 5090, 580.95.05, 32607",
+    "5, NVIDIA GeForce RTX 5090, 580.95.05, 32607"
+  ],
+  "runtime": {
+    "physical_gpu": 5,
+    "cuda_uuid_matches": true,
+    "visible_devices": 1,
+    "name": "NVIDIA GeForce RTX 5090",
+    "capability": [
+      12,
+      0
+    ],
+    "driver": "580.95.05",
+    "python": "3.10.16",
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "cuda_runtime": "12.8",
+    "integer_sum": 36,
+    "imports": [
+      "h5py",
+      "mujoco",
+      "transformers"
+    ]
+  },
+  "packages_in_libero_lock": 115,
+  "cpu_affinity_cores": 128,
+  "cpu_model": "INTEL(R) XEON(R) GOLD 6530",
+  "kernel_release": "5.14.0-284.25.1.el9_2.x86_64",
+  "linux_distribution": "Ubuntu 20.04.6 LTS",
+  "node_local_filesystem_free_bytes": 5124756045824,
+  "shared_filesystem_filesystem_free_bytes": 149052972720128,
+  "project_node_local_disk_allocated_bytes": 15127367680,
+  "project_shared_run_disk_allocated_bytes_at_inventory": 272900096,
+  "shared_personal_storage_planning_limit_bytes": 1073741824
+}

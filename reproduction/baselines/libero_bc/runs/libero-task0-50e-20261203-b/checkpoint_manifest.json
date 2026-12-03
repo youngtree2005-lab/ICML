@@ -1,0 +1,8 @@
+{
+  "filename": "multitask_model_ep50.pth",
+  "bytes": 21640542,
+  "sha256": "6647d4da784387e03f1c1480e534db65fe05a8389a587d1c9e096263803546e4",
+  "server_path_relative_to_run_archive": "private/libero_bc/multitask_model_ep50.pth",
+  "epoch": 50,
+  "model_initialization": "fresh native seed 100"
+}

@@ -1,0 +1,15 @@
+{
+  "checkpoint_sha256": "6647d4da784387e03f1c1480e534db65fe05a8389a587d1c9e096263803546e4",
+  "physical_gpu": 4,
+  "goals": {
+    "A": [
+      0,
+      2
+    ],
+    "B": []
+  },
+  "n_prefixes": 3,
+  "trials": 6,
+  "closed_loop_representation_gate_passed": false,
+  "probe_rows": 108
+}

@@ -1,0 +1,28 @@
+--- pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl
++++ alternate_target.bddl
+@@ -1,6 +1,6 @@
+ (define (problem LIBERO_Tabletop_Manipulation)
+   (:domain robosuite)
+-  (:language Pick the akita black bowl between the plate and the ramekin and place it on the plate)
++  (:language Pick the akita black bowl next to the ramekin and place it on the plate)
+     (:regions
+       (plate_region
+           (:target main_table)
+@@ -114,7 +114,7 @@
+   )
+ 
+   (:obj_of_interest
+-    akita_black_bowl_1
++    akita_black_bowl_2
+     plate_1
+   )
+ 
+@@ -129,7 +129,7 @@
+   )
+ 
+   (:goal
+-    (And (On akita_black_bowl_1 plate_1))
++    (And (On akita_black_bowl_2 plate_1))
+   )
+ 
+ )

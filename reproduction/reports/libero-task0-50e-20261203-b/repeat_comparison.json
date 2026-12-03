@@ -1,0 +1,61 @@
+{
+  "first_run": "libero-task0-50e-20261203-a",
+  "repeat_run": "libero-task0-50e-20261203-b",
+  "first_checkpoint_sha256": "1c6507c43a01e1c7251de60c2ee3e739988a49f3f0f1959406e8ee1cf7ace551",
+  "repeat_checkpoint_sha256": "6647d4da784387e03f1c1480e534db65fe05a8389a587d1c9e096263803546e4",
+  "state_dict_tensors_compared": 213,
+  "tensor_differences": [],
+  "changed_checkpoint_config_fields": [
+    "experiment_dir"
+  ],
+  "checkpoint_payload_keys": [
+    "cfg",
+    "previous_masks",
+    "state_dict"
+  ],
+  "all_parameters_and_buffers_bitwise_equal": true,
+  "initial_camera_files_byte_identical": 40,
+  "initial_camera_files_different": [],
+  "geometry_and_reference_files_byte_identical": 45,
+  "geometry_and_reference_files_different": [],
+  "serialized_geometry_banks_byte_identical": 27,
+  "original_native_successes": 16,
+  "repeat_native_successes": 16,
+  "original_native_steps": 3790,
+  "repeat_native_steps": 3790,
+  "original_horizon_indices": [
+    7,
+    8,
+    13,
+    18
+  ],
+  "repeat_horizon_indices": [
+    7,
+    8,
+    13,
+    18
+  ],
+  "original_goal_successes": {
+    "A": [
+      0,
+      2
+    ],
+    "B": []
+  },
+  "repeat_goal_successes": {
+    "A": [
+      0,
+      2
+    ],
+    "B": []
+  },
+  "original_paired_steps": 2573,
+  "repeat_paired_steps": 2573,
+  "initial_run_raw_updates_and_action_traces": "unavailable after instance change",
+  "repeat_run_raw_updates_and_action_traces": "complete on the server shared filesystem",
+  "retained_checkpoint_vs_retrained_native_action_digests_equal": 20,
+  "retained_checkpoint_vs_retrained_native_action_digests_compared": 20,
+  "retained_checkpoint_vs_retrained_different_action_init_indices": [],
+  "independent_native_trial_count": 20,
+  "independent_paired_prefix_count": 3
+}

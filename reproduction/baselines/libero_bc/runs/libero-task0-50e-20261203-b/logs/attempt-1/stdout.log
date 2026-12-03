@@ -1,0 +1,166 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python ${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/thop/profile.py:12: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if LooseVersion(torch.__version__) < LooseVersion("1.0.0"):
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/hydra/core/utils.py:212: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/hydra/core/utils.py:218: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/hydra/core/utils.py:230: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/hydra/_internal/config_loader_impl.py:280: FutureWarning: Implicit conversion from Version to str at 'hydra.runtime.version_base' during assignment is deprecated; pass the declared type or use OmegaConf.update() for an existing path.
+  cfg.hydra.runtime.version_base = version.getbase()
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: rgb with keys: ['agentview_rgb', 'eye_in_hand_rgb']
+using obs modality: depth with keys: []
+using obs modality: low_dim with keys: ['joint_states', 'gripper_states']
+SequenceDataset: loading dataset into memory...
+
+  0%|          | 0/50 [00:00<?, ?it/s]
+100%|██████████| 50/50 [00:00<00:00, 2186.63it/s]
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/torch/functional.py:554: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4314.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/robomimic/utils/dataset.py:516: DeprecationWarning: `np.bool` is a deprecated alias for the builtin `bool`. To silence this warning, use `bool` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.bool_` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  pad_mask = pad_mask[:, None].astype(np.bool)
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/robomimic/utils/dataset.py:516: DeprecationWarning: `np.bool` is a deprecated alias for the builtin `bool`. To silence this warning, use `bool` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.bool_` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  pad_mask = pad_mask[:, None].astype(np.bool)
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/robomimic/utils/dataset.py:516: DeprecationWarning: `np.bool` is a deprecated alias for the builtin `bool`. To silence this warning, use `bool` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.bool_` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  pad_mask = pad_mask[:, None].astype(np.bool)
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/robomimic/utils/dataset.py:516: DeprecationWarning: `np.bool` is a deprecated alias for the builtin `bool`. To silence this warning, use `bool` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.bool_` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  pad_mask = pad_mask[:, None].astype(np.bool)
+[info] Epoch:   0 | train loss:  5.67 | time: 0.24
+[info] Epoch:   1 | train loss: -3.76 | time: 0.34
+[info] Epoch:   2 | train loss: -10.13 | time: 0.34
+[info] Epoch:   3 | train loss: -11.34 | time: 0.34
+[info] Epoch:   4 | train loss: -12.09 | time: 0.33
+[info] Epoch:   5 | train loss: -12.51 | time: 0.33
+[info] Epoch:   6 | train loss: -13.26 | time: 0.33
+[info] Epoch:   7 | train loss: -13.63 | time: 0.33
+[info] Epoch:   8 | train loss: -13.77 | time: 0.34
+[info] Epoch:   9 | train loss: -14.19 | time: 0.33
+[info] Epoch:  10 | train loss: -14.47 | time: 0.33
+[info] Epoch:  11 | train loss: -14.72 | time: 0.33
+[info] Epoch:  12 | train loss: -14.89 | time: 0.33
+[info] Epoch:  13 | train loss: -15.07 | time: 0.34
+[info] Epoch:  14 | train loss: -15.27 | time: 0.34
+[info] Epoch:  15 | train loss: -15.51 | time: 0.34
+[info] Epoch:  16 | train loss: -15.69 | time: 0.34
+[info] Epoch:  17 | train loss: -15.89 | time: 0.34
+[info] Epoch:  18 | train loss: -16.03 | time: 0.33
+[info] Epoch:  19 | train loss: -16.15 | time: 0.34
+[info] Epoch:  20 | train loss: -16.45 | time: 0.33
+[info] Epoch:  21 | train loss: -16.54 | time: 0.31
+[info] Epoch:  22 | train loss: -16.72 | time: 0.31
+[info] Epoch:  23 | train loss: -16.85 | time: 0.32
+[info] Epoch:  24 | train loss: -17.00 | time: 0.32
+[info] Epoch:  25 | train loss: -17.16 | time: 0.32
+[info] Epoch:  26 | train loss: -17.35 | time: 0.32
+[info] Epoch:  27 | train loss: -17.45 | time: 0.32
+[info] Epoch:  28 | train loss: -17.58 | time: 0.32
+[info] Epoch:  29 | train loss: -17.74 | time: 0.32
+[info] Epoch:  30 | train loss: -17.90 | time: 0.32
+[info] Epoch:  31 | train loss: -18.03 | time: 0.31
+[info] Epoch:  32 | train loss: -18.13 | time: 0.32
+[info] Epoch:  33 | train loss: -18.25 | time: 0.32
+[info] Epoch:  34 | train loss: -18.36 | time: 0.31
+[info] Epoch:  35 | train loss: -18.46 | time: 0.31
+[info] Epoch:  36 | train loss: -18.64 | time: 0.31
+[info] Epoch:  37 | train loss: -18.71 | time: 0.32
+[info] Epoch:  38 | train loss: -18.82 | time: 0.32
+[info] Epoch:  39 | train loss: -18.87 | time: 0.32
+[info] Epoch:  40 | train loss: -18.99 | time: 0.31
+[info] Epoch:  41 | train loss: -19.09 | time: 0.32
+[info] Epoch:  42 | train loss: -19.14 | time: 0.32
+[info] Epoch:  43 | train loss: -19.18 | time: 0.31
+[info] Epoch:  44 | train loss: -19.26 | time: 0.32
+[info] Epoch:  45 | train loss: -19.34 | time: 0.32
+[info] Epoch:  46 | train loss: -19.35 | time: 0.31
+[info] Epoch:  47 | train loss: -19.43 | time: 0.32
+[info] Epoch:  48 | train loss: -19.49 | time: 0.31
+[info] Epoch:  49 | train loss: -19.50 | time: 0.32
+[info] Epoch:  50 | train loss: -19.52 | time: 0.32
+Verified 50 native epochs, 7950 optimizer steps, 253400 examples
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python ${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/thop/profile.py:12: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if LooseVersion(torch.__version__) < LooseVersion("1.0.0"):
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/hydra/core/utils.py:212: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/hydra/core/utils.py:218: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/hydra/core/utils.py:230: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/hydra/_internal/config_loader_impl.py:280: FutureWarning: Implicit conversion from Version to str at 'hydra.runtime.version_base' during assignment is deprecated; pass the declared type or use OmegaConf.update() for an existing path.
+  cfg.hydra.runtime.version_base = version.getbase()
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: rgb with keys: ['agentview_rgb', 'eye_in_hand_rgb']
+using obs modality: depth with keys: []
+using obs modality: low_dim with keys: ['joint_states', 'gripper_states']
+SequenceDataset: loading dataset into memory...
+
+  0%|          | 0/50 [00:00<?, ?it/s]
+100%|██████████| 50/50 [00:00<00:00, 2242.13it/s]
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/torch/functional.py:554: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4314.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+Verified native evaluation 16 successes / 20 fixed initial states

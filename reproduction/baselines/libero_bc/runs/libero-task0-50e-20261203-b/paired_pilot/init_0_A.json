@@ -1,0 +1,60 @@
+{
+  "steps": 84,
+  "success": true,
+  "termination": "native_success",
+  "ever_bowl_1_on_plate": true,
+  "ever_bowl_2_on_plate": false,
+  "action_sha256_f32le": "cc22b40dfbeb8c9c361bb75a2472ae7a19bdbe3a084c10a2fd3e0154086ff0e1",
+  "wall_seconds": 14.440246857702732,
+  "init": 0,
+  "goal": "A",
+  "seed": 100,
+  "prefix": [
+    {
+      "time": 0,
+      "state": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed",
+      "views": {
+        "agentview": "6ba66a95e8f31700d5c9ab5f1a0f9a0ac295cca5aadb36f879311b484a0738a7",
+        "robot0_eye_in_hand": "c2b3d71c4f005c2622a4426621e5948b921e0efa375e45bd739e9a6d08d313f2"
+      },
+      "depth": {
+        "agentview": "9133f2c5287ba375c3490e8f0e5b3a3150b6a7897cb9e83401fda9188952b4f3",
+        "robot0_eye_in_hand": "4f0e2cde81cdb41dfa3961f9420e9eb687b9292a1f5f4862dad35ab3b15447ca"
+      }
+    },
+    {
+      "time": 2,
+      "state": "44d8d2f00edd4739abbdda652ab146dad802f67d5ce5fb69c0c598c89e2cc739",
+      "views": {
+        "agentview": "f8f213003c933f735147adf16bfde1e9166052eb52eb8401ad73dcaff6149cea",
+        "robot0_eye_in_hand": "1201588b1dbe52958f65edbe9de8d6ba1b448b99da4acf924d7947625f95fc4f"
+      },
+      "depth": {
+        "agentview": "92007087fe97858c8a4e23cc9834edf97f14a17886880b2e81684c04d4c9a765",
+        "robot0_eye_in_hand": "ca4e297e9ab6ec38c9430333d4fb1e36429148fe5ef0efc25b75ce1c1286c24f"
+      }
+    },
+    {
+      "time": 5,
+      "state": "09fc41e29b7189a555a597bc7687824801a77ea38009cc0ae3b4f46de041d563",
+      "views": {
+        "agentview": "6c7d4b16b866b73f2aa199f996d8aa72ac4166ab1d4cde273406ab5c16909651",
+        "robot0_eye_in_hand": "e020a879136e5636692778500b5954c3126c77ee0dd58697ec5fc57530de0ab3"
+      },
+      "depth": {
+        "agentview": "499ce308bc3e084800a371af281efca52f96565e199368692a0e551dd292b5a3",
+        "robot0_eye_in_hand": "e80d8e33965f3d723c42bc7553800673c88a24ace233ebbd3a3b2a35dcffe55b"
+      }
+    }
+  ],
+  "checkpoint_sha256": "6647d4da784387e03f1c1480e534db65fe05a8389a587d1c9e096263803546e4",
+  "opengl_renderer": "llvmpipe (LLVM 12.0.0, 256 bits)",
+  "trace": "init_0_A-attempt-1/steps.jsonl",
+  "backprojection_max_abs_px": [
+    1.8474111129762605e-13,
+    1.4210854715202004e-13,
+    1.2789769243681803e-13
+  ],
+  "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "peak_allocated_mib": 31.34765625
+}

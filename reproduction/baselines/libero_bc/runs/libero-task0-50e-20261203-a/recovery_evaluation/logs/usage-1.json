@@ -1,0 +1,9 @@
+{
+  "physical_gpu": 4,
+  "exit": 0,
+  "wall_seconds": 715.2132931165397,
+  "cumulative_seconds": 715.2132931165397,
+  "reason": "process exit",
+  "sampled_peak_device_mib": 645,
+  "sampled_peak_directory_bytes": 1957888
+}

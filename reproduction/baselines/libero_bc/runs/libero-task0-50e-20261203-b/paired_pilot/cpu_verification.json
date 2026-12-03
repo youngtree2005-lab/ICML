@@ -1,0 +1,37 @@
+{
+  "analytic_projection_and_occlusion_checks": true,
+  "unique_probe_rows": 108,
+  "recomputed_rgb_readouts": 216,
+  "distinct_archives_rebuilt_per_prefix": 9,
+  "matched_prefixes": 3,
+  "action_steps_verified": 2573,
+  "successes_by_init": {
+    "A": [
+      0,
+      2
+    ],
+    "B": []
+  },
+  "failures": [
+    {
+      "init": 0,
+      "goal": "B",
+      "other_goal_ever_satisfied": true
+    },
+    {
+      "init": 1,
+      "goal": "A",
+      "other_goal_ever_satisfied": false
+    },
+    {
+      "init": 1,
+      "goal": "B",
+      "other_goal_ever_satisfied": true
+    },
+    {
+      "init": 2,
+      "goal": "B",
+      "other_goal_ever_satisfied": true
+    }
+  ]
+}
