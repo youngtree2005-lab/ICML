@@ -1,0 +1,61 @@
+{
+  "check": "official_demonstration_validation",
+  "observed_utc": "2026-12-03T09:39:46.7540458Z",
+  "location": "workstation",
+  "result": {
+    "type": "validated_offline_demonstration",
+    "file_sha256": "ff6f26121653c77280eb40a38773a74141c11a8509f3466058cb56dd2cc60ead",
+    "demos_in_file": 50,
+    "demo": "demo_0",
+    "action_shape": [
+      98,
+      7
+    ],
+    "action_dtype": "float64",
+    "observations": {
+      "agentview_rgb": {
+        "shape": [
+          98,
+          128,
+          128,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "eye_in_hand_rgb": {
+        "shape": [
+          98,
+          128,
+          128,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "joint_states": {
+        "shape": [
+          98,
+          7
+        ],
+        "dtype": "float64"
+      },
+      "gripper_states": {
+        "shape": [
+          98,
+          2
+        ],
+        "dtype": "float64"
+      }
+    },
+    "first_action_sequence_sha256": "ea9b01369d24b16ce8787fe0205458ac36f2a5f46724231cf0c3a582101a91e5",
+    "contains_sim_states": true,
+    "observation_keys": [
+      "agentview_rgb",
+      "ee_ori",
+      "ee_pos",
+      "ee_states",
+      "eye_in_hand_rgb",
+      "gripper_states",
+      "joint_states"
+    ]
+  }
+}
