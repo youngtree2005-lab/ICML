@@ -1,0 +1,2 @@
+${RUN}/envs/libero_bc/private-mesa/mesa.deb.part: OK
+{"physical_gpu": 5, "renderer": "osmesa", "cuda_uuid_matches": true, "osmesa_library_loadable": true, "ready_for_context_test": true, "utc": "2026-12-03T09:27:57.866614+00:00"}

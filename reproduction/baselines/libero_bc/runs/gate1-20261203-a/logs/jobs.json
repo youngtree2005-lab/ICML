@@ -1,0 +1,57 @@
+{
+  "python_env": {
+    "utc_start": "2026-12-03T09:24:08Z",
+    "utc_end": "2026-12-03T09:24:41Z",
+    "exit": 0
+  },
+  "bc_source": {
+    "utc_start": "2026-12-03T09:24:08Z",
+    "utc_end": "2026-12-03T09:25:38Z",
+    "exit": 128
+  },
+  "bc_source_recovered": {
+    "utc_start": "2026-12-03T09:31:50Z",
+    "utc_end": "2026-12-03T09:32:15Z",
+    "exit": 0
+  },
+  "bc_mesa": {
+    "utc_start": "2026-12-03T09:27:53Z",
+    "utc_end": "2026-12-03T09:27:57Z",
+    "exit": 0
+  },
+  "bc_deps_resolve": {
+    "utc_start": "2026-12-03T09:42:00Z",
+    "utc_end": "2026-12-03T09:54:55Z",
+    "exit": 0
+  },
+  "bc_deps_fetch": {
+    "utc_start": "2026-12-03T09:55:00Z",
+    "utc_end": "2026-12-03T09:57:34Z",
+    "exit": 0
+  },
+  "bc_deps_install": {
+    "utc_start": "2026-12-03T09:57:34Z",
+    "utc_end": "2026-12-03T09:57:58Z",
+    "exit": 0
+  },
+  "bc_native-forward": {
+    "utc_start": "2026-12-03T09:57:58Z",
+    "utc_end": "2026-12-03T09:58:04Z",
+    "exit": 0
+  },
+  "bc_episode-0": {
+    "utc_start": "2026-12-03T09:58:04Z",
+    "utc_end": "2026-12-03T09:59:45Z",
+    "exit": 0
+  },
+  "bc_subset-1": {
+    "utc_start": "2026-12-03T09:59:45Z",
+    "utc_end": "2026-12-03T10:04:23Z",
+    "exit": 0
+  },
+  "bc_subset-2": {
+    "utc_start": "2026-12-03T10:04:23Z",
+    "utc_end": "2026-12-03T10:09:06Z",
+    "exit": 0
+  }
+}

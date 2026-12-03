@@ -1,0 +1,132 @@
+{
+  "state": "complete",
+  "subset_success_fraction": null,
+  "device": {
+    "physical_gpu": 5,
+    "renderer": "osmesa",
+    "cuda_uuid_matches": true,
+    "osmesa_library_loadable": true,
+    "ready_for_context_test": true,
+    "utc": "2026-12-03T09:59:46.250254+00:00"
+  },
+  "source_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "seed": 100,
+  "checkpoint_sha256": null,
+  "weight_kind": "seeded_initialization",
+  "protocol": "sequential fixed-state subset",
+  "episodes": [
+    {
+      "steps": 600,
+      "native_done": false,
+      "termination": "horizon",
+      "action_sha256_f32le": "202dcfabe645a8bac983ffc15ec43868e9f68b87efdc726ea6ddcedce940602b",
+      "init_state": 0,
+      "seed": 100,
+      "wall_seconds": 87.6855197660625,
+      "peak_allocated_mib": 31.34765625
+    },
+    {
+      "steps": 600,
+      "native_done": false,
+      "termination": "horizon",
+      "action_sha256_f32le": "610ad932b19d37c772e4bdd074ffd428ec07bb42ee5302409f1753c408a59891",
+      "init_state": 1,
+      "seed": 101,
+      "wall_seconds": 92.05857181921601,
+      "peak_allocated_mib": 31.34765625
+    },
+    {
+      "steps": 600,
+      "native_done": false,
+      "termination": "horizon",
+      "action_sha256_f32le": "3d0f709148f2ac5e71e54073a60b1f538f718b0d9a4f2487b8ca179e3673b009",
+      "init_state": 2,
+      "seed": 102,
+      "wall_seconds": 92.09576375968754,
+      "peak_allocated_mib": 31.34765625
+    }
+  ],
+  "demo": {
+    "type": "validated_offline_demonstration",
+    "file_sha256": "ff6f26121653c77280eb40a38773a74141c11a8509f3466058cb56dd2cc60ead",
+    "demos_in_file": 50,
+    "demo": "demo_0",
+    "action_shape": [
+      98,
+      7
+    ],
+    "action_dtype": "float64",
+    "observations": {
+      "agentview_rgb": {
+        "shape": [
+          98,
+          128,
+          128,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "eye_in_hand_rgb": {
+        "shape": [
+          98,
+          128,
+          128,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "joint_states": {
+        "shape": [
+          98,
+          7
+        ],
+        "dtype": "float64"
+      },
+      "gripper_states": {
+        "shape": [
+          98,
+          2
+        ],
+        "dtype": "float64"
+      }
+    },
+    "first_action_sequence_sha256": "ea9b01369d24b16ce8787fe0205458ac36f2a5f46724231cf0c3a582101a91e5",
+    "contains_sim_states": true,
+    "observation_keys": [
+      "agentview_rgb",
+      "ee_ori",
+      "ee_pos",
+      "ee_states",
+      "eye_in_hand_rgb",
+      "gripper_states",
+      "joint_states"
+    ]
+  },
+  "torch": "2.7.1+cu128",
+  "cuda_runtime": "12.8",
+  "dataset_sequences": 5068,
+  "control_inputs": [
+    "agentview_rgb",
+    "eye_in_hand_rgb",
+    "gripper_states",
+    "joint_states"
+  ],
+  "first_forward": {
+    "shape": [
+      1,
+      7
+    ],
+    "action": [
+      0.5701630115509033,
+      1.6301987171173096,
+      -0.710516631603241,
+      -0.6562462449073792,
+      0.4324439764022827,
+      -0.870797336101532,
+      -0.6963483095169067
+    ],
+    "seconds": 0.30555230006575584,
+    "peak_allocated_mib": 31.09228515625
+  },
+  "state_count": 50
+}
