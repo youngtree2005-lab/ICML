@@ -1,5 +1,13 @@
 # LIBERO BC-Transformer
 
+## Gate 1 results
+
+The native multitask BC-Transformer ran on physical GPU 5 using two real RGB inputs and proprioception. CPU llvmpipe rendered the simulation. The policy used seeded action weights and a pretrained BERT language encoder. Across 7 technical rollouts it issued 4,200 actions. All three paired reset states had identical action traces and initial camera records. Trained-policy success rate is unavailable.
+
+[Run summary](runs/gate1-20261203-a/summary.json) · [Per-step actions and camera calibrations](runs/gate1-20261203-a/results/) · [Environment and run logs](runs/gate1-20261203-a/logs/)
+
+## Preflight snapshot before Gate 1
+
 The selected control is the native multitask BC-Transformer on LIBERO-Spatial, order 0, task 0. The recorded acquisition audit links the official source task to its pinned HDF5 SHA-256. The GPU 5 integer-add probe failed with the installed PyTorch wheel. A matching trained policy checkpoint is unverified.
 
 | File | Content |
