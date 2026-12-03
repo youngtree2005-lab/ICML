@@ -1,0 +1,66 @@
+{
+  "implementation": "NumPy float64 MSE and OpenCV float64 separable 11x11 sigma=1.5 Gaussian, zero padding",
+  "device": "CPU",
+  "max_abs_delta_psnr_db": 1.9066856964400358e-06,
+  "max_abs_delta_ssim": 7.537490721021278e-06,
+  "psnr_abs_tolerance_db": 0.0001,
+  "ssim_abs_tolerance": 0.0005,
+  "pairs": [
+    {
+      "run": "view-1",
+      "id": "00001.jpg",
+      "psnr_db_float64": 22.746749878592624,
+      "ssim_float64": 0.8476485336953447,
+      "psnr_abs_delta": 1.9066856964400358e-06,
+      "ssim_abs_delta": 7.537490721021278e-06
+    },
+    {
+      "run": "subset-1",
+      "id": "00001.jpg",
+      "psnr_db_float64": 22.746749878592624,
+      "ssim_float64": 0.8476485336953447,
+      "psnr_abs_delta": 1.9066856964400358e-06,
+      "ssim_abs_delta": 7.537490721021278e-06
+    },
+    {
+      "run": "subset-1",
+      "id": "00009.jpg",
+      "psnr_db_float64": 22.92027419043105,
+      "ssim_float64": 0.8807653801590279,
+      "psnr_abs_delta": 1.3632826139087229e-06,
+      "ssim_abs_delta": 2.620920531382076e-06
+    },
+    {
+      "run": "subset-1",
+      "id": "00017.jpg",
+      "psnr_db_float64": 24.51447353179735,
+      "ssim_float64": 0.9106564687370785,
+      "psnr_abs_delta": 5.703715686422584e-07,
+      "ssim_abs_delta": 4.2153716556248e-06
+    },
+    {
+      "run": "subset-2",
+      "id": "00001.jpg",
+      "psnr_db_float64": 22.746749878592624,
+      "ssim_float64": 0.8476485336953447,
+      "psnr_abs_delta": 1.9066856964400358e-06,
+      "ssim_abs_delta": 7.537490721021278e-06
+    },
+    {
+      "run": "subset-2",
+      "id": "00009.jpg",
+      "psnr_db_float64": 22.92027419043105,
+      "ssim_float64": 0.8807653801590279,
+      "psnr_abs_delta": 1.3632826139087229e-06,
+      "ssim_abs_delta": 2.620920531382076e-06
+    },
+    {
+      "run": "subset-2",
+      "id": "00017.jpg",
+      "psnr_db_float64": 24.51447353179735,
+      "ssim_float64": 0.9106564687370785,
+      "psnr_abs_delta": 5.703715686422584e-07,
+      "ssim_abs_delta": 4.2153716556248e-06
+    }
+  ]
+}

@@ -25,3 +25,9 @@ LD_LIBRARY_PATH="$R/envs/libero_bc/private-mesa/usr/lib/x86_64-linux-gnu" CUDA_V
 ```
 
 软件和模型复核另见每个基线 runs/gate1-20261203-a 下的 packages.txt、configuration 和 logs。native_smoke.sh 给出模型推理的真实入口，包含路径、渲染后端、种子、相机数与回合数。需要重新运行模型时，使用新的输出名，原有目录会拒绝覆盖。完整训练与扩大评估另行批准。
+
+## 独立数值检查
+
+在检出根目录执行 `python3 reproduction/reports/gate1-20261203-a/verify_values.py`。它从逐图、逐回合与逐步原始数值重算 CSV 的 42 行，每项检查基线、运行、样本、指标、数值和证据路径。
+
+服务器另用 CPU float64 从七对已保存 PNG 独立计算 PSNR 和 SSIM，验证了图像长度、像素字节摘要和逐图数值。服务器保存大文件，公开仓库提供逐图差值及验证程序。[逐图核验数据](../../baselines/original_3dgs/cpu_pixel_check_gate1-20261203-a.json)
