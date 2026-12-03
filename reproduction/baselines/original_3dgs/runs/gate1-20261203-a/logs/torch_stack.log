@@ -1,0 +1,15 @@
+resolved compressed bytes 1048096385
+verified torchvision-0.22.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl 8730539
+verified torch-2.7.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl 1039365846
+Processing ./cache/torch-wheels/torch-2.7.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl
+Processing ./cache/torch-wheels/torchvision-0.22.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl
+Collecting numpy==1.23.5
+  Downloading numpy-1.23.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.1 MB)
+Traceback (most recent call last):
+  File "${RUN}/tools/torch_wheels.py", line 116, in <module>
+    if __name__=="__main__": main()
+  File "${RUN}/tools/torch_wheels.py", line 98, in main
+    subprocess.run(cmd,check=True)
+  File "${RUN}/tools/py310/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['${RUN}/envs/gs_base/bin/python', '-m', 'pip', 'install', '--dry-run', '--ignore-installed', '--report', '${RUN}/logs/torch-resolve.json', '--only-binary=:all:', '--index-url', 'https://pypi.org/simple', '--no-cache-dir', '${RUN}/cache/torch-wheels/torch-2.7.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl', '${RUN}/cache/torch-wheels/torchvision-0.22.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl', 'numpy==1.23.5', 'pillow==9.5.0']' died with <Signals.SIGTERM: 15>.

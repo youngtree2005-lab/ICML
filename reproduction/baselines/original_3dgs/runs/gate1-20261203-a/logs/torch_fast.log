@@ -1,0 +1,108 @@
+torch files 23 reserved bytes 2814958626 ranges 238
+ranges 12 / 238
+ranges 24 / 238
+ranges 36 / 238
+ranges 48 / 238
+ranges 60 / 238
+ranges 72 / 238
+ranges 84 / 238
+ranges 96 / 238
+ranges 108 / 238
+ranges 120 / 238
+ranges 132 / 238
+range retry nvidia-cudnn-cu12 465567744 mirrors.cloud.tencent.com timeout
+ranges 144 / 238
+ranges 156 / 238
+range retry nvidia-cufft-cu12 62914560 mirrors.cloud.tencent.com timeout
+ranges 168 / 238
+ranges 180 / 238
+ranges 192 / 238
+ranges 204 / 238
+range retry nvidia-cusparse-cu12 138412032 mirrors.cloud.tencent.com timeout
+ranges 216 / 238
+ranges 228 / 238
+verified numpy-1.23.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 17059657
+verified nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl 609620630
+verified nvidia_cuda_nvrtc_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl 88024585
+verified nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl 726851421
+verified nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 193118795
+verified nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 1197801
+verified nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl 63618038
+verified nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl 260373342
+verified nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 292064180
+verified nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl 156785796
+verified nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 201319755
+verified nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl 39243473
+verified nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 89896
+verified triton-3.3.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl 155600257
+verified setuptools-84.2.1-py3-none-any.whl 876263
+verified sympy-1.14.0-py3-none-any.whl 6299353
+verified mpmath-1.3.0-py3-none-any.whl 536198
+verified typing_extensions-4.16.0-py3-none-any.whl 45571
+verified filelock-4.1.0-py3-none-any.whl 133003
+verified fsspec-2026.9.0-py3-none-any.whl 221738
+verified jinja2-3.1.6-py3-none-any.whl 134899
+verified markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 20712
+verified networkx-3.4.2-py3-none-any.whl 1723263
+Looking in links: ${RUN}/cache/torch-wheels
+Processing ./cache/torch-wheels/torch-2.7.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl
+Processing ./cache/torch-wheels/torchvision-0.22.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl
+Processing ./cache/torch-wheels/numpy-1.23.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Processing ./cache/torch-wheels/Pillow-9.5.0-cp310-cp310-manylinux_2_28_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cuda_runtime_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/sympy-1.14.0-py3-none-any.whl
+Processing ./cache/torch-wheels/typing_extensions-4.16.0-py3-none-any.whl
+Processing ./cache/torch-wheels/nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cuda_cupti_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cuda_nvrtc_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl
+Processing ./cache/torch-wheels/filelock-4.1.0-py3-none-any.whl
+Processing ./cache/torch-wheels/jinja2-3.1.6-py3-none-any.whl
+Processing ./cache/torch-wheels/networkx-3.4.2-py3-none-any.whl
+Processing ./cache/torch-wheels/fsspec-2026.9.0-py3-none-any.whl
+Processing ./cache/torch-wheels/triton-3.3.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Requirement already satisfied: setuptools>=40.8.0 in ./envs/gs_base/lib/python3.10/site-packages (from triton==3.3.1->torch==2.7.1+cu128) (65.5.0)
+Processing ./cache/torch-wheels/mpmath-1.3.0-py3-none-any.whl
+Processing ./cache/torch-wheels/markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: nvidia-cusparselt-cu12, mpmath, typing-extensions, triton, sympy, pillow, nvidia-nvtx-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-cu12, nvidia-cufile-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cublas-cu12, numpy, networkx, MarkupSafe, fsspec, filelock, nvidia-cusparse-cu12, nvidia-cufft-cu12, nvidia-cudnn-cu12, jinja2, nvidia-cusolver-cu12, torch, torchvision
+Successfully installed MarkupSafe-3.0.4 filelock-4.1.0 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.4.2 numpy-1.23.5 nvidia-cublas-cu12-12.8.3.14 nvidia-cuda-cupti-cu12-12.8.57 nvidia-cuda-nvrtc-cu12-12.8.61 nvidia-cuda-runtime-cu12-12.8.57 nvidia-cudnn-cu12-9.7.1.26 nvidia-cufft-cu12-11.3.3.41 nvidia-cufile-cu12-1.13.0.11 nvidia-curand-cu12-10.3.9.55 nvidia-cusolver-cu12-11.7.2.55 nvidia-cusparse-cu12-12.5.7.53 nvidia-cusparselt-cu12-0.6.3 nvidia-nccl-cu12-2.26.2 nvidia-nvjitlink-cu12-12.8.61 nvidia-nvtx-cu12-12.8.55 pillow-9.5.0 sympy-1.14.0 torch-2.7.1+cu128 torchvision-0.22.1+cu128 triton-3.3.1 typing-extensions-4.16.0
+Looking in links: ${RUN}/cache/torch-wheels
+Processing ./cache/torch-wheels/torch-2.7.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl
+Processing ./cache/torch-wheels/torchvision-0.22.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl
+Processing ./cache/torch-wheels/numpy-1.23.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Processing ./cache/torch-wheels/Pillow-9.5.0-cp310-cp310-manylinux_2_28_x86_64.whl
+Processing ./cache/torch-wheels/sympy-1.14.0-py3-none-any.whl
+Processing ./cache/torch-wheels/nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cuda_nvrtc_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cuda_cupti_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl
+Processing ./cache/torch-wheels/jinja2-3.1.6-py3-none-any.whl
+Processing ./cache/torch-wheels/nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+Processing ./cache/torch-wheels/fsspec-2026.9.0-py3-none-any.whl
+Processing ./cache/torch-wheels/triton-3.3.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/filelock-4.1.0-py3-none-any.whl
+Processing ./cache/torch-wheels/nvidia_cuda_runtime_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/networkx-3.4.2-py3-none-any.whl
+Processing ./cache/torch-wheels/nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl
+Processing ./cache/torch-wheels/nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/torch-wheels/typing_extensions-4.16.0-py3-none-any.whl
+Requirement already satisfied: setuptools>=40.8.0 in ./envs/libero_bc/lib/python3.10/site-packages (from triton==3.3.1->torch==2.7.1+cu128) (65.5.0)
+Processing ./cache/torch-wheels/mpmath-1.3.0-py3-none-any.whl
+Processing ./cache/torch-wheels/markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: nvidia-cusparselt-cu12, mpmath, typing-extensions, triton, sympy, pillow, nvidia-nvtx-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-cu12, nvidia-cufile-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cublas-cu12, numpy, networkx, MarkupSafe, fsspec, filelock, nvidia-cusparse-cu12, nvidia-cufft-cu12, nvidia-cudnn-cu12, jinja2, nvidia-cusolver-cu12, torch, torchvision
+Successfully installed MarkupSafe-3.0.4 filelock-4.1.0 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.4.2 numpy-1.23.5 nvidia-cublas-cu12-12.8.3.14 nvidia-cuda-cupti-cu12-12.8.57 nvidia-cuda-nvrtc-cu12-12.8.61 nvidia-cuda-runtime-cu12-12.8.57 nvidia-cudnn-cu12-9.7.1.26 nvidia-cufft-cu12-11.3.3.41 nvidia-cufile-cu12-1.13.0.11 nvidia-curand-cu12-10.3.9.55 nvidia-cusolver-cu12-11.7.2.55 nvidia-cusparse-cu12-12.5.7.53 nvidia-cusparselt-cu12-0.6.3 nvidia-nccl-cu12-2.26.2 nvidia-nvjitlink-cu12-12.8.61 nvidia-nvtx-cu12-12.8.55 pillow-9.5.0 sympy-1.14.0 torch-2.7.1+cu128 torchvision-0.22.1+cu128 triton-3.3.1 typing-extensions-4.16.0

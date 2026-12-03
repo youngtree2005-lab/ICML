@@ -1,0 +1,1860 @@
+{
+  "model": {
+    "range_bytes": 219508374,
+    "files": [
+      {
+        "member": "train/cameras.json",
+        "bytes": 120800,
+        "crc32": "9940f310",
+        "sha256": "f54e605c11aa577e3cd83702ce69385577da07eb9ae150f0f195116018506563"
+      },
+      {
+        "member": "train/cfg_args",
+        "bytes": 162,
+        "crc32": "cbf086a8",
+        "sha256": "de85dea658139c0e2a887504292baa9426ad9c5834bbba530dfa2e41d5496d7f"
+      },
+      {
+        "member": "train/point_cloud/iteration_30000/point_cloud.ply",
+        "bytes": 254575516,
+        "crc32": "85d6d4ca",
+        "sha256": "70e055d46f53636c83547a59c4998a0a27f64e42fceba45c6b78dfc77f52958d"
+      }
+    ]
+  },
+  "scene": {
+    "range_bytes": 184379923,
+    "files": [
+      {
+        "member": "tandt/train/images/00001.jpg",
+        "bytes": 372211,
+        "crc32": "e57573c6",
+        "sha256": "a6c64d45e8d3c7c87864c52e761944d0c080258654ad8ec4b740650d9ae6e6b4"
+      },
+      {
+        "member": "tandt/train/images/00002.jpg",
+        "bytes": 383531,
+        "crc32": "5d3d58d2",
+        "sha256": "f243a2de5a551a8aaba07cfff321857af2ab7b4b95c58e5c3eae8913cee639c5"
+      },
+      {
+        "member": "tandt/train/images/00003.jpg",
+        "bytes": 390766,
+        "crc32": "442f8c25",
+        "sha256": "c837af4ff27567e01fcf10caa6efee364996b9df6044bc0467415a118205d0a4"
+      },
+      {
+        "member": "tandt/train/images/00004.jpg",
+        "bytes": 416407,
+        "crc32": "d9df11c3",
+        "sha256": "7fd3beb07312c7907f1f09f83382730d6262a819c5010503ee3e4cd7db3b615d"
+      },
+      {
+        "member": "tandt/train/images/00005.jpg",
+        "bytes": 418160,
+        "crc32": "6a86ab8f",
+        "sha256": "1bab9d4347e676719af3e1e2fc7a8e1c29e00e05392da4fd69261cba6b5c75b2"
+      },
+      {
+        "member": "tandt/train/images/00006.jpg",
+        "bytes": 424664,
+        "crc32": "77f44f01",
+        "sha256": "692a9db46ae89895b722fd3f5818a9844393f16c47fb0c3fa63f292f725d594b"
+      },
+      {
+        "member": "tandt/train/images/00007.jpg",
+        "bytes": 422627,
+        "crc32": "753a9b82",
+        "sha256": "ab42d06a3920452a8b95931e67f37fdafc0c3255a2c62ee0733b2d504fc99ffb"
+      },
+      {
+        "member": "tandt/train/images/00008.jpg",
+        "bytes": 420022,
+        "crc32": "532e02fe",
+        "sha256": "f619e82ba3440785f97c7bca15fe6a379a16800cd0945ac3afbc870daef3823c"
+      },
+      {
+        "member": "tandt/train/images/00009.jpg",
+        "bytes": 422816,
+        "crc32": "a0e4d200",
+        "sha256": "f10a73567d35d884218f5fcd62923d072b57e843e97fe54719cee8544e4252e6"
+      },
+      {
+        "member": "tandt/train/images/00010.jpg",
+        "bytes": 424973,
+        "crc32": "17e2db68",
+        "sha256": "36bbacd7bb4a74ad5742856889e4d861502e49f214ddcb9dde84208b67e4c7a0"
+      },
+      {
+        "member": "tandt/train/images/00011.jpg",
+        "bytes": 443537,
+        "crc32": "d0a3e70d",
+        "sha256": "56dae597c00e72274dc2ce47f8b71d285aa544d7bd7d9ab7970f7353b24bbbfc"
+      },
+      {
+        "member": "tandt/train/images/00012.jpg",
+        "bytes": 475062,
+        "crc32": "5b9856e9",
+        "sha256": "da233590ad1599dd5fa5b896eb3ecc80940567dd08af812d0b44d309c58eb7f5"
+      },
+      {
+        "member": "tandt/train/images/00013.jpg",
+        "bytes": 473312,
+        "crc32": "2a05663f",
+        "sha256": "40d3f17f7aafdee622223f49b6d2986794098605180d3a90c44820901f83f9ed"
+      },
+      {
+        "member": "tandt/train/images/00014.jpg",
+        "bytes": 452013,
+        "crc32": "f5134f63",
+        "sha256": "561991a4978f2ab20c3cb4bde3ae2017b6cf2a5b7ee84430b0f5063d644ec653"
+      },
+      {
+        "member": "tandt/train/images/00015.jpg",
+        "bytes": 394798,
+        "crc32": "baba9251",
+        "sha256": "313dc5324532dbb0da923509f880e101c07472bd584fde6eebc3a8665e7ab0c2"
+      },
+      {
+        "member": "tandt/train/images/00016.jpg",
+        "bytes": 369984,
+        "crc32": "3f80ad05",
+        "sha256": "52fddcf91d0b0c6242b0e5930a1759cd01a34abab7855aa1d0ece250e9536875"
+      },
+      {
+        "member": "tandt/train/images/00017.jpg",
+        "bytes": 369925,
+        "crc32": "72a2844a",
+        "sha256": "d8b80b2b5557587453b9c14846323d121386f8a7372f0922dab43cf1a1f213e2"
+      },
+      {
+        "member": "tandt/train/images/00018.jpg",
+        "bytes": 373331,
+        "crc32": "d1f01f71",
+        "sha256": "43495183ea7ba40964e6aa8a85259a604c564f53117d54b7db758279d9b8ff57"
+      },
+      {
+        "member": "tandt/train/images/00019.jpg",
+        "bytes": 373499,
+        "crc32": "17505300",
+        "sha256": "8f5d9aa01aa6f9da5b872ccaf38a6e87061bce23c5cfd12860383e74ef173c22"
+      },
+      {
+        "member": "tandt/train/images/00020.jpg",
+        "bytes": 374972,
+        "crc32": "ce9d0960",
+        "sha256": "a9bf786a34ffa527d5689f40d8d9889e08b367d24d5a4cf97c9979bc8b4060a3"
+      },
+      {
+        "member": "tandt/train/images/00021.jpg",
+        "bytes": 391979,
+        "crc32": "546e9fe6",
+        "sha256": "3bb84427cee31631a15f77b8be68566bc1ef20174a1d04eda31fc462413c43a6"
+      },
+      {
+        "member": "tandt/train/images/00022.jpg",
+        "bytes": 457286,
+        "crc32": "d1b53da3",
+        "sha256": "b52d614a50d4aa0170ddaa9832ac4dd2ceca1a5f45447d8d7a4e378242e65ea0"
+      },
+      {
+        "member": "tandt/train/images/00023.jpg",
+        "bytes": 454399,
+        "crc32": "c179943c",
+        "sha256": "97abd247d9ce59a569685ad02dc718722c2046bdf6b157ed6794885815b956d2"
+      },
+      {
+        "member": "tandt/train/images/00024.jpg",
+        "bytes": 443008,
+        "crc32": "98973ab6",
+        "sha256": "12e1a75eddf9c4bf799d3cc4215a5cdef9ad1d45ab8f4a6065d00d6d1b697349"
+      },
+      {
+        "member": "tandt/train/images/00025.jpg",
+        "bytes": 440210,
+        "crc32": "b2535ad3",
+        "sha256": "03c7dec39e8e447b6271e962af4c28b15e0adc7cf49681dc1c2010254510192e"
+      },
+      {
+        "member": "tandt/train/images/00026.jpg",
+        "bytes": 430011,
+        "crc32": "94e14a70",
+        "sha256": "c6bd454f32fc9101c73e0c14acf109cb0a0e95b06657434b661ab90e140cfec5"
+      },
+      {
+        "member": "tandt/train/images/00027.jpg",
+        "bytes": 436062,
+        "crc32": "256fb7a4",
+        "sha256": "6a4446f7da345c931f2631c86e2f974873694292a4b89501a4c6ae41942986ec"
+      },
+      {
+        "member": "tandt/train/images/00028.jpg",
+        "bytes": 437135,
+        "crc32": "2504b030",
+        "sha256": "1ffeedafb2cd8e337a4e7efaa690e1642eab638211f6143634ba226e52f22072"
+      },
+      {
+        "member": "tandt/train/images/00029.jpg",
+        "bytes": 418564,
+        "crc32": "54b26594",
+        "sha256": "7df72b62587936a85c7f95e914e5b698993c3b24e2e6c8f217abc9b31b5ce6b1"
+      },
+      {
+        "member": "tandt/train/images/00030.jpg",
+        "bytes": 425621,
+        "crc32": "cc8c0bd1",
+        "sha256": "8b3b92167050b8100540f7754ba6cb26666ef10af7e65e8775fa8a3d96668e9b"
+      },
+      {
+        "member": "tandt/train/images/00031.jpg",
+        "bytes": 424185,
+        "crc32": "a7e368f4",
+        "sha256": "06ebf5f794b8f1c67b904025d5d33812b5d9622bff63ca3128951e6c2b232bea"
+      },
+      {
+        "member": "tandt/train/images/00032.jpg",
+        "bytes": 423000,
+        "crc32": "3fb18c58",
+        "sha256": "22d84f1284811cb90128ac017b45241d490cbc1979af527dc5a718c19b7cbe53"
+      },
+      {
+        "member": "tandt/train/images/00033.jpg",
+        "bytes": 408643,
+        "crc32": "f6efdf1d",
+        "sha256": "f4d91b84a1e2a19c154eddb217cbafeb0cd8288758b01484eb50edc7e28561af"
+      },
+      {
+        "member": "tandt/train/images/00034.jpg",
+        "bytes": 413716,
+        "crc32": "392e5408",
+        "sha256": "112bd095de50a9d4780b6b6788aef4ff35f9035ec7e0d5026910b83e8276d302"
+      },
+      {
+        "member": "tandt/train/images/00035.jpg",
+        "bytes": 408893,
+        "crc32": "3f0465de",
+        "sha256": "b17c7eda8af5b43f5db10dac84b61b783589e38de72c7bafd20dd0dd9d5df43c"
+      },
+      {
+        "member": "tandt/train/images/00036.jpg",
+        "bytes": 406438,
+        "crc32": "ede2f406",
+        "sha256": "e8cf0d210e9c957e859a30be3506eb6600cde9cfcc4ac610ab02bc910ef56daa"
+      },
+      {
+        "member": "tandt/train/images/00037.jpg",
+        "bytes": 410928,
+        "crc32": "c9b81876",
+        "sha256": "3c07884bc5686b8bb5632c27088fd2db21f4819a3638497cd73c7fcc04cf3a07"
+      },
+      {
+        "member": "tandt/train/images/00038.jpg",
+        "bytes": 413839,
+        "crc32": "e683f6ba",
+        "sha256": "a959544870e9af91077708272c67e4bf80e665141132486f9c6b6c2ca18a0ab4"
+      },
+      {
+        "member": "tandt/train/images/00039.jpg",
+        "bytes": 411554,
+        "crc32": "c9db89ff",
+        "sha256": "af84b3c74b0f47e212a0e8e27b76acc45c896dec3d078c1eccbdec0f94efba80"
+      },
+      {
+        "member": "tandt/train/images/00040.jpg",
+        "bytes": 408682,
+        "crc32": "1530c31d",
+        "sha256": "f15f8618bf364037c04fb716e4f006260aa539f821033782ca02d3e4b8c1fc7e"
+      },
+      {
+        "member": "tandt/train/images/00041.jpg",
+        "bytes": 415443,
+        "crc32": "a31d1095",
+        "sha256": "9f25cdc70a129368ef15431da65c5a9a2d7f9014aad5490a012d7fe048513a49"
+      },
+      {
+        "member": "tandt/train/images/00042.jpg",
+        "bytes": 427572,
+        "crc32": "e6482d22",
+        "sha256": "69cb653574992b03327c932dc628be90b8bfb8992885c465d11dbd4b3f0c6a82"
+      },
+      {
+        "member": "tandt/train/images/00043.jpg",
+        "bytes": 440581,
+        "crc32": "9d2291b1",
+        "sha256": "57ccc1191c59ed1c31d0b8ec4e48ff42c90f33a5961836a55ff3fb7e68072c37"
+      },
+      {
+        "member": "tandt/train/images/00044.jpg",
+        "bytes": 448941,
+        "crc32": "1f687744",
+        "sha256": "5e2161f1358fce6736886a783497e131eb65154ab9baa653ce4b5b5024bea9f8"
+      },
+      {
+        "member": "tandt/train/images/00045.jpg",
+        "bytes": 452238,
+        "crc32": "93f5cdcf",
+        "sha256": "4d6f94fd16cf0b63828f9823a3a3d529a09536dbb86a305d83517f44f46891a9"
+      },
+      {
+        "member": "tandt/train/images/00046.jpg",
+        "bytes": 445562,
+        "crc32": "3af1f929",
+        "sha256": "802969771452d8d5eb1794086b44b5059511b79ec421393ae5f5f373d1fa3a2c"
+      },
+      {
+        "member": "tandt/train/images/00047.jpg",
+        "bytes": 434431,
+        "crc32": "eaee5fe6",
+        "sha256": "9c527d39dc116a17036ec5961b657d6ae89537898d11dcf2c681acef85b8d3e1"
+      },
+      {
+        "member": "tandt/train/images/00048.jpg",
+        "bytes": 421866,
+        "crc32": "bd644147",
+        "sha256": "58e2d961b22db2d6d2ded4bb563d13add6456a1853612d9676b39cdb5336aed2"
+      },
+      {
+        "member": "tandt/train/images/00049.jpg",
+        "bytes": 428387,
+        "crc32": "6a1867ee",
+        "sha256": "2e12ed2b10e035ac4d34c0ffc18f12f6ca0b6c6a07b7e4e16853d425c64dd985"
+      },
+      {
+        "member": "tandt/train/images/00050.jpg",
+        "bytes": 445321,
+        "crc32": "24c579ac",
+        "sha256": "d8fc633f3e8cc40e3a9836f94760da571284ff485b1d2eb11bd32bab83a11eb5"
+      },
+      {
+        "member": "tandt/train/images/00051.jpg",
+        "bytes": 457712,
+        "crc32": "6eb85425",
+        "sha256": "176635692d879349b8c6529a34ed0e649df1e26c9fd858b2777510f5f6f2bf69"
+      },
+      {
+        "member": "tandt/train/images/00052.jpg",
+        "bytes": 447546,
+        "crc32": "0cd32c0c",
+        "sha256": "340f47ce2a839d9b011e9035428489e8570488120633b112216af0a8f1c4240b"
+      },
+      {
+        "member": "tandt/train/images/00053.jpg",
+        "bytes": 420764,
+        "crc32": "f9a7db4e",
+        "sha256": "a080529372ad5e24294b60456f07f4f8a619726d57e6a3a1ec605a5427a7f261"
+      },
+      {
+        "member": "tandt/train/images/00054.jpg",
+        "bytes": 429481,
+        "crc32": "b60ae2eb",
+        "sha256": "684761ccba96dc02b6c4e5f75d170ab6a2ac20ea9357abaf504f08f9fd883076"
+      },
+      {
+        "member": "tandt/train/images/00055.jpg",
+        "bytes": 442932,
+        "crc32": "e6664143",
+        "sha256": "2434ea2a8c638827355f0ec0f7042d74ae9d2ebedae4b0f5d5c82a9e313b1353"
+      },
+      {
+        "member": "tandt/train/images/00056.jpg",
+        "bytes": 444299,
+        "crc32": "b6668c4d",
+        "sha256": "6641eab48ab1840720738bfa229e05caa285d9acc3b9efd20d31e852cecbebf3"
+      },
+      {
+        "member": "tandt/train/images/00057.jpg",
+        "bytes": 430721,
+        "crc32": "06f1dddd",
+        "sha256": "412541a49ebfdb6617378e8766459c3f409501143b276544eb9da1f5c6bb629e"
+      },
+      {
+        "member": "tandt/train/images/00058.jpg",
+        "bytes": 423618,
+        "crc32": "48891c2d",
+        "sha256": "6f2c6417fe9ae174bdb1abce4e311e038157b4e3e5d3359613be2136fdf1614c"
+      },
+      {
+        "member": "tandt/train/images/00059.jpg",
+        "bytes": 411391,
+        "crc32": "ee7dad0c",
+        "sha256": "c720b12e5b5ab556287e4e67f6ece69bd98b95031f52c8bb1177c95f3f5c958f"
+      },
+      {
+        "member": "tandt/train/images/00060.jpg",
+        "bytes": 405861,
+        "crc32": "cefe27ed",
+        "sha256": "f56fc49bb8a70fd133c5a7451d3d52fdbe710cf3cefe277c28c67363f9bbcf34"
+      },
+      {
+        "member": "tandt/train/images/00061.jpg",
+        "bytes": 406998,
+        "crc32": "bd9c8b4e",
+        "sha256": "d9467be263266a707d857152d401d449a9f89690b2d28df33c73a2091bf1f496"
+      },
+      {
+        "member": "tandt/train/images/00062.jpg",
+        "bytes": 406682,
+        "crc32": "587cb604",
+        "sha256": "11c83ae6e15fe2bbb5a9d57dac7811b80e35c16fd79f8c77155aa507dc8f9aba"
+      },
+      {
+        "member": "tandt/train/images/00063.jpg",
+        "bytes": 400742,
+        "crc32": "19a50a1f",
+        "sha256": "d570aa8fca38f3cf1f7495d32de2a77462741bf845891c17cac209049f575fef"
+      },
+      {
+        "member": "tandt/train/images/00064.jpg",
+        "bytes": 401521,
+        "crc32": "fdd2fe67",
+        "sha256": "b2d35dd4455de164dc1e347a1bcd5ef75513de88f409c87d41093fa17a1ae452"
+      },
+      {
+        "member": "tandt/train/images/00065.jpg",
+        "bytes": 406890,
+        "crc32": "dc144bbe",
+        "sha256": "75574c7f7447ed7d5c9d116e983625e028d09df0370003ccc74eab2573cba016"
+      },
+      {
+        "member": "tandt/train/images/00066.jpg",
+        "bytes": 413890,
+        "crc32": "59ac24fc",
+        "sha256": "a76b4d1037865eafde53ed00b75e879371b2265be63edc3e1e3f8e3de515c818"
+      },
+      {
+        "member": "tandt/train/images/00067.jpg",
+        "bytes": 430083,
+        "crc32": "99ba6f6e",
+        "sha256": "faa7314789bc87159fc4190b7d27e03ea5e2c40fd8609b642b06b0ceef3470b9"
+      },
+      {
+        "member": "tandt/train/images/00068.jpg",
+        "bytes": 453954,
+        "crc32": "7027b3d6",
+        "sha256": "4bfc55e69f5153342bcbd43d7fa3acd93469036fe15c53727d6872d4190f02d9"
+      },
+      {
+        "member": "tandt/train/images/00069.jpg",
+        "bytes": 460682,
+        "crc32": "d630f64f",
+        "sha256": "e755e63cf301728e0fe6fdbdb45e6e29a4127d8dde865ca29706ec9e19a1ef26"
+      },
+      {
+        "member": "tandt/train/images/00070.jpg",
+        "bytes": 455303,
+        "crc32": "ab19d229",
+        "sha256": "67c9eac215607f310972b11367e95a450a62ffd5cf5e209f220806499d3b6fd0"
+      },
+      {
+        "member": "tandt/train/images/00071.jpg",
+        "bytes": 458275,
+        "crc32": "33a9e0b8",
+        "sha256": "15c359ae295a0e6f8431cd8cb0634dc8827ecbcb1b91c2b2b8eb064466fe1dda"
+      },
+      {
+        "member": "tandt/train/images/00072.jpg",
+        "bytes": 434867,
+        "crc32": "aecf5ee5",
+        "sha256": "24856460a9333277a1fcb143df8afa33e685537f478dd8c65c91ac87b800c568"
+      },
+      {
+        "member": "tandt/train/images/00073.jpg",
+        "bytes": 407962,
+        "crc32": "17687467",
+        "sha256": "9db7aea541fe13cafb737c16b74fa44a9aa5bdf66b4437d0f06ef04ba65e4860"
+      },
+      {
+        "member": "tandt/train/images/00074.jpg",
+        "bytes": 412814,
+        "crc32": "0d8a25e7",
+        "sha256": "596bdbcb432fa7f81e0e2540e3d74a80f785f7db78a71c86414f34d12a371ce8"
+      },
+      {
+        "member": "tandt/train/images/00075.jpg",
+        "bytes": 411457,
+        "crc32": "7bfa3f19",
+        "sha256": "8e3bf4e76a3e7ed25598659a5d0e56d3eb0c1bbfb8fe483ac72c34cab2f51d58"
+      },
+      {
+        "member": "tandt/train/images/00076.jpg",
+        "bytes": 411246,
+        "crc32": "23f8566a",
+        "sha256": "5c3025ae2e6d05bd047f6d0688c0140488113250e753c1fad9a9247a2ae61e56"
+      },
+      {
+        "member": "tandt/train/images/00077.jpg",
+        "bytes": 408726,
+        "crc32": "d6eedc1c",
+        "sha256": "84986c643277d6af34fb29f9f493966e8d0468a22ab858e45c058503bca22e32"
+      },
+      {
+        "member": "tandt/train/images/00078.jpg",
+        "bytes": 403541,
+        "crc32": "9a633741",
+        "sha256": "b3ed859845d91ec4bfafa9db387bae7ad3a86e6becf9677c5de6ccb413aa6cb9"
+      },
+      {
+        "member": "tandt/train/images/00079.jpg",
+        "bytes": 414944,
+        "crc32": "e1ca50f8",
+        "sha256": "b930c0561e6331a304a5af7f5506cc0c7ace7162f21e430e913991007fbdc317"
+      },
+      {
+        "member": "tandt/train/images/00080.jpg",
+        "bytes": 422645,
+        "crc32": "c716e8de",
+        "sha256": "5a7b6a2113ff6f9d158683b6fe1ecae80b24d32c4ee58cb593d6cf9cb8902ef6"
+      },
+      {
+        "member": "tandt/train/images/00081.jpg",
+        "bytes": 409284,
+        "crc32": "a608985c",
+        "sha256": "8255e67a10c703e55672fa9627ed57aefd0a7e12dd8bcc0ff91f87b1b91f0841"
+      },
+      {
+        "member": "tandt/train/images/00082.jpg",
+        "bytes": 407199,
+        "crc32": "d9a3f08e",
+        "sha256": "dfcfe3eeac00b724627275b1ae95f580a3f24ec82adf8bbb8a8b4b94ed5cbd1a"
+      },
+      {
+        "member": "tandt/train/images/00083.jpg",
+        "bytes": 390820,
+        "crc32": "696a4410",
+        "sha256": "9707077dbda49bd2e3494bcb1a9f3c6b37960318bc604ce6747a31b3b8640162"
+      },
+      {
+        "member": "tandt/train/images/00084.jpg",
+        "bytes": 377463,
+        "crc32": "ceaf9bc9",
+        "sha256": "8315cb9c2fb62213fc22af2187677c899de51ce516b720397389c2800d969df2"
+      },
+      {
+        "member": "tandt/train/images/00085.jpg",
+        "bytes": 364141,
+        "crc32": "6e45d10c",
+        "sha256": "bd5ddcc2cd742437bd863773ece0961b8789070d6b2e2d1eaeaf8be0b44760a1"
+      },
+      {
+        "member": "tandt/train/images/00086.jpg",
+        "bytes": 376777,
+        "crc32": "0993e9a9",
+        "sha256": "72233c2e9246e812000723e8cdfa18bc3d884769d10bec771f13023f63c93033"
+      },
+      {
+        "member": "tandt/train/images/00087.jpg",
+        "bytes": 399792,
+        "crc32": "6fbc1c08",
+        "sha256": "9116dd8824cd685f8215a49c52ae379fd502783bef1880252334f5cb1720ee0e"
+      },
+      {
+        "member": "tandt/train/images/00088.jpg",
+        "bytes": 426414,
+        "crc32": "e65f9186",
+        "sha256": "f0c35ec3d0e12a209d01bc6102086e2370070b03ea624b54b9fa82ea5c6eb437"
+      },
+      {
+        "member": "tandt/train/images/00089.jpg",
+        "bytes": 463131,
+        "crc32": "25562a0a",
+        "sha256": "4abb7f9130be24afa8a49c7d942e5c80e266f819feb37715d4cf18d4b2fd926e"
+      },
+      {
+        "member": "tandt/train/images/00090.jpg",
+        "bytes": 485200,
+        "crc32": "4c661406",
+        "sha256": "7879eabe95c8b01519ce957ac077edaafd6b7025271c403c4cd7ee6015683fa9"
+      },
+      {
+        "member": "tandt/train/images/00091.jpg",
+        "bytes": 482441,
+        "crc32": "234e875a",
+        "sha256": "5c8c142ae3a01c9e637f038011f6703218e856755c985a6b40eedd694d3fdcbf"
+      },
+      {
+        "member": "tandt/train/images/00092.jpg",
+        "bytes": 478037,
+        "crc32": "97572cc9",
+        "sha256": "030b068a46fe4f47bcc709f0f58ad4504456c4cd0eef0393360753e22514c86e"
+      },
+      {
+        "member": "tandt/train/images/00093.jpg",
+        "bytes": 461900,
+        "crc32": "cc9be181",
+        "sha256": "a9ffa0e40f251257970050ed218fab5973f3bee154d3736a8761d626ab42211d"
+      },
+      {
+        "member": "tandt/train/images/00094.jpg",
+        "bytes": 427088,
+        "crc32": "29c8f42b",
+        "sha256": "cc4342da32bbfbde8c835bec36e438740b65f35643e01ed438c4f83696dae8d2"
+      },
+      {
+        "member": "tandt/train/images/00095.jpg",
+        "bytes": 374874,
+        "crc32": "583249a1",
+        "sha256": "50bfed1c8041c431805f770dca74a08fe7d535c31a31d9ee43421fed9ad8805a"
+      },
+      {
+        "member": "tandt/train/images/00096.jpg",
+        "bytes": 348794,
+        "crc32": "29a543dd",
+        "sha256": "6b0e99a65ecb16bb5fdf083213e9220025d184eddfa47527603d4c52da47d5ef"
+      },
+      {
+        "member": "tandt/train/images/00097.jpg",
+        "bytes": 334704,
+        "crc32": "dea7d9be",
+        "sha256": "cdc9c961e5f39e9961079cb75bbefd5677a9f56fde991ae51e164ef9d507ff21"
+      },
+      {
+        "member": "tandt/train/images/00098.jpg",
+        "bytes": 327657,
+        "crc32": "d1916901",
+        "sha256": "fecbbd2f42c518c75cd619b9bd4e0412d89859096dcf7d612a5a2618306adba8"
+      },
+      {
+        "member": "tandt/train/images/00099.jpg",
+        "bytes": 324910,
+        "crc32": "97ee125e",
+        "sha256": "cfc87bac99fcf95488c86d342652653cfc2c6f96f66f46f724da5a4dbeee3f4e"
+      },
+      {
+        "member": "tandt/train/images/00100.jpg",
+        "bytes": 322924,
+        "crc32": "ee440543",
+        "sha256": "4ce62c42ee35e34e3a95de3bc51186dc6bf5d3ac253806539dac6f419468f7c2"
+      },
+      {
+        "member": "tandt/train/images/00101.jpg",
+        "bytes": 330695,
+        "crc32": "2ed6bdc2",
+        "sha256": "7da92f2bd8dd7fc56e9ef152e88caa54f2055eca88642d4556ab489479bac913"
+      },
+      {
+        "member": "tandt/train/images/00102.jpg",
+        "bytes": 342581,
+        "crc32": "4249cc40",
+        "sha256": "7924e6a9c9c46e93f0090aa5a48df63d2601ecb562cea17c195f09181b824a68"
+      },
+      {
+        "member": "tandt/train/images/00103.jpg",
+        "bytes": 341132,
+        "crc32": "07cdaf84",
+        "sha256": "57e81f7cecfce04e66af5b2139122ef68715c1810f17b710a4b03fd24255dc87"
+      },
+      {
+        "member": "tandt/train/images/00104.jpg",
+        "bytes": 374341,
+        "crc32": "6573e2cc",
+        "sha256": "dd1133f85821a69fde911a1c273d8f285a74261c7265347bce1f5015f995977f"
+      },
+      {
+        "member": "tandt/train/images/00105.jpg",
+        "bytes": 374353,
+        "crc32": "699936d4",
+        "sha256": "fe6228be22f4cc4e4c83e6b466c37cb31cbe0b1ff1e5c8dbc021c20fec7d100c"
+      },
+      {
+        "member": "tandt/train/images/00106.jpg",
+        "bytes": 382773,
+        "crc32": "643e3d2f",
+        "sha256": "c8fcc9f9934f96f18e311e2a05faaa685e6d7dcc498682c94e07dfa47690965c"
+      },
+      {
+        "member": "tandt/train/images/00107.jpg",
+        "bytes": 404265,
+        "crc32": "953f7663",
+        "sha256": "ca0caefac8317eee06daa292517d59ff2acf83d12427bb9b1ca678492f1747f3"
+      },
+      {
+        "member": "tandt/train/images/00108.jpg",
+        "bytes": 412830,
+        "crc32": "a62d84c9",
+        "sha256": "47d7048489c218a0564f86003bac1116e7ceb488fc7dc4a66ded143042d4740b"
+      },
+      {
+        "member": "tandt/train/images/00109.jpg",
+        "bytes": 425840,
+        "crc32": "33eb2cf9",
+        "sha256": "4646b15c6b506038bae794a2ff81501f8e5397548ace5cd641dcd1ca25895c60"
+      },
+      {
+        "member": "tandt/train/images/00110.jpg",
+        "bytes": 439814,
+        "crc32": "efb7bbf8",
+        "sha256": "1b24703ba1c6a118a5d6f8b27164be61979f5686bfb385613a8586d308c0ce91"
+      },
+      {
+        "member": "tandt/train/images/00111.jpg",
+        "bytes": 450723,
+        "crc32": "8bb4218e",
+        "sha256": "e3d81a4e524c8bbdf002e74bdc3b13c855dd754f66d95286a68b9c4b3da33685"
+      },
+      {
+        "member": "tandt/train/images/00112.jpg",
+        "bytes": 471852,
+        "crc32": "bc184cf3",
+        "sha256": "658ed99dfb4d2b3ba74ea0e3b2545fcb952e834d85544e21674f0c939cba63a4"
+      },
+      {
+        "member": "tandt/train/images/00113.jpg",
+        "bytes": 470254,
+        "crc32": "7b7ffc08",
+        "sha256": "d2ff7b4faf6b3ffbd0cea6032ea869ad66927ba2b1b61b6043625c277532c485"
+      },
+      {
+        "member": "tandt/train/images/00114.jpg",
+        "bytes": 484840,
+        "crc32": "262385da",
+        "sha256": "2942e1b58ce509f9edb9e437de867bfb5a8826555643c841e412a2a4d990555c"
+      },
+      {
+        "member": "tandt/train/images/00115.jpg",
+        "bytes": 481474,
+        "crc32": "63dcb6a1",
+        "sha256": "ad3c201f7c1ae2d2492d6932a95748acda8340d7a77ae2ff73ee204735641aa8"
+      },
+      {
+        "member": "tandt/train/images/00116.jpg",
+        "bytes": 442596,
+        "crc32": "1add5523",
+        "sha256": "9278251cf43ee045cc8823a0d21c72988f7b8b49deba4b278ef09e4129eb33c3"
+      },
+      {
+        "member": "tandt/train/images/00117.jpg",
+        "bytes": 421113,
+        "crc32": "f0df9393",
+        "sha256": "b1038b88c88d0af1b34b4071a96b19e606dd33a52fbb9b89876641c07445aaff"
+      },
+      {
+        "member": "tandt/train/images/00118.jpg",
+        "bytes": 424212,
+        "crc32": "f50c75ef",
+        "sha256": "a3ee6d51ca0b03b957794b19a3855b538fbf5c05ddae52fe78d7762077370207"
+      },
+      {
+        "member": "tandt/train/images/00119.jpg",
+        "bytes": 420857,
+        "crc32": "247bbc36",
+        "sha256": "d6e8ca698765fe397bde8bfbd76c3ff0d80a6ccd8a968bcb645fc7b238cbc15c"
+      },
+      {
+        "member": "tandt/train/images/00120.jpg",
+        "bytes": 432130,
+        "crc32": "382306fb",
+        "sha256": "3d09dc8f8fbd144f7d4cbf817fc7d8c31cc306be2f3af5c8f41afea7d03c8f0c"
+      },
+      {
+        "member": "tandt/train/images/00121.jpg",
+        "bytes": 444254,
+        "crc32": "22fe3ad2",
+        "sha256": "dea0617d91b638ac00fb2cdb1f52884f80cae90dbab145dd53c760d46316a3b4"
+      },
+      {
+        "member": "tandt/train/images/00122.jpg",
+        "bytes": 443424,
+        "crc32": "b1a29ebc",
+        "sha256": "3f961f7eccc82d706a5192019ac67824f9e72b12e848f5022927e144e98a528e"
+      },
+      {
+        "member": "tandt/train/images/00123.jpg",
+        "bytes": 437017,
+        "crc32": "aeeec6ac",
+        "sha256": "751197174daaba259953f3b414173ee6aad02031d97798cef70314837f598f57"
+      },
+      {
+        "member": "tandt/train/images/00124.jpg",
+        "bytes": 434363,
+        "crc32": "53b15f01",
+        "sha256": "ac6a3158b955070e932e78997b11ca64eaccd400baf63be9968c0ebd0ba25f3d"
+      },
+      {
+        "member": "tandt/train/images/00125.jpg",
+        "bytes": 420583,
+        "crc32": "500a3809",
+        "sha256": "15b0d89819f6f3938aca0562f661dedac68de712b81479c9e8a91a14f2438aad"
+      },
+      {
+        "member": "tandt/train/images/00126.jpg",
+        "bytes": 432039,
+        "crc32": "5c08cdb8",
+        "sha256": "268ed50b8b64d21df4effd7720544764b90591f0b47b63314dded6930327611f"
+      },
+      {
+        "member": "tandt/train/images/00127.jpg",
+        "bytes": 467183,
+        "crc32": "5cce1abf",
+        "sha256": "92e63ce8ff09ad1ebbea54bfcf00b1a0ff488f45309081d30c7f16f25776c3c3"
+      },
+      {
+        "member": "tandt/train/images/00128.jpg",
+        "bytes": 472944,
+        "crc32": "d81ae360",
+        "sha256": "dda529eb7f4b63657b46be6b751e89e032d5c69c84cb7cc43701497ee646ff15"
+      },
+      {
+        "member": "tandt/train/images/00129.jpg",
+        "bytes": 445056,
+        "crc32": "7bfe7d1e",
+        "sha256": "e4bca46c77178cced1b9f9e785d3e687c355e257027358a31fc067c67cc02e57"
+      },
+      {
+        "member": "tandt/train/images/00130.jpg",
+        "bytes": 442531,
+        "crc32": "b652760e",
+        "sha256": "da72fc0c3ba33c419638d80c19202596023e5ef3f0fa137f0c85db2da62c03eb"
+      },
+      {
+        "member": "tandt/train/images/00131.jpg",
+        "bytes": 452234,
+        "crc32": "fee501cd",
+        "sha256": "1c48a463b7744407d03620345e6b7d49435c6bdbc2bbfc5393cd16c51dbd59cb"
+      },
+      {
+        "member": "tandt/train/images/00132.jpg",
+        "bytes": 461343,
+        "crc32": "4c77e329",
+        "sha256": "b466940b7e2eb97ea062afcc9a76dcb0c39e3eedbe57b551019373a72c28466a"
+      },
+      {
+        "member": "tandt/train/images/00133.jpg",
+        "bytes": 462851,
+        "crc32": "86af69d8",
+        "sha256": "1eae9f1867f18fc7a4f05e44f21893a951816e854662cf6faff49cd581bcd4b3"
+      },
+      {
+        "member": "tandt/train/images/00134.jpg",
+        "bytes": 464727,
+        "crc32": "f7fa8691",
+        "sha256": "bdbd73e2f32a72b881aebc3f884b6e22c184f54ece419bcddc8f55a41fb51d45"
+      },
+      {
+        "member": "tandt/train/images/00135.jpg",
+        "bytes": 464445,
+        "crc32": "9a9f6ae4",
+        "sha256": "aeec8e474a906e89fc44dec93099fa6efaf33803ae93e2e3281c8323d696e9e6"
+      },
+      {
+        "member": "tandt/train/images/00136.jpg",
+        "bytes": 467384,
+        "crc32": "786f204e",
+        "sha256": "1da1789eaa1ac436f2ab6057d117cbe45f571ae312967802bb4d002e8dfe356e"
+      },
+      {
+        "member": "tandt/train/images/00137.jpg",
+        "bytes": 472182,
+        "crc32": "cdf7988c",
+        "sha256": "b0c805f7490ddae0288bb7bf75c72fc2da8fb962742b4767747c0e80aa9a528b"
+      },
+      {
+        "member": "tandt/train/images/00138.jpg",
+        "bytes": 471447,
+        "crc32": "c051a6ba",
+        "sha256": "4e71e2dcee6625cc292ed3c7fc8b29bf31b71e5536eadb1d86c3cf269d63e1be"
+      },
+      {
+        "member": "tandt/train/images/00139.jpg",
+        "bytes": 470694,
+        "crc32": "406c66e0",
+        "sha256": "e8e1131064f17b9e87cc842a25650d053c58e07ceb39903c555c1b8198761dad"
+      },
+      {
+        "member": "tandt/train/images/00140.jpg",
+        "bytes": 488998,
+        "crc32": "5013c9a3",
+        "sha256": "9b4e2ce2032120d861ed3ef36087c01e4748e5b3b33da80cd9e1d52cbba82991"
+      },
+      {
+        "member": "tandt/train/images/00141.jpg",
+        "bytes": 503846,
+        "crc32": "11fa91b0",
+        "sha256": "31096a434a8603d4f48f154bf21adf246d85e4e20922dd6d5617fcb68c84b961"
+      },
+      {
+        "member": "tandt/train/images/00142.jpg",
+        "bytes": 502577,
+        "crc32": "5b36e7a7",
+        "sha256": "d6783bdac2e3d012a0cbdbc787eb00b01457718f376e6ff62a90dbd433295697"
+      },
+      {
+        "member": "tandt/train/images/00143.jpg",
+        "bytes": 497990,
+        "crc32": "f1079f92",
+        "sha256": "48f3953c79be43804e1730d2a1ddac45342239959803f05a74ee50e47a7b6b81"
+      },
+      {
+        "member": "tandt/train/images/00144.jpg",
+        "bytes": 487659,
+        "crc32": "66de43a8",
+        "sha256": "a72e7cd449e5b7a41fe28c91d52a776677f3402c896a0224a68aff0d3bff5481"
+      },
+      {
+        "member": "tandt/train/images/00145.jpg",
+        "bytes": 483088,
+        "crc32": "b4e93dd8",
+        "sha256": "acc57d2fe4437111ccdc588fd8167e73030c5748cb451e6e37b96afe77a50ccf"
+      },
+      {
+        "member": "tandt/train/images/00146.jpg",
+        "bytes": 471789,
+        "crc32": "81197e19",
+        "sha256": "f3a7a5a76ef90ad9954e63b6c24d1ff9a18c7d05808365d4c31d93d8a7ede196"
+      },
+      {
+        "member": "tandt/train/images/00147.jpg",
+        "bytes": 454321,
+        "crc32": "e79ff5c3",
+        "sha256": "9ab4712a8f67f410d8bc4fc483979f31908f8cdabde1d9e8f518e2ec1e3ce934"
+      },
+      {
+        "member": "tandt/train/images/00148.jpg",
+        "bytes": 445308,
+        "crc32": "7ce9358f",
+        "sha256": "1b42f7d856c6ef46a243a6588b03203c2a10c9c318430618208b422e816fd224"
+      },
+      {
+        "member": "tandt/train/images/00149.jpg",
+        "bytes": 429660,
+        "crc32": "9dac64bb",
+        "sha256": "6b6350a144febfc4f7c6fa22ce5b3dc3e34a39576c0fb55d5e1cdfebd772f296"
+      },
+      {
+        "member": "tandt/train/images/00150.jpg",
+        "bytes": 429847,
+        "crc32": "02aa0a4b",
+        "sha256": "9115ac1e93ce4f58c5612a88ce52525d3937af9e767badc07d3907afcd4c9d4e"
+      },
+      {
+        "member": "tandt/train/images/00151.jpg",
+        "bytes": 424608,
+        "crc32": "89229237",
+        "sha256": "e1bb5a30dfe458b2551ed62621969db04174c2510e6adeb6500b0d294f037d0a"
+      },
+      {
+        "member": "tandt/train/images/00152.jpg",
+        "bytes": 428395,
+        "crc32": "8c9ac9ea",
+        "sha256": "324640e1fd6921d8ea0d76936f9996a0307e874be7b255619d27919638ea4ee0"
+      },
+      {
+        "member": "tandt/train/images/00153.jpg",
+        "bytes": 432124,
+        "crc32": "b44ae719",
+        "sha256": "bdda2103e3e547830240e9f8bdc18d855eb14faec467e7507ddbff669bf873c2"
+      },
+      {
+        "member": "tandt/train/images/00154.jpg",
+        "bytes": 443979,
+        "crc32": "555c62f8",
+        "sha256": "86a1cbefae71309dd8e2c7c3c1393a68e5c1d61727223d0122cc718fbf1cc0bf"
+      },
+      {
+        "member": "tandt/train/images/00155.jpg",
+        "bytes": 449984,
+        "crc32": "3ea50576",
+        "sha256": "e0c058a7f612b25104d006d15d889e328609390642d04e3f7bab4f84a3742248"
+      },
+      {
+        "member": "tandt/train/images/00156.jpg",
+        "bytes": 453848,
+        "crc32": "e8eeff0e",
+        "sha256": "e3e64bcac9941936a88ac48e52c956b6746980faec375567cd478b366cbe8bed"
+      },
+      {
+        "member": "tandt/train/images/00157.jpg",
+        "bytes": 458723,
+        "crc32": "8ca9672f",
+        "sha256": "525e6cb4083356151b5779d1e1873b9998dfa8824d099da364fad82647167fc4"
+      },
+      {
+        "member": "tandt/train/images/00158.jpg",
+        "bytes": 450277,
+        "crc32": "0337b2fa",
+        "sha256": "84903b2bc6d70565108767d40431df9c37bc2e6fb3aa6961b4e02c869d6c49e5"
+      },
+      {
+        "member": "tandt/train/images/00159.jpg",
+        "bytes": 444806,
+        "crc32": "61714beb",
+        "sha256": "ea596c3326b01cf4e75c3e51c5f7dccb64b35c9d71ee6bd41f8b2b0b8230d6bf"
+      },
+      {
+        "member": "tandt/train/images/00160.jpg",
+        "bytes": 448716,
+        "crc32": "becc060c",
+        "sha256": "bc926b488e9c42a98b39a4b9e8b14ab88052169da5665dafcbdfaca1010e6e50"
+      },
+      {
+        "member": "tandt/train/images/00161.jpg",
+        "bytes": 448440,
+        "crc32": "a93ae184",
+        "sha256": "21f5a73f471e575ef69ae12e23fd9a7a2ca9c20567436c251573a5a89776278d"
+      },
+      {
+        "member": "tandt/train/images/00162.jpg",
+        "bytes": 441937,
+        "crc32": "a2bd07a1",
+        "sha256": "ae5c1fe2d710c530ec153871965a1e57a66d61e7e5d7f3c797aa92bdca9dae91"
+      },
+      {
+        "member": "tandt/train/images/00163.jpg",
+        "bytes": 429087,
+        "crc32": "d33c0d54",
+        "sha256": "5dd5587e438b076877df1467fdd5a4ef6be71609dcad71a7d49d5cb7a69c3df7"
+      },
+      {
+        "member": "tandt/train/images/00164.jpg",
+        "bytes": 435021,
+        "crc32": "25367efe",
+        "sha256": "e93078d281de0c90f2a6aea6a8acbb1c585f59f4b4681bf356afd0ceb2f4ae7b"
+      },
+      {
+        "member": "tandt/train/images/00165.jpg",
+        "bytes": 444492,
+        "crc32": "d771218d",
+        "sha256": "d2b7b9d255bcd2ebbc02c9b3d308ef90a0375944aa47ca62e765f7ec3b7d800c"
+      },
+      {
+        "member": "tandt/train/images/00166.jpg",
+        "bytes": 433370,
+        "crc32": "e95bbaab",
+        "sha256": "bd85fb7cf210add9a2b56335f023aa2c6c6ca29bc83fa10bbdd7551fe821016f"
+      },
+      {
+        "member": "tandt/train/images/00167.jpg",
+        "bytes": 430709,
+        "crc32": "d6f1ca64",
+        "sha256": "938f866554069aefe16e61e13c08f34d262c196bf475bad218114506d94f0b96"
+      },
+      {
+        "member": "tandt/train/images/00168.jpg",
+        "bytes": 435233,
+        "crc32": "ba72f940",
+        "sha256": "48d7c73bf966f89eb215e486ad3d12d70d9d3331aae72b7c849e221d23bfab69"
+      },
+      {
+        "member": "tandt/train/images/00169.jpg",
+        "bytes": 446043,
+        "crc32": "bca4b984",
+        "sha256": "fb5ab628a858b008adb44f432b6bc403d2a3e023dfc8b8906c39f460002e43de"
+      },
+      {
+        "member": "tandt/train/images/00170.jpg",
+        "bytes": 474364,
+        "crc32": "b0df5324",
+        "sha256": "5f404d98a07f9aa8e9e46e733b576116c4e90d467deabd9aa185f1e762bb3a2a"
+      },
+      {
+        "member": "tandt/train/images/00171.jpg",
+        "bytes": 484328,
+        "crc32": "99baa31b",
+        "sha256": "fb20c9a7c6c2d9407d4d5897bdc57b89dccc310064cc968fc480cfcfe0b6a465"
+      },
+      {
+        "member": "tandt/train/images/00172.jpg",
+        "bytes": 516638,
+        "crc32": "0e5053de",
+        "sha256": "0355989b86d07cc8e5af284626179da4571de22de1ba10271c2bcab4a8440192"
+      },
+      {
+        "member": "tandt/train/images/00173.jpg",
+        "bytes": 497131,
+        "crc32": "98cab58f",
+        "sha256": "a958037c8439bc1aa63947782eef4dd37e95eaf27b96cfef9d53fe8f826f1236"
+      },
+      {
+        "member": "tandt/train/images/00174.jpg",
+        "bytes": 458737,
+        "crc32": "2f2ee71f",
+        "sha256": "8c7dabba49928b861fb2ca97b4afd3c5af6830f352a85719f53bd2fd4fb9c7ea"
+      },
+      {
+        "member": "tandt/train/images/00175.jpg",
+        "bytes": 389651,
+        "crc32": "a5709116",
+        "sha256": "2fb4386a0180dc5153416335b529a55fe4966b79c3856ba48f1219dcdf957fbe"
+      },
+      {
+        "member": "tandt/train/images/00176.jpg",
+        "bytes": 386752,
+        "crc32": "f3227241",
+        "sha256": "92907153aeae2348ce0c6c9a88d540dd851d7b86e7c5a9dc67da8f3ba5faef49"
+      },
+      {
+        "member": "tandt/train/images/00177.jpg",
+        "bytes": 361987,
+        "crc32": "005ea903",
+        "sha256": "a41d1c32b3bb2196d3ec515ad0836f7a7430441955f7d1a59aa10aafd7126bbf"
+      },
+      {
+        "member": "tandt/train/images/00178.jpg",
+        "bytes": 363735,
+        "crc32": "c6652c24",
+        "sha256": "c57b296cbb850279592aa0e3dc8d12e9ed01c5259f20056bb580eb5539ee6448"
+      },
+      {
+        "member": "tandt/train/images/00179.jpg",
+        "bytes": 385978,
+        "crc32": "920a32b1",
+        "sha256": "f8c9f5d9f1ecb1babcb4659755a97844c15796909121655443cdb4d4038725da"
+      },
+      {
+        "member": "tandt/train/images/00180.jpg",
+        "bytes": 406029,
+        "crc32": "2c59a248",
+        "sha256": "aab5307a3ee91f1b291cbdedceeef095ad64a67fcbf44101cc2491242d524818"
+      },
+      {
+        "member": "tandt/train/images/00181.jpg",
+        "bytes": 449047,
+        "crc32": "3413f9ee",
+        "sha256": "6652f70dde3856a7298f6835ae309dfd1a4c6d40906a264b66f8147f24aca918"
+      },
+      {
+        "member": "tandt/train/images/00182.jpg",
+        "bytes": 449105,
+        "crc32": "dee98539",
+        "sha256": "5f59b2be66efedf965dd7239d7b822550e66d468e8a163f13e44214cf5896153"
+      },
+      {
+        "member": "tandt/train/images/00183.jpg",
+        "bytes": 442700,
+        "crc32": "d0bcd5ae",
+        "sha256": "316cf04866e142b94c2cf8c096f92c2e3774e9ed25d472c32964e47ad1ca55c3"
+      },
+      {
+        "member": "tandt/train/images/00184.jpg",
+        "bytes": 445742,
+        "crc32": "0f55c435",
+        "sha256": "2a8e496ac83237b7cdd7ada1478744636550f3c3cd1d4e88145db758fcd3b6f4"
+      },
+      {
+        "member": "tandt/train/images/00185.jpg",
+        "bytes": 407549,
+        "crc32": "5dd7a800",
+        "sha256": "82530b53c835a77dfe815bc3f6c30e33d7840780138038e83cea16d2746827b0"
+      },
+      {
+        "member": "tandt/train/images/00186.jpg",
+        "bytes": 393872,
+        "crc32": "85837197",
+        "sha256": "ef2b71ccae1d785fad3c3fdb374515d714f8b5d03379a6053d57073f5359c75b"
+      },
+      {
+        "member": "tandt/train/images/00187.jpg",
+        "bytes": 401508,
+        "crc32": "48445174",
+        "sha256": "a87f6346606faf6908ac83f1c431239121c456eab68bfb642b14380279fb4fc6"
+      },
+      {
+        "member": "tandt/train/images/00188.jpg",
+        "bytes": 410696,
+        "crc32": "8afdd623",
+        "sha256": "b53dc15871011fd0ecdf6c5cac05b2150877c90b36e0b8b8f41fb22e26b5cd13"
+      },
+      {
+        "member": "tandt/train/images/00189.jpg",
+        "bytes": 440134,
+        "crc32": "17901c31",
+        "sha256": "f0235a36aa6c6c8417dc432fcc17a57fce29f62d615376ab96315850bf2fdc39"
+      },
+      {
+        "member": "tandt/train/images/00190.jpg",
+        "bytes": 453953,
+        "crc32": "c1120e7b",
+        "sha256": "b9782edd1fa83ce4adb55b57f989f8bd6e2916f9d4d63f6a773a09af100b315e"
+      },
+      {
+        "member": "tandt/train/images/00191.jpg",
+        "bytes": 451571,
+        "crc32": "bd876c43",
+        "sha256": "227232dbe4a9059163bd00f936172179bfe96918d661eb80cd49ae7080983e34"
+      },
+      {
+        "member": "tandt/train/images/00192.jpg",
+        "bytes": 462664,
+        "crc32": "602302d7",
+        "sha256": "231cd027de2ed4b23e70da8e1ee0073a0144c2da31113916152c8d694affe7f1"
+      },
+      {
+        "member": "tandt/train/images/00193.jpg",
+        "bytes": 471495,
+        "crc32": "f142a34a",
+        "sha256": "eca5084c48f649de7fea91447fd9b25e862f33aef8faca4dda5eec82f5eb12f9"
+      },
+      {
+        "member": "tandt/train/images/00194.jpg",
+        "bytes": 469864,
+        "crc32": "35720217",
+        "sha256": "944dabac08cfbe78a2078604ca64ba964b18dfabc3e78584b4ac538df6f148f6"
+      },
+      {
+        "member": "tandt/train/images/00195.jpg",
+        "bytes": 467586,
+        "crc32": "b1b495fa",
+        "sha256": "a8471b2ffd966d088c01beb1727df18bf515f784674beca73aa12bd310c66417"
+      },
+      {
+        "member": "tandt/train/images/00196.jpg",
+        "bytes": 450700,
+        "crc32": "0cb31099",
+        "sha256": "d0b3df6abf9c525e91b599d00c9f5f9292427dea9c149140b3885fc47d35aada"
+      },
+      {
+        "member": "tandt/train/images/00197.jpg",
+        "bytes": 395982,
+        "crc32": "953a7032",
+        "sha256": "04e699d52de3cfdcf15d736086749c8216bf7647a4542201f27db79537073289"
+      },
+      {
+        "member": "tandt/train/images/00198.jpg",
+        "bytes": 376067,
+        "crc32": "2d35bd96",
+        "sha256": "951b3caf90b84fa617d23cefc568c721ca754f8b677323029fee6b2c580d9c0e"
+      },
+      {
+        "member": "tandt/train/images/00199.jpg",
+        "bytes": 381504,
+        "crc32": "951f5f31",
+        "sha256": "dad7d8d88281ad6be1029a4e6bed7008351bd57d877bbbc5bb5ad2df7003a849"
+      },
+      {
+        "member": "tandt/train/images/00200.jpg",
+        "bytes": 437498,
+        "crc32": "47acb182",
+        "sha256": "962a399418654015393dc2b9837bcdbb0f2c40437d476ba96fdb49a16bb9e179"
+      },
+      {
+        "member": "tandt/train/images/00201.jpg",
+        "bytes": 456410,
+        "crc32": "5f65fef1",
+        "sha256": "7b396b93a9c4bc096e07ba36a8af56912092297b60afbf3d1ba288a5b26550c1"
+      },
+      {
+        "member": "tandt/train/images/00202.jpg",
+        "bytes": 482702,
+        "crc32": "e45dfa3e",
+        "sha256": "9405477c10c7aa05ded4b70f9e7c4ea77a7082753b85f6a1b5c003c4a5a9d610"
+      },
+      {
+        "member": "tandt/train/images/00203.jpg",
+        "bytes": 481154,
+        "crc32": "1fe036e7",
+        "sha256": "5e80fc7ede31bc8e144998fdb8321631b87fff497e9e7d03b726a41eff83bff7"
+      },
+      {
+        "member": "tandt/train/images/00204.jpg",
+        "bytes": 455089,
+        "crc32": "0a42d44f",
+        "sha256": "3073c0261812657e39c1b9cd2c80ba3859b3855f17d822c60092fb027668e66f"
+      },
+      {
+        "member": "tandt/train/images/00205.jpg",
+        "bytes": 432211,
+        "crc32": "4f08f52f",
+        "sha256": "d76e3226867ba06db36dc18bdd95fad5a7e14fd14b4cf22f0bc56829fbe4fbf6"
+      },
+      {
+        "member": "tandt/train/images/00206.jpg",
+        "bytes": 421846,
+        "crc32": "82fa097f",
+        "sha256": "a4e5c2bfb151447d742b093a029ac30fab45b7d7df3e208a0fdf62fa5449cdc8"
+      },
+      {
+        "member": "tandt/train/images/00207.jpg",
+        "bytes": 413408,
+        "crc32": "827a39ec",
+        "sha256": "5f6f5f2b35dd64e7d2995d4edff289edf9410e5c0514ca48cd5ddcb66ff2839f"
+      },
+      {
+        "member": "tandt/train/images/00208.jpg",
+        "bytes": 421108,
+        "crc32": "319c2727",
+        "sha256": "3a4ce7b0d64a1a7970db1967894d385a039bc7992723cf7b2bd6ddbac12505f8"
+      },
+      {
+        "member": "tandt/train/images/00209.jpg",
+        "bytes": 422670,
+        "crc32": "1a8c1634",
+        "sha256": "b39d2cba881d77ad64dd01df47049b19ba12e23294f35e638eaf9860da5748bd"
+      },
+      {
+        "member": "tandt/train/images/00210.jpg",
+        "bytes": 394664,
+        "crc32": "e63226f4",
+        "sha256": "14937e952e6c05cd079496ea76566a6e43d76f031706d9f98c89ad1708ee24e1"
+      },
+      {
+        "member": "tandt/train/images/00211.jpg",
+        "bytes": 397257,
+        "crc32": "c33cf1fd",
+        "sha256": "bde8f1461518e17f250cac3c2a6a4ad40f8e2f15b3ec16bc5124a169743ddbb9"
+      },
+      {
+        "member": "tandt/train/images/00212.jpg",
+        "bytes": 392702,
+        "crc32": "793652ed",
+        "sha256": "21d108b793942f7d15c174f10998617941ada76998b97c74eb8cd0744f7a7191"
+      },
+      {
+        "member": "tandt/train/images/00213.jpg",
+        "bytes": 381647,
+        "crc32": "64fe1f14",
+        "sha256": "23cb0a0b5f072035e136e881e7b9856e899f3f74b6d2660bdee0ea09b5b388a0"
+      },
+      {
+        "member": "tandt/train/images/00214.jpg",
+        "bytes": 388884,
+        "crc32": "697457e3",
+        "sha256": "d483383bd8003549c6a3698d0da81a40b34cf6377b24e5781b0750cbc7691933"
+      },
+      {
+        "member": "tandt/train/images/00215.jpg",
+        "bytes": 405442,
+        "crc32": "9f973ebc",
+        "sha256": "ee0b0ba1485b64762530688b1e45e8168067fc2a1fcd4bf01147870b7e8c24b2"
+      },
+      {
+        "member": "tandt/train/images/00216.jpg",
+        "bytes": 406514,
+        "crc32": "d7906012",
+        "sha256": "74522263843708229ce05e2594cdd61d8b18f80b532386bb5f5fd49f68fd81f3"
+      },
+      {
+        "member": "tandt/train/images/00217.jpg",
+        "bytes": 421965,
+        "crc32": "9de6dd7e",
+        "sha256": "f40570273a55916750bd6021dfca4c754bd0df92553e34cf98c9333aea375c1e"
+      },
+      {
+        "member": "tandt/train/images/00218.jpg",
+        "bytes": 415857,
+        "crc32": "6efb8f20",
+        "sha256": "8beb8f36b70002210e1c6a0c676f491a3ff93f8f6a74ea55d51c04a844b150be"
+      },
+      {
+        "member": "tandt/train/images/00219.jpg",
+        "bytes": 435079,
+        "crc32": "a3cadfc6",
+        "sha256": "e1ea124f41bb61179b7c1c9d074fe89fbc03b6218b7b72b431051488f50af07a"
+      },
+      {
+        "member": "tandt/train/images/00220.jpg",
+        "bytes": 432059,
+        "crc32": "abde7c06",
+        "sha256": "9124761fb8681361176986e9c412ac24a5507353cf8342c0d17512cef69e43c4"
+      },
+      {
+        "member": "tandt/train/images/00221.jpg",
+        "bytes": 442328,
+        "crc32": "612818e6",
+        "sha256": "96d69af4ad8082b1741e96d553343c58de37c8449847708b3eadc6bd8aad326f"
+      },
+      {
+        "member": "tandt/train/images/00222.jpg",
+        "bytes": 447457,
+        "crc32": "d9267c79",
+        "sha256": "ad4e22ca1820a23724e246b40058abd0d1d71d1ad7280bb70f2fe1a316133629"
+      },
+      {
+        "member": "tandt/train/images/00223.jpg",
+        "bytes": 439850,
+        "crc32": "a2ff4eb1",
+        "sha256": "4193788d15440323d35c2864a63db99a3d8dd18dad50e958f2764ed34fddc84c"
+      },
+      {
+        "member": "tandt/train/images/00224.jpg",
+        "bytes": 437929,
+        "crc32": "10dec421",
+        "sha256": "86e6f6e29394574d2ff5264d8cacb3aea52f7da4988559eed9ff4995ebee3726"
+      },
+      {
+        "member": "tandt/train/images/00225.jpg",
+        "bytes": 449308,
+        "crc32": "d4fa5e50",
+        "sha256": "c081031124a5233eb7e8dbcdce9b13709348e68603b0dd55b5e3cc237ed825e0"
+      },
+      {
+        "member": "tandt/train/images/00226.jpg",
+        "bytes": 461645,
+        "crc32": "dca0a49e",
+        "sha256": "5cb0c328cfd58aad1a62299f2d672e9f7626fa1224d903392561b5b2d7d53094"
+      },
+      {
+        "member": "tandt/train/images/00227.jpg",
+        "bytes": 465618,
+        "crc32": "d3535359",
+        "sha256": "141557dab39814f49896ba814da2496a749a0660eb3e1e75103ef501c2a324eb"
+      },
+      {
+        "member": "tandt/train/images/00228.jpg",
+        "bytes": 469657,
+        "crc32": "a9873216",
+        "sha256": "105117a57e13ccd2b85582bdeee368431ef44a5b6bb923ad71f97e1fb3184830"
+      },
+      {
+        "member": "tandt/train/images/00229.jpg",
+        "bytes": 439789,
+        "crc32": "f609f7b5",
+        "sha256": "d13918f11d637d7757c1a76855750d57393b39bf7415798db822ddb2919f646f"
+      },
+      {
+        "member": "tandt/train/images/00230.jpg",
+        "bytes": 372322,
+        "crc32": "58f600d3",
+        "sha256": "5b7c70954cd9ed1a4e314ba2bffa358292c88aeffe91e2a700776d38bba0d8de"
+      },
+      {
+        "member": "tandt/train/images/00231.jpg",
+        "bytes": 323341,
+        "crc32": "4be33146",
+        "sha256": "556b3416f698a5d3eecb1267809498df5b861080bc2c259e1ce6fb269fed385e"
+      },
+      {
+        "member": "tandt/train/images/00232.jpg",
+        "bytes": 331631,
+        "crc32": "b9a55c59",
+        "sha256": "48ec1dee2b17062e86cfba8606d04a5dcd6ba1f413a7f0a6ba967d7123387293"
+      },
+      {
+        "member": "tandt/train/images/00233.jpg",
+        "bytes": 385811,
+        "crc32": "f672cf3b",
+        "sha256": "4a355c653cc47e54d0133ff7af502ff1ff590af3e91a538acb31c5d6281355e0"
+      },
+      {
+        "member": "tandt/train/images/00234.jpg",
+        "bytes": 400294,
+        "crc32": "4d5fee80",
+        "sha256": "da5d07c42e2b789eb905547f09bbccbfb4a62759134faa2e0376bc7ad3f0ebfb"
+      },
+      {
+        "member": "tandt/train/images/00235.jpg",
+        "bytes": 400600,
+        "crc32": "9d5c233c",
+        "sha256": "a1c8b55a1072285caff9412e80af7c24591a63405f8b00781eeb7ba34eb7cc47"
+      },
+      {
+        "member": "tandt/train/images/00236.jpg",
+        "bytes": 406477,
+        "crc32": "5d7f4d8b",
+        "sha256": "eb5196e7e23aeb9a1d43891c2eb63654f77ea5086a0285b72c67536e7ec1c188"
+      },
+      {
+        "member": "tandt/train/images/00237.jpg",
+        "bytes": 408638,
+        "crc32": "c6e42484",
+        "sha256": "7780cd7ed0a251623096540f832f4a22b10c9b89547e37f23357c6cfcb61257d"
+      },
+      {
+        "member": "tandt/train/images/00238.jpg",
+        "bytes": 407175,
+        "crc32": "00d8a231",
+        "sha256": "13b43b228c4558edbcb735a552c16eb6bbac2afffbb6f00e53b12abeaef826ed"
+      },
+      {
+        "member": "tandt/train/images/00239.jpg",
+        "bytes": 405232,
+        "crc32": "1afc9eed",
+        "sha256": "42531e4493ecfc4b9192b713533b3d73af9710204a2b96cc5aba00ac68286e68"
+      },
+      {
+        "member": "tandt/train/images/00240.jpg",
+        "bytes": 399567,
+        "crc32": "55a05c6e",
+        "sha256": "5e69e2a22c202f82de2be0c20ded1f0270905b2ee537dac2fe975a3e12e02577"
+      },
+      {
+        "member": "tandt/train/images/00241.jpg",
+        "bytes": 398352,
+        "crc32": "29740baf",
+        "sha256": "cc499be6d9340389f9d080ad00f76c53d385dbe585a6de61868791ad69ae0331"
+      },
+      {
+        "member": "tandt/train/images/00242.jpg",
+        "bytes": 394023,
+        "crc32": "5096700d",
+        "sha256": "0cb80f5d7e89971bf447550e8a775317c9e1a607ac1d2504febbbfbeccec7a65"
+      },
+      {
+        "member": "tandt/train/images/00243.jpg",
+        "bytes": 405347,
+        "crc32": "cf53e1e8",
+        "sha256": "7100b566ca73fc33caaa50461a2770858f3c4b1019404f487a9d89024201ba59"
+      },
+      {
+        "member": "tandt/train/images/00244.jpg",
+        "bytes": 452787,
+        "crc32": "724f7751",
+        "sha256": "a46e1b4b4fc36d1a30ac00a0653e23ab74837bfa08f1d3171ae667d546a89921"
+      },
+      {
+        "member": "tandt/train/images/00245.jpg",
+        "bytes": 473583,
+        "crc32": "a6e99774",
+        "sha256": "d55271ddd23a00b95b9ba005790256cc6529e248477a8defaa27e91931696edd"
+      },
+      {
+        "member": "tandt/train/images/00246.jpg",
+        "bytes": 414545,
+        "crc32": "e82ca7ba",
+        "sha256": "24c4c0b710bc6b85bf91b4e27d69ae44cb92e2392f7b90b982333073fcc92541"
+      },
+      {
+        "member": "tandt/train/images/00247.jpg",
+        "bytes": 354455,
+        "crc32": "b86c3054",
+        "sha256": "983fdd8f1e194f471c5bc06e8c614501477a1c04d16692716e0fef3fcfc778d6"
+      },
+      {
+        "member": "tandt/train/images/00248.jpg",
+        "bytes": 347758,
+        "crc32": "53f6651f",
+        "sha256": "bf04ebebda68b1d73c15ce0b660ede0f51d20f216948318f12ff1230e988044e"
+      },
+      {
+        "member": "tandt/train/images/00249.jpg",
+        "bytes": 345411,
+        "crc32": "e0f00f85",
+        "sha256": "2ed527dd86f171f4de38bfae9077943d07fc4e21310fc7ead336bde73c109da7"
+      },
+      {
+        "member": "tandt/train/images/00250.jpg",
+        "bytes": 345442,
+        "crc32": "2fb45d23",
+        "sha256": "d2db07d33a3cb10e9d942dc1a48cecf43fd63c7d8d97ddaf2e7bb9e118e09d72"
+      },
+      {
+        "member": "tandt/train/images/00251.jpg",
+        "bytes": 362601,
+        "crc32": "87eecb1a",
+        "sha256": "bcaac1d038e728d29d3e4d8948ac4483c83f9e05ed5137a8bf9d27f5e4b90327"
+      },
+      {
+        "member": "tandt/train/images/00252.jpg",
+        "bytes": 357900,
+        "crc32": "d342833a",
+        "sha256": "5cb57ea6788f974dc38071eb8a7665ea6ca65b83449cab5aac51dd1e4ae14a6e"
+      },
+      {
+        "member": "tandt/train/images/00253.jpg",
+        "bytes": 355852,
+        "crc32": "5e3a6db9",
+        "sha256": "6daeaf0069577a4af0f76d018156490c03b7e202e328407b36365d630cb4d734"
+      },
+      {
+        "member": "tandt/train/images/00254.jpg",
+        "bytes": 358217,
+        "crc32": "cbc75709",
+        "sha256": "2e10d6119d79a500acedb2ceb58e39639f0231370d7a4982ef05534b3aa2c8c7"
+      },
+      {
+        "member": "tandt/train/images/00255.jpg",
+        "bytes": 362488,
+        "crc32": "6df128ee",
+        "sha256": "3692164edc2539841e2a8be3a29f499863273d8fe54c058171a53d86b26ee4cf"
+      },
+      {
+        "member": "tandt/train/images/00256.jpg",
+        "bytes": 363547,
+        "crc32": "cba68c11",
+        "sha256": "537db3f9e47f31e8807dd310f6d07a27fd278db236b110206d3d59d45d8afb7a"
+      },
+      {
+        "member": "tandt/train/images/00257.jpg",
+        "bytes": 370650,
+        "crc32": "20299dba",
+        "sha256": "13edb320e33e127156ffb21d79d0dc411f16fb5d8bf865d79348d972b8d4718a"
+      },
+      {
+        "member": "tandt/train/images/00258.jpg",
+        "bytes": 385868,
+        "crc32": "740db57b",
+        "sha256": "bd9edb611e3f61f43cffd8e03b475902e36c2f92d0cbd5010559a9f252d1ca65"
+      },
+      {
+        "member": "tandt/train/images/00259.jpg",
+        "bytes": 382612,
+        "crc32": "934a758e",
+        "sha256": "9420989a66dcf41eddb991b39dae37ef47cb2597da2ec63c8a8c0fc7a0acd23f"
+      },
+      {
+        "member": "tandt/train/images/00260.jpg",
+        "bytes": 359274,
+        "crc32": "e98c4b70",
+        "sha256": "8073cf4a6b2cf4b1ed46e26216cc200cbb507b6222e1604e23fb96cc76dca98c"
+      },
+      {
+        "member": "tandt/train/images/00261.jpg",
+        "bytes": 361843,
+        "crc32": "c345dd23",
+        "sha256": "c48bdaa9f7d41dcb5523d8cc49091125aeb3a6bb5c982f386bfefced19e48596"
+      },
+      {
+        "member": "tandt/train/images/00262.jpg",
+        "bytes": 371869,
+        "crc32": "d77d5673",
+        "sha256": "dd5eb59474f082da0e64a7dec2ff42ceb649ec2b86a59a7d243dd0b6a75c96ba"
+      },
+      {
+        "member": "tandt/train/images/00263.jpg",
+        "bytes": 412679,
+        "crc32": "7db348cc",
+        "sha256": "78b3ca645e0bf6c13d1e1b0b7ca757466ca92e1954e4044ad645833ce762bbb3"
+      },
+      {
+        "member": "tandt/train/images/00264.jpg",
+        "bytes": 470747,
+        "crc32": "40e05039",
+        "sha256": "67431b5e4bd2309296cd06925d6eb0a728c4f77ae1f8105202ff70479192550d"
+      },
+      {
+        "member": "tandt/train/images/00265.jpg",
+        "bytes": 472815,
+        "crc32": "3fc344d8",
+        "sha256": "d1bdf63e00a7fd59d2404701ee88ba4574e2d388266e6f1ad5f8d0e88ca5ff29"
+      },
+      {
+        "member": "tandt/train/images/00266.jpg",
+        "bytes": 416275,
+        "crc32": "36b9a795",
+        "sha256": "f4810ae6b051b077ff91aff21f79ab3d483958fa2f0bab59e7e44726a5cdb86c"
+      },
+      {
+        "member": "tandt/train/images/00267.jpg",
+        "bytes": 411771,
+        "crc32": "1f8a4993",
+        "sha256": "8e1aa28d80131a6273260d90b86b611aba7e485ad5c7532fdfa36ecf01ee11a0"
+      },
+      {
+        "member": "tandt/train/images/00268.jpg",
+        "bytes": 374485,
+        "crc32": "239f4b35",
+        "sha256": "7d20e01d915b990909ec4e558274ceda39f4c0f53b165b41315fb07e24fe04a2"
+      },
+      {
+        "member": "tandt/train/images/00269.jpg",
+        "bytes": 330247,
+        "crc32": "cd35e43d",
+        "sha256": "003fb32404d223b8ee5b9cea87471b89b3062aeeb56a04eda1512f892d45c4f1"
+      },
+      {
+        "member": "tandt/train/images/00270.jpg",
+        "bytes": 313811,
+        "crc32": "d39bf6a1",
+        "sha256": "c816d28ef40ba5d08309302121638d971b5da16e5401230acc10da0b7781565f"
+      },
+      {
+        "member": "tandt/train/images/00271.jpg",
+        "bytes": 338804,
+        "crc32": "973b65e7",
+        "sha256": "2c99e79af60d840167767b78e694a74a3e7c7bd2dcd3788a1e20e4aa9c62415a"
+      },
+      {
+        "member": "tandt/train/images/00272.jpg",
+        "bytes": 366008,
+        "crc32": "9d053b0e",
+        "sha256": "1b25521d949d21bc95926d122ec9ba4f4b9e11469e92a5346236ba389ba72365"
+      },
+      {
+        "member": "tandt/train/images/00273.jpg",
+        "bytes": 395255,
+        "crc32": "4d5e810f",
+        "sha256": "12495db9cc6ff9e0d49f145739d60f0200a78dbe453a95215110d83255740246"
+      },
+      {
+        "member": "tandt/train/images/00274.jpg",
+        "bytes": 429295,
+        "crc32": "713c76e7",
+        "sha256": "61634e404c967b734cb2c4e59dcaa61e3d8d26f2e75b4fb44ff11215d0a1ea87"
+      },
+      {
+        "member": "tandt/train/images/00275.jpg",
+        "bytes": 484946,
+        "crc32": "4b57b499",
+        "sha256": "33b878530ec3d915b4493e00101581e1acc18696e57907bdcd77b21a07c9e522"
+      },
+      {
+        "member": "tandt/train/images/00276.jpg",
+        "bytes": 508100,
+        "crc32": "b1516608",
+        "sha256": "72c1f17b3035bc0caac1a5bd83ed410faa06859841d293121b1771b687c21fa1"
+      },
+      {
+        "member": "tandt/train/images/00277.jpg",
+        "bytes": 490771,
+        "crc32": "9a6e7acc",
+        "sha256": "83fb38bf43e5845eed8ca273ac33674e17a52fd5e8df4f4b71acc68258b23735"
+      },
+      {
+        "member": "tandt/train/images/00278.jpg",
+        "bytes": 422961,
+        "crc32": "7ff8201a",
+        "sha256": "a23406a414a298051df0a72163f7c189902d74e04b83b4a5284c78aeb363b79b"
+      },
+      {
+        "member": "tandt/train/images/00279.jpg",
+        "bytes": 399224,
+        "crc32": "e5b4f0d2",
+        "sha256": "8f48d62b654eaf45065b670e8746ebc4e081f86af5d8d55c69f7b3a5fc17c3c7"
+      },
+      {
+        "member": "tandt/train/images/00280.jpg",
+        "bytes": 372231,
+        "crc32": "b2d32e60",
+        "sha256": "de15ebd01786ea52495c8603ff13ac39788c3b80d35185c6eb72b229fd47af33"
+      },
+      {
+        "member": "tandt/train/images/00281.jpg",
+        "bytes": 375179,
+        "crc32": "43c21a99",
+        "sha256": "283ee0655ce90dbe8360ce7423c493608d00b775d04e1fd20b2b85e0e6e02c03"
+      },
+      {
+        "member": "tandt/train/images/00282.jpg",
+        "bytes": 363511,
+        "crc32": "d3c87a5d",
+        "sha256": "1cd54d929f1762974e9e9e246d5694d2786955bfcfb2fd5589136ce8846bb0de"
+      },
+      {
+        "member": "tandt/train/images/00283.jpg",
+        "bytes": 369487,
+        "crc32": "358f6479",
+        "sha256": "2be64aa166d90fa38f236a2b1044cd302c172455132cbb477d4d26803d68cbe0"
+      },
+      {
+        "member": "tandt/train/images/00284.jpg",
+        "bytes": 393389,
+        "crc32": "6d4071fe",
+        "sha256": "d20e0a713bb96b60bdf2fb0a841abf94eea296caca1247d9fe2977b79952c2c7"
+      },
+      {
+        "member": "tandt/train/images/00285.jpg",
+        "bytes": 431339,
+        "crc32": "dd310cc2",
+        "sha256": "0f27a9c799d095a98b7363cb2f335e0e2dc68a3ba7e9e725bfe3a98b4a96ecef"
+      },
+      {
+        "member": "tandt/train/images/00286.jpg",
+        "bytes": 456406,
+        "crc32": "c2badf43",
+        "sha256": "7632d42a30c3391ceb5a7175bd348201de89088d93a9db7a0056e46e76e00444"
+      },
+      {
+        "member": "tandt/train/images/00287.jpg",
+        "bytes": 471324,
+        "crc32": "8dc23272",
+        "sha256": "652263bde8e200c604e0021122c5dc18eab6eb5ea2213c143ca75b66b4ba2c73"
+      },
+      {
+        "member": "tandt/train/images/00288.jpg",
+        "bytes": 478742,
+        "crc32": "a25282a8",
+        "sha256": "0132cd41e3f6062e7f8f5e944b57d43f84ea03b2b049b0e92b8ac4648c93fcb1"
+      },
+      {
+        "member": "tandt/train/images/00289.jpg",
+        "bytes": 480644,
+        "crc32": "cdaed8c0",
+        "sha256": "72510b870ec416ba52dd9bcd2a4cbc75918ec4b893aef77bc35aaf4aed0ab7de"
+      },
+      {
+        "member": "tandt/train/images/00290.jpg",
+        "bytes": 445293,
+        "crc32": "ff77da1d",
+        "sha256": "d6fbdb26f2045193b0bf89104ae2410f9aaeb1e15cfd1cc776d629ece3ecf252"
+      },
+      {
+        "member": "tandt/train/images/00291.jpg",
+        "bytes": 420882,
+        "crc32": "79e3e602",
+        "sha256": "88dc995ab3cabdfe84e5c06b0374f98c3c39fc4f30c7573371e283205deb63a8"
+      },
+      {
+        "member": "tandt/train/images/00292.jpg",
+        "bytes": 399575,
+        "crc32": "6982b384",
+        "sha256": "04a7470194771b071334922a38959242fec04d22a5b8ff401a01df7da23394b6"
+      },
+      {
+        "member": "tandt/train/images/00293.jpg",
+        "bytes": 397153,
+        "crc32": "d8028703",
+        "sha256": "ce7ee7c59828b266dd43c904a332f42e540077daf0c47da94f1faa5ade83bb3e"
+      },
+      {
+        "member": "tandt/train/images/00294.jpg",
+        "bytes": 397855,
+        "crc32": "a5a155a9",
+        "sha256": "d5251df2c7726e30b771936c3dd950c74909dcd358a7d4004cbe57c8992e3a08"
+      },
+      {
+        "member": "tandt/train/images/00295.jpg",
+        "bytes": 417006,
+        "crc32": "bdd11f05",
+        "sha256": "6280a04db476150fa36cf7b83888dd494c537e7d8c73232796036e7d7eab9633"
+      },
+      {
+        "member": "tandt/train/images/00296.jpg",
+        "bytes": 438400,
+        "crc32": "893c99fa",
+        "sha256": "9104fa7badebbc1a73bdaa7d50bb945f41ab1d881df189937023735ba9afae5a"
+      },
+      {
+        "member": "tandt/train/images/00297.jpg",
+        "bytes": 449360,
+        "crc32": "dcb582a5",
+        "sha256": "77ec60ff8e92280160a7408db49cd488a882e533a13b5e83b55679eddcf1efd8"
+      },
+      {
+        "member": "tandt/train/images/00298.jpg",
+        "bytes": 405925,
+        "crc32": "9cf2ec5c",
+        "sha256": "a92a351cc789c12d3946c4452a9a807c62ee2b7c4bd2c80fbabcf2c34040674a"
+      },
+      {
+        "member": "tandt/train/images/00299.jpg",
+        "bytes": 404858,
+        "crc32": "62ff2a77",
+        "sha256": "760481055955c17869e523d035651c24c36aefb88ec0b35129053960121fd777"
+      },
+      {
+        "member": "tandt/train/images/00300.jpg",
+        "bytes": 411837,
+        "crc32": "b0c6fb17",
+        "sha256": "93168420270a49cc35c95176d040ef38a1aba0e3734c2b51d3a71e3f1407b8d2"
+      },
+      {
+        "member": "tandt/train/images/00301.jpg",
+        "bytes": 429686,
+        "crc32": "27f0f2fd",
+        "sha256": "c8c84c95f59f2b505025d697a2a233843319785423366825e1e195e589c72712"
+      },
+      {
+        "member": "tandt/train/sparse/0/cameras.bin",
+        "bytes": 64,
+        "crc32": "0ebb55ae",
+        "sha256": "25d6f6bc51d126c680a5f5598bae17722d9b29030eb0b9b0b242406f508b9cc0"
+      },
+      {
+        "member": "tandt/train/sparse/0/images.bin",
+        "bytes": 73111698,
+        "crc32": "a1484d5a",
+        "sha256": "14e48a5bd9afc87ce7f46fbf093852a4ff2185b4b24d79bdcd3ad58db7a101e0"
+      },
+      {
+        "member": "tandt/train/sparse/0/points3D.bin",
+        "bytes": 19486218,
+        "crc32": "af24b470",
+        "sha256": "e54fc1d534ed7cc248442dbb567de1094ecca5c28c61a8c96986cc95766d706f"
+      },
+      {
+        "member": "tandt/train/sparse/0/project.ini",
+        "bytes": 4964,
+        "crc32": "0425f836",
+        "sha256": "8feceff72e7a4a62e46f8716c9cb8f7b54ab00192208ed13c113f254653da813"
+      }
+    ]
+  }
+}

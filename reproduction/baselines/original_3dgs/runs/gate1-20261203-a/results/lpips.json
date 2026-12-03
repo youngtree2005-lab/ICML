@@ -1,0 +1,56 @@
+{
+  "physical_gpu": 4,
+  "implementation_commit": "54c035f7834b564019656c3e3fcc3646292f727d",
+  "weights": {
+    "vgg16": {
+      "url": "https://download.pytorch.org/models/vgg16-397923af.pth",
+      "bytes": 553433881,
+      "sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"
+    },
+    "lpips_calibration": {
+      "url": "https://github.com/richzhang/PerceptualSimilarity/blob/c33f89e9f46522a584cf41d8880eb0afa982708b/lpips/weights/v0.1/vgg.pth",
+      "bytes": 7289,
+      "git_blob": "47e943cfacabf7040b4af8cf4084ab91177f1b88",
+      "sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868"
+    }
+  },
+  "views": [
+    {
+      "run": "view-1",
+      "id": "00001.jpg",
+      "lpips_vgg": 0.12547937035560608
+    },
+    {
+      "run": "subset-1",
+      "id": "00001.jpg",
+      "lpips_vgg": 0.12547937035560608
+    },
+    {
+      "run": "subset-1",
+      "id": "00009.jpg",
+      "lpips_vgg": 0.11082959175109863
+    },
+    {
+      "run": "subset-1",
+      "id": "00017.jpg",
+      "lpips_vgg": 0.09505119919776917
+    },
+    {
+      "run": "subset-2",
+      "id": "00001.jpg",
+      "lpips_vgg": 0.12547937035560608
+    },
+    {
+      "run": "subset-2",
+      "id": "00009.jpg",
+      "lpips_vgg": 0.11082959175109863
+    },
+    {
+      "run": "subset-2",
+      "id": "00017.jpg",
+      "lpips_vgg": 0.09505119919776917
+    }
+  ],
+  "peak_allocated_mib": 254.97216796875,
+  "wall_seconds": 1.7190202828496695
+}

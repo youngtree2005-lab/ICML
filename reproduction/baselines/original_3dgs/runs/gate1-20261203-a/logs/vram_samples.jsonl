@@ -1,0 +1,9 @@
+{"utc": "2026-12-03T10:17:01.121949+00:00", "physical_gpu": 4, "run": "view-1", "process_used_mib": 678}
+{"utc": "2026-12-03T10:17:02.462032+00:00", "physical_gpu": 4, "run": "view-1", "process_used_mib": 678}
+{"utc": "2026-12-03T10:17:03.767097+00:00", "physical_gpu": 4, "run": "view-1", "process_used_mib": 678}
+{"utc": "2026-12-03T10:17:08.933993+00:00", "physical_gpu": 4, "run": "subset-1", "process_used_mib": 678}
+{"utc": "2026-12-03T10:17:10.232154+00:00", "physical_gpu": 4, "run": "subset-1", "process_used_mib": 678}
+{"utc": "2026-12-03T10:17:11.555365+00:00", "physical_gpu": 4, "run": "subset-1", "process_used_mib": 678}
+{"utc": "2026-12-03T10:17:16.815747+00:00", "physical_gpu": 4, "run": "subset-2", "process_used_mib": 678}
+{"utc": "2026-12-03T10:17:18.141950+00:00", "physical_gpu": 4, "run": "subset-2", "process_used_mib": 678}
+{"utc": "2026-12-03T10:17:19.436979+00:00", "physical_gpu": 4, "run": "subset-2", "process_used_mib": 678}

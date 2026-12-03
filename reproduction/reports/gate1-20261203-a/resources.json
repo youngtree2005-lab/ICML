@@ -1,0 +1,40 @@
+{
+  "scope": "Application wall times including cold start, simulator and metric computation. GPU utilization integral was not measured.",
+  "application_wall_seconds": {
+    "4": {
+      "gs_view-1": 8.0,
+      "gs_subset-1": 8.0,
+      "gs_subset-2": 8.0,
+      "gs_lpips": 4.0,
+      "kernel_4": 3.0
+    },
+    "5": {
+      "bc_native-forward": 6.0,
+      "bc_episode-0": 101.0,
+      "bc_subset-1": 278.0,
+      "bc_subset-2": 283.0,
+      "kernel_5": 3.0
+    }
+  },
+  "application_wall_gpu_hours_sum": 0.195,
+  "server_working_directory_allocated_bytes_at_report": 25810800640,
+  "filesystem_free_bytes_at_report": 5113653977088,
+  "payload_bytes_named": {
+    "torch_wheelhouse_unique": 3877662943,
+    "gs_additional_packages": 51143058,
+    "bc_additional_packages": 488101901,
+    "scene_selected_ranges_with_index": 403888297,
+    "libero_demo_and_bert_inbound_and_staging": 1890417246,
+    "lpips_weights": 553441170,
+    "cuda_build_archives": 81298228,
+    "libero_source_archive": 243454641,
+    "private_mesa_deb": 3054136
+  },
+  "payload_sum_bytes": 7592461620,
+  "transfer_scope": "Known artifact payloads only. Excludes Git wire traffic, resolver metadata, retries, transport overhead and duplicated partial scene reads. No network-interface byte counter was attributed per run.",
+  "caps": {
+    "transfer_gib": 18,
+    "temporary_disk_gib": 70,
+    "gpu_hours": 3
+  }
+}

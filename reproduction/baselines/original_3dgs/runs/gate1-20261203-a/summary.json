@@ -1,0 +1,188 @@
+{
+  "baseline": "original_3dgs",
+  "level": "R2",
+  "run_id": "gate1-20261203-a",
+  "physical_gpu": 4,
+  "source_commit": "54c035f7834b564019656c3e3fcc3646292f727d",
+  "scene": "Tanks & Temples / Train",
+  "iteration": 30000,
+  "locally_trained_steps": 0,
+  "ply_sha256": "70e055d46f53636c83547a59c4998a0a27f64e42fceba45c6b78dfc77f52958d",
+  "ply_bytes": 254575516,
+  "resolution_factor": 2,
+  "total_test_views": 38,
+  "unique_test_views": 3,
+  "gaussian_count": 1026508,
+  "gaussian_parameter_bytes": 242255888,
+  "batches": {
+    "view-1": {
+      "wall_seconds": 5.259094597771764,
+      "peak_allocated_mib": 635.3857421875,
+      "views": [
+        {
+          "id": "00001.jpg",
+          "shape_chw": [
+            3,
+            272,
+            490
+          ],
+          "forward_seconds": 0.05521237850189209,
+          "psnr_db": 22.74675178527832,
+          "ssim": 0.8476560711860657,
+          "lpips_vgg": 0.12547937035560608,
+          "sha256_png": {
+            "render": "35cd0667473cc76223a17a93fb055769aa78109b7d1a1520ef2181728b2769e1",
+            "gt": "287b3f26994c3cad4c9a492ad1026a0e9d1a771393fd7895c5bd2f98a65f8d37"
+          }
+        }
+      ]
+    },
+    "subset-1": {
+      "wall_seconds": 4.916190527379513,
+      "peak_allocated_mib": 635.3857421875,
+      "views": [
+        {
+          "id": "00001.jpg",
+          "shape_chw": [
+            3,
+            272,
+            490
+          ],
+          "forward_seconds": 0.07201908342540264,
+          "psnr_db": 22.74675178527832,
+          "ssim": 0.8476560711860657,
+          "lpips_vgg": 0.12547937035560608,
+          "sha256_png": {
+            "render": "35cd0667473cc76223a17a93fb055769aa78109b7d1a1520ef2181728b2769e1",
+            "gt": "287b3f26994c3cad4c9a492ad1026a0e9d1a771393fd7895c5bd2f98a65f8d37"
+          }
+        },
+        {
+          "id": "00009.jpg",
+          "shape_chw": [
+            3,
+            272,
+            490
+          ],
+          "forward_seconds": 0.002568056806921959,
+          "psnr_db": 22.920272827148438,
+          "ssim": 0.8807680010795593,
+          "lpips_vgg": 0.11082959175109863,
+          "sha256_png": {
+            "render": "ede6a049f1101ed10317d20d37592e1eb12c4fa0159b7d1d5e02e3539b7bc8c5",
+            "gt": "7e3ea5f6c1988624768ce1d9c1f4f1715cc0661d11b485bc91523eb8e635c847"
+          }
+        },
+        {
+          "id": "00017.jpg",
+          "shape_chw": [
+            3,
+            272,
+            490
+          ],
+          "forward_seconds": 0.0044966693967580795,
+          "psnr_db": 24.51447296142578,
+          "ssim": 0.9106606841087341,
+          "lpips_vgg": 0.09505119919776917,
+          "sha256_png": {
+            "render": "edf403dc83733c9408b6e192b80244cd3adb4830b25a0e456d4478647cd492f1",
+            "gt": "bef7476951cb86644d3a13aeabe8bf677f2417c2afbe85c577d744a68e553a33"
+          }
+        }
+      ]
+    },
+    "subset-2": {
+      "wall_seconds": 4.874565027654171,
+      "peak_allocated_mib": 635.3857421875,
+      "views": [
+        {
+          "id": "00001.jpg",
+          "shape_chw": [
+            3,
+            272,
+            490
+          ],
+          "forward_seconds": 0.056182825937867165,
+          "psnr_db": 22.74675178527832,
+          "ssim": 0.8476560711860657,
+          "lpips_vgg": 0.12547937035560608,
+          "sha256_png": {
+            "render": "35cd0667473cc76223a17a93fb055769aa78109b7d1a1520ef2181728b2769e1",
+            "gt": "287b3f26994c3cad4c9a492ad1026a0e9d1a771393fd7895c5bd2f98a65f8d37"
+          }
+        },
+        {
+          "id": "00009.jpg",
+          "shape_chw": [
+            3,
+            272,
+            490
+          ],
+          "forward_seconds": 0.0025564823299646378,
+          "psnr_db": 22.920272827148438,
+          "ssim": 0.8807680010795593,
+          "lpips_vgg": 0.11082959175109863,
+          "sha256_png": {
+            "render": "ede6a049f1101ed10317d20d37592e1eb12c4fa0159b7d1d5e02e3539b7bc8c5",
+            "gt": "7e3ea5f6c1988624768ce1d9c1f4f1715cc0661d11b485bc91523eb8e635c847"
+          }
+        },
+        {
+          "id": "00017.jpg",
+          "shape_chw": [
+            3,
+            272,
+            490
+          ],
+          "forward_seconds": 0.004481060430407524,
+          "psnr_db": 24.51447296142578,
+          "ssim": 0.9106606841087341,
+          "lpips_vgg": 0.09505119919776917,
+          "sha256_png": {
+            "render": "edf403dc83733c9408b6e192b80244cd3adb4830b25a0e456d4478647cd492f1",
+            "gt": "bef7476951cb86644d3a13aeabe8bf677f2417c2afbe85c577d744a68e553a33"
+          }
+        }
+      ]
+    }
+  },
+  "subset_1_mean": {
+    "psnr_db": 23.393832524617512,
+    "ssim": 0.879694918791453,
+    "lpips_vgg": 0.11045338710149129
+  },
+  "repeat_checks": [
+    {
+      "id": "00001.jpg",
+      "identical_png": true,
+      "max_abs_metric_delta": 0.0
+    },
+    {
+      "id": "00009.jpg",
+      "identical_png": true,
+      "max_abs_metric_delta": 0.0
+    },
+    {
+      "id": "00017.jpg",
+      "identical_png": true,
+      "max_abs_metric_delta": 0.0
+    }
+  ],
+  "sampled_process_vram": {
+    "subset-1": {
+      "peak_process_mib_observed": 678,
+      "samples": 3
+    },
+    "subset-2": {
+      "peak_process_mib_observed": 678,
+      "samples": 3
+    },
+    "view-1": {
+      "peak_process_mib_observed": 678,
+      "samples": 3
+    }
+  },
+  "lpips_peak_allocated_mib": 254.97216796875,
+  "lpips_wall_seconds": 1.7190202828496695,
+  "scope": "Three fixed held-out views of one scene at half resolution; inference with the authors' checkpoint."
+}

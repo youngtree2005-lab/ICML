@@ -1,0 +1,82 @@
+{
+  "python_env": {
+    "utc_start": "2026-12-03T09:24:08Z",
+    "utc_end": "2026-12-03T09:24:41Z",
+    "exit": 0
+  },
+  "cuda_tools": {
+    "utc_start": "2026-12-03T09:24:08Z",
+    "utc_end": "2026-12-03T09:24:14Z",
+    "exit": 0
+  },
+  "gs_source": {
+    "utc_start": "2026-12-03T09:24:08Z",
+    "utc_end": "2026-12-03T09:32:58Z",
+    "exit": 0
+  },
+  "torch_stack": {
+    "utc_start": "2026-12-03T09:27:53Z",
+    "utc_end": "2026-12-03T09:34:40Z",
+    "exit": 1
+  },
+  "torch_stack_v2": {
+    "utc_start": "2026-12-03T09:34:40Z",
+    "utc_end": "2026-12-03T09:42:00Z",
+    "exit": 143
+  },
+  "torch_fast": {
+    "utc_start": "2026-12-03T09:42:00Z",
+    "utc_end": "2026-12-03T09:45:20Z",
+    "exit": 0
+  },
+  "gs_deps_resolve": {
+    "utc_start": "2026-12-03T09:42:00Z",
+    "utc_end": "2026-12-03T09:44:41Z",
+    "exit": 0
+  },
+  "gs_deps_fetch": {
+    "utc_start": "2026-12-03T09:47:42Z",
+    "utc_end": "2026-12-03T09:48:18Z",
+    "exit": 0
+  },
+  "gs_deps_and_build": {
+    "utc_start": "2026-12-03T09:50:34Z",
+    "utc_end": "2026-12-03T09:52:18Z",
+    "exit": 0
+  },
+  "gs_scene": {
+    "utc_start": "2026-12-03T09:24:08Z",
+    "utc_end": "2026-12-03T09:50:34Z",
+    "exit": 143
+  },
+  "gs_scene_parallel": {
+    "utc_start": "2026-12-03T09:47:42Z",
+    "utc_end": "2026-12-03T10:16:54Z",
+    "exit": 0
+  },
+  "gs_metric_weights": {
+    "utc_start": "2026-12-03T09:54:50Z",
+    "utc_end": "2026-12-03T09:56:17Z",
+    "exit": 0
+  },
+  "gs_view-1": {
+    "utc_start": "2026-12-03T10:16:56Z",
+    "utc_end": "2026-12-03T10:17:04Z",
+    "exit": 0
+  },
+  "gs_subset-1": {
+    "utc_start": "2026-12-03T10:17:04Z",
+    "utc_end": "2026-12-03T10:17:12Z",
+    "exit": 0
+  },
+  "gs_subset-2": {
+    "utc_start": "2026-12-03T10:17:12Z",
+    "utc_end": "2026-12-03T10:17:20Z",
+    "exit": 0
+  },
+  "gs_lpips": {
+    "utc_start": "2026-12-03T10:17:21Z",
+    "utc_end": "2026-12-03T10:17:25Z",
+    "exit": 0
+  }
+}

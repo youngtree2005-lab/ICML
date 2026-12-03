@@ -1,0 +1,6 @@
+VGG verified range lengths 12 / 66
+VGG verified range lengths 24 / 66
+VGG verified range lengths 36 / 66
+VGG verified range lengths 48 / 66
+VGG verified range lengths 60 / 66
+{"vgg16": {"url": "https://download.pytorch.org/models/vgg16-397923af.pth", "bytes": 553433881, "sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"}, "lpips_calibration": {"url": "https://github.com/richzhang/PerceptualSimilarity/blob/c33f89e9f46522a584cf41d8880eb0afa982708b/lpips/weights/v0.1/vgg.pth", "bytes": 7289, "git_blob": "47e943cfacabf7040b4af8cf4084ab91177f1b88", "sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868"}}
