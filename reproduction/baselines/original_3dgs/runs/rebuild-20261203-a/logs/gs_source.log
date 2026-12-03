@@ -1,0 +1,27 @@
+From https://github.com/graphdeco-inria/gaussian-splatting
+ * branch            54c035f7834b564019656c3e3fcc3646292f727d -> FETCH_HEAD
+Submodule 'submodules/diff-gaussian-rasterization' (https://github.com/graphdeco-inria/diff-gaussian-rasterization.git) registered for path 'submodules/diff-gaussian-rasterization'
+Submodule 'submodules/fused-ssim' (https://github.com/rahul-goel/fused-ssim.git) registered for path 'submodules/fused-ssim'
+Submodule 'submodules/simple-knn' (https://gitlab.inria.fr/bkerbl/simple-knn.git) registered for path 'submodules/simple-knn'
+Cloning into '${RUN}/repos/original_3dgs/submodules/diff-gaussian-rasterization'...
+Cloning into '${RUN}/repos/original_3dgs/submodules/fused-ssim'...
+Cloning into '${RUN}/repos/original_3dgs/submodules/simple-knn'...
+From https://github.com/graphdeco-inria/diff-gaussian-rasterization
+ * branch            9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0 -> FETCH_HEAD
+Submodule path 'submodules/diff-gaussian-rasterization': checked out '9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0'
+Submodule 'third_party/glm' (https://github.com/g-truc/glm.git) registered for path 'submodules/diff-gaussian-rasterization/third_party/glm'
+Cloning into '${RUN}/repos/original_3dgs/submodules/diff-gaussian-rasterization/third_party/glm'...
+From https://github.com/g-truc/glm
+ * branch            5c46b9c07008ae65cb81ab79cd677ecc1934b903 -> FETCH_HEAD
+Submodule path 'submodules/diff-gaussian-rasterization/third_party/glm': checked out '5c46b9c07008ae65cb81ab79cd677ecc1934b903'
+From https://github.com/rahul-goel/fused-ssim
+ * branch            1272e21a282342e89537159e4bad508b19b34157 -> FETCH_HEAD
+Submodule path 'submodules/fused-ssim': checked out '1272e21a282342e89537159e4bad508b19b34157'
+Submodule path 'submodules/simple-knn': checked out '86710c2d4b46680c02301765dd79e465819c8f19'
+-d8856f60c5384cc1975439193bb627d77d917d77 SIBR_viewers
+ 9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0 submodules/diff-gaussian-rasterization (9c5c202)
+ 5c46b9c07008ae65cb81ab79cd677ecc1934b903 submodules/diff-gaussian-rasterization/third_party/glm (5c46b9c)
+ 1272e21a282342e89537159e4bad508b19b34157 submodules/fused-ssim (1272e21)
+ 86710c2d4b46680c02301765dd79e465819c8f19 submodules/simple-knn (heads/main)
+203670066	${RUN}/repos/original_3dgs
+original_3dgs 54c035f7834b564019656c3e3fcc3646292f727d ready

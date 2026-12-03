@@ -1,0 +1,60 @@
+torch files 28 reserved bytes 3877662943 ranges 327
+ranges 12 / 327
+ranges 24 / 327
+ranges 36 / 327
+ranges 48 / 327
+ranges 60 / 327
+ranges 72 / 327
+ranges 84 / 327
+ranges 96 / 327
+ranges 108 / 327
+ranges 120 / 327
+ranges 132 / 327
+ranges 144 / 327
+ranges 156 / 327
+ranges 168 / 327
+ranges 180 / 327
+ranges 192 / 327
+ranges 204 / 327
+ranges 216 / 327
+ranges 228 / 327
+range retry torch 12582912 download-r2.pytorch.org ConnectionResetError
+range retry torch 163577856 download-r2.pytorch.org ConnectionResetError
+range retry torch 113246208 download-r2.pytorch.org ConnectionResetError
+range retry torch 100663296 download-r2.pytorch.org ConnectionResetError
+ranges 240 / 327
+ranges 252 / 327
+ranges 264 / 327
+ranges 276 / 327
+ranges 288 / 327
+ranges 300 / 327
+ranges 312 / 327
+ranges 324 / 327
+verified Pillow-9.5.0-cp310-cp310-manylinux_2_28_x86_64.whl 3415623
+verified filelock-4.1.0-py3-none-any.whl 133003
+verified fsspec-2026.9.0-py3-none-any.whl 221738
+verified jinja2-3.1.6-py3-none-any.whl 134899
+verified markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 20712
+verified mpmath-1.3.0-py3-none-any.whl 536198
+verified networkx-3.4.2-py3-none-any.whl 1723263
+verified numpy-1.23.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 17059657
+verified nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl 609620630
+verified nvidia_cuda_cupti_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 10237547
+verified nvidia_cuda_nvrtc_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl 88024585
+verified nvidia_cuda_runtime_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 954762
+verified nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl 726851421
+verified nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 193118795
+verified nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 1197801
+verified nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl 63618038
+verified nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl 260373342
+verified nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 292064180
+verified nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl 156785796
+verified nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 201319755
+verified nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl 39243473
+verified nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 89896
+verified setuptools-84.2.1-py3-none-any.whl 876263
+verified sympy-1.14.0-py3-none-any.whl 6299353
+verified torch-2.7.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl 1039365846
+verified torchvision-0.22.1+cu128-cp310-cp310-manylinux_2_28_x86_64.whl 8730539
+verified triton-3.3.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl 155600257
+verified typing_extensions-4.16.0-py3-none-any.whl 45571

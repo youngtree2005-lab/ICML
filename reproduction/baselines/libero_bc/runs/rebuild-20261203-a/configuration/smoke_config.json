@@ -1,0 +1,46 @@
+{
+  "baseline": "LIBERO BCTransformerPolicy",
+  "repo": "https://github.com/Lifelong-Robot-Learning/LIBERO",
+  "commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "policy": "bc_transformer_policy",
+  "lifelong": "multitask",
+  "suite": "libero_spatial",
+  "task_order_index": 0,
+  "task_id": 0,
+  "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+  "demonstration": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+  "dataset_hf_revision": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
+  "dataset_sha256": "ff6f26121653c77280eb40a38773a74141c11a8509f3466058cb56dd2cc60ead",
+  "smoke_init_state_indices": [
+    0,
+    1,
+    2
+  ],
+  "smoke_total_repetitions": 2,
+  "seed": 100,
+  "policy_raw_input": {
+    "agentview_rgb": [
+      128,
+      128,
+      3
+    ],
+    "eye_in_hand_rgb": [
+      128,
+      128,
+      3
+    ],
+    "proprio": [
+      "gripper_states",
+      "joint_states"
+    ],
+    "depth": false,
+    "history_length": 10,
+    "control_hz": 20,
+    "action_dim": 7
+  },
+  "gpu_physical": 5,
+  "renderer_device": "resolve by EGL/CUDA PCI or UUID before enabling GPU rendering; CPU software fallback must be labeled",
+  "pretrained_checkpoint": null,
+  "success_rate_allowed": false,
+  "stage": "plan"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "file": "joblib-1.4.2-py3-none-any.whl",
+    "package": "joblib",
+    "sha256": "06d478d5674cbc267e7496a410ee875abd68e4340feff4490bcb7afb88060ae6",
+    "size": 301817,
+    "url": "https://files.pythonhosted.org/packages/91/29/df4b9b42f2be0b623cbd5e2140cafcaa2bef0759a00b7b70104dcfe2fb51/joblib-1.4.2-py3-none-any.whl",
+    "version": "1.4.2"
+  },
+  {
+    "file": "opencv_python_headless-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "package": "opencv-python-headless",
+    "sha256": "377d08a7e48a1405b5e84afcbe4798464ce7ee17081c1c23619c8b398ff18295",
+    "size": 49858781,
+    "url": "https://files.pythonhosted.org/packages/d1/09/248f86a404567303cdf120e4a301f389b68e3b18e5c0cc428de327da609c/opencv_python_headless-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "version": "4.10.0.84"
+  },
+  {
+    "file": "plyfile-1.0.3-py3-none-any.whl",
+    "package": "plyfile",
+    "sha256": "66255dca882553f1fcd0c01fd8444bb4c6cf3965c7659106bf7c6c1ac6793a08",
+    "size": 23562,
+    "url": "https://files.pythonhosted.org/packages/8b/ab/8be662b4070c14789f7c18f5f92c8a862a05a59755b88c546651bfa1b38b/plyfile-1.0.3-py3-none-any.whl",
+    "version": "1.0.3"
+  },
+  {
+    "file": "setuptools-68.2.2-py3-none-any.whl",
+    "package": "setuptools",
+    "sha256": "b454a35605876da60632df1a60f736524eb73cc47bbc9f3f1ef1b644de74fd2a",
+    "size": 807864,
+    "url": "https://files.pythonhosted.org/packages/bb/26/7945080113158354380a12ce26873dd6c1ebd88d47f5bc24e2c5bb38c16a/setuptools-68.2.2-py3-none-any.whl",
+    "version": "68.2.2"
+  },
+  {
+    "file": "tqdm-4.67.1-py3-none-any.whl",
+    "package": "tqdm",
+    "sha256": "26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2",
+    "size": 78540,
+    "url": "https://files.pythonhosted.org/packages/d0/30/dc54f88dd4a2b5dc8a0279bdd7270e735851848b762aeb1c1184ed1f6b14/tqdm-4.67.1-py3-none-any.whl",
+    "version": "4.67.1"
+  },
+  {
+    "file": "wheel-0.45.1-py3-none-any.whl",
+    "package": "wheel",
+    "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248",
+    "size": 72494,
+    "url": "https://files.pythonhosted.org/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl",
+    "version": "0.45.1"
+  }
+]

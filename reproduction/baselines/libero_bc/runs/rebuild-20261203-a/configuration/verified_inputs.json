@@ -1,0 +1,36 @@
+{
+  "dataset_revision": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
+  "bert_revision": "cd5ef92a9fb2f889e972770a36d4ed042daf221e",
+  "files": [
+    {
+      "file": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "bytes": 508779600,
+      "sha256": "ff6f26121653c77280eb40a38773a74141c11a8509f3466058cb56dd2cc60ead"
+    },
+    {
+      "file": "config.json",
+      "bytes": 570,
+      "sha256": "8b73abed2d67075fd3ec0f840aa53d9cccdc9169c04a7da135c07e721910ed74"
+    },
+    {
+      "file": "pytorch_model.bin",
+      "bytes": 435779157,
+      "sha256": "d6992b8cd27d7a132eafce6a8210272329a371b1c762d453588795dd3835593e"
+    },
+    {
+      "file": "tokenizer.json",
+      "bytes": 435797,
+      "sha256": "5b3360be30cdf39081153cf9d30bfb0503c011462fc9f77f097127c83ef0f4d9"
+    },
+    {
+      "file": "tokenizer_config.json",
+      "bytes": 49,
+      "sha256": "0f6d13e6f4da6f9e24f22ada6bc3be571123d858d7c0c05a8a7cd55a9c23c2e8"
+    },
+    {
+      "file": "vocab.txt",
+      "bytes": 213450,
+      "sha256": "eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02"
+    }
+  ]
+}

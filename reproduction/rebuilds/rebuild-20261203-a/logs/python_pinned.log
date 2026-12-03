@@ -1,0 +1,115 @@
+verified conda distribution payload 25 40034326
+Transaction
+
+  Prefix: ${RUN}/tools/py310
+
+  Updating specs:
+
+   - _openmp_mutex==4.5=20_gnu
+   - bzip2==1.0.8=hda65f42_10
+   - ca-certificates==2026.11.20=hbd8a1cb_0
+   - ld_impl_linux-64==2.46.1=default_hbd61a6d_103
+   - libexpat==2.11.0=hd2095e1_0
+   - libffi==3.7.0=h81df57d_1
+   - libgcc==16.2.0=ha9f2e26_7
+   - libgomp==16.2.0=he0feb66_7
+   - liblzma==5.8.3=hb03c661_1
+   - libnsl==2.0.1=hb9d3cd8_1
+   - libsqlite==3.54.1=h0737f62_101
+   - libuuid==2.42.4=hcfc3c73_1
+   - libxcrypt==4.4.38=h280c20c_0
+   - libzlib==1.3.2=h25fd6f3_3
+   - ncurses==6.6=hdb14827_1
+   - openssl==3.6.5=h781a0a9_0
+   - packaging==26.4=pyhc364b38_0
+   - pip==26.2.1=pyh8b19718_0
+   - python==3.10.16=habfa6aa_3_cpython
+   - readline==8.3=hd6e31c0_1
+   - setuptools==84.0.0=pyh332efcf_0
+   - tk==8.6.13=noxft_h1df4ec4_4
+   - tzdata==2026e=h5d301ff_0
+   - wheel==0.48.0=pyhd8ed1ab_0
+   - zstd==1.5.7=hb78ec9c_7
+
+
+  Package                Version  Build                 Channel                                                                       Size
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Install:
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex            4.5  20_gnu                ${RUN}/cache/python-bootstrap         
+  + bzip2                  1.0.8  hda65f42_10           ${RUN}/cache/python-bootstrap         
+  + ca-certificates   2026.11.20  hbd8a1cb_0            ${RUN}/cache/python-bootstrap         
+  + ld_impl_linux-64      2.46.1  default_hbd61a6d_103  ${RUN}/cache/python-bootstrap         
+  + libexpat              2.11.0  hd2095e1_0            ${RUN}/cache/python-bootstrap         
+  + libffi                 3.7.0  h81df57d_1            ${RUN}/cache/python-bootstrap         
+  + libgcc                16.2.0  ha9f2e26_7            ${RUN}/cache/python-bootstrap         
+  + libgomp               16.2.0  he0feb66_7            ${RUN}/cache/python-bootstrap         
+  + liblzma                5.8.3  hb03c661_1            ${RUN}/cache/python-bootstrap         
+  + libnsl                 2.0.1  hb9d3cd8_1            ${RUN}/cache/python-bootstrap         
+  + libsqlite             3.54.1  h0737f62_101          ${RUN}/cache/python-bootstrap         
+  + libuuid               2.42.4  hcfc3c73_1            ${RUN}/cache/python-bootstrap         
+  + libxcrypt             4.4.38  h280c20c_0            ${RUN}/cache/python-bootstrap         
+  + libzlib                1.3.2  h25fd6f3_3            ${RUN}/cache/python-bootstrap         
+  + ncurses                  6.6  hdb14827_1            ${RUN}/cache/python-bootstrap         
+  + openssl                3.6.5  h781a0a9_0            ${RUN}/cache/python-bootstrap         
+  + packaging               26.4  pyhc364b38_0          ${RUN}/cache/python-bootstrap         
+  + pip                   26.2.1  pyh8b19718_0          ${RUN}/cache/python-bootstrap         
+  + python               3.10.16  habfa6aa_3_cpython    ${RUN}/cache/python-bootstrap         
+  + readline                 8.3  hd6e31c0_1            ${RUN}/cache/python-bootstrap         
+  + setuptools            84.0.0  pyh332efcf_0          ${RUN}/cache/python-bootstrap         
+  + tk                    8.6.13  noxft_h1df4ec4_4      ${RUN}/cache/python-bootstrap         
+  + tzdata                 2026e  h5d301ff_0            ${RUN}/cache/python-bootstrap         
+  + wheel                 0.48.0  pyhd8ed1ab_0          ${RUN}/cache/python-bootstrap         
+  + zstd                   1.5.7  hb78ec9c_7            ${RUN}/cache/python-bootstrap         
+
+  Summary:
+
+  Install: 25 packages
+
+  Total download: 0 B
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+Transaction starting
+Linking _openmp_mutex-4.5-20_gnu
+Linking bzip2-1.0.8-hda65f42_10
+Linking ca-certificates-2026.11.20-hbd8a1cb_0
+Linking ld_impl_linux-64-2.46.1-default_hbd61a6d_103
+Linking libexpat-2.11.0-hd2095e1_0
+Linking libffi-3.7.0-h81df57d_1
+Linking libgcc-16.2.0-ha9f2e26_7
+Linking libgomp-16.2.0-he0feb66_7
+Linking liblzma-5.8.3-hb03c661_1
+Linking libnsl-2.0.1-hb9d3cd8_1
+Linking libsqlite-3.54.1-h0737f62_101
+Linking libuuid-2.42.4-hcfc3c73_1
+Linking libxcrypt-4.4.38-h280c20c_0
+Linking libzlib-1.3.2-h25fd6f3_3
+Linking ncurses-6.6-hdb14827_1
+Linking openssl-3.6.5-h781a0a9_0
+Linking packaging-26.4-pyhc364b38_0
+Linking pip-26.2.1-pyh8b19718_0
+Linking python-3.10.16-habfa6aa_3_cpython
+Linking readline-8.3-hd6e31c0_1
+Linking setuptools-84.0.0-pyh332efcf_0
+Linking tk-8.6.13-noxft_h1df4ec4_4
+Linking tzdata-2026e-h5d301ff_0
+Linking wheel-0.48.0-pyhd8ed1ab_0
+Linking zstd-1.5.7-hb78ec9c_7
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    micromamba activate ${RUN}/tools/py310
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p ${RUN}/tools/py310 mycommand
+
+3.10.16 | packaged by conda-forge | (main, Apr  8 2025, 20:53:32) [GCC 13.3.0] ${RUN}/envs/gs_base
+3.10.16 | packaged by conda-forge | (main, Apr  8 2025, 20:53:32) [GCC 13.3.0] ${RUN}/envs/libero_bc

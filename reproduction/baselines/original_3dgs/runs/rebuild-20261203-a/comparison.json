@@ -1,0 +1,49 @@
+{
+  "baseline": "original_3dgs",
+  "camera": "00001.jpg",
+  "checks": {
+    "input_member_hashes": true,
+    "physical_gpu_4": true,
+    "pngs_match_current_record": true,
+    "pngs_match_gate1": true,
+    "same_camera_and_image_shape": true,
+    "same_installed_versions": true,
+    "same_metrics": true,
+    "scene_and_renderer": true,
+    "source": true
+  },
+  "gaussians": 1026508,
+  "input_members": 308,
+  "metrics": {
+    "psnr_db": {
+      "abs_delta": 0.0,
+      "current": 22.74675178527832,
+      "reference": 22.74675178527832
+    },
+    "ssim": {
+      "abs_delta": 0.0,
+      "current": 0.8476560711860657,
+      "reference": 0.8476560711860657
+    }
+  },
+  "packages": {
+    "current_count": 37,
+    "differences": {},
+    "reference_count": 37
+  },
+  "passed": true,
+  "peak_allocated_mib": 635.3857421875,
+  "reference_run": "gate1-20261203-a",
+  "run_id": "rebuild-20261203-a",
+  "sha256_png": {
+    "gt": "287b3f26994c3cad4c9a492ad1026a0e9d1a771393fd7895c5bd2f98a65f8d37",
+    "render": "35cd0667473cc76223a17a93fb055769aa78109b7d1a1520ef2181728b2769e1"
+  },
+  "shape_chw": [
+    3,
+    272,
+    490
+  ],
+  "source_commit": "54c035f7834b564019656c3e3fcc3646292f727d",
+  "wall_seconds": 5.306079093366861
+}

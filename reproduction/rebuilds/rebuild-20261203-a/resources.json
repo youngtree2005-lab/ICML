@@ -1,0 +1,38 @@
+{
+  "limits": {
+    "transfer_gib": 12,
+    "scratch_gib": 40,
+    "gpu_hours_per_card": 0.5
+  },
+  "acceptance_process_windows": {
+    "gs": {
+      "start": "2026-12-03T12:59:51Z",
+      "end": "2026-12-03T13:00:02Z",
+      "elapsed_seconds": 11.0
+    },
+    "bc": {
+      "start": "2026-12-03T12:44:38Z",
+      "end": "2026-12-03T12:44:49Z",
+      "elapsed_seconds": 11.0
+    }
+  },
+  "scratch_sampled_max_bytes": 25356554240,
+  "sample_count": 73,
+  "first_sample_utc": "2026-12-03T12:23:49.196343+00:00",
+  "last_sample_utc": "2026-12-03T13:00:08.225463+00:00",
+  "scratch_last_sample_bytes": 25356554240,
+  "reference_named_payload_bytes": {
+    "torch_wheelhouse_unique": 3877662943,
+    "gs_additional_packages": 51143058,
+    "bc_additional_packages": 488101901,
+    "scene_selected_ranges_with_index": 403888297,
+    "libero_demo_and_bert_inbound_and_staging": 1890417246,
+    "lpips_weights": 553441170,
+    "cuda_build_archives": 81298228,
+    "libero_source_archive": 243454641,
+    "private_mesa_deb": 3054136
+  },
+  "unique_conda_package_bytes": 40034326,
+  "network_meter": "Named artifacts are available. Instance-wide wire traffic and transient network overhead were not continuously metered.",
+  "gpu_meter": "Windows include GPU probe and native acceptance. Dependency waiting is excluded. CUDA compilation includes a separate import/device-capability check."
+}

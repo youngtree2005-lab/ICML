@@ -1,0 +1,48 @@
+{
+  "action": [
+    0.5701630115509033,
+    1.6301987171173096,
+    -0.710516631603241,
+    -0.6562462449073792,
+    0.4324439764022827,
+    -0.870797336101532,
+    -0.6963483095169067
+  ],
+  "baseline": "libero_bc",
+  "checks": {
+    "complete": true,
+    "physical_gpu_5": true,
+    "random_weights_and_inference": true,
+    "renderer_ready": true,
+    "same_action": true,
+    "same_demo": true,
+    "same_inputs_and_stack": true,
+    "same_installed_versions": true
+  },
+  "dataset_sequences": 5068,
+  "demo_sha256": "ff6f26121653c77280eb40a38773a74141c11a8509f3466058cb56dd2cc60ead",
+  "forward_seconds": 0.32712422311306,
+  "max_abs_action_delta": 0.0,
+  "packages": {
+    "current_count": 115,
+    "differences": {},
+    "reference_count": 115
+  },
+  "passed": true,
+  "peak_allocated_mib": 31.09228515625,
+  "reference_action": [
+    0.5701630115509033,
+    1.6301987171173096,
+    -0.710516631603241,
+    -0.6562462449073792,
+    0.4324439764022827,
+    -0.870797336101532,
+    -0.6963483095169067
+  ],
+  "reference_run": "gate1-20261203-a",
+  "run_id": "rebuild-20261203-a",
+  "seed": 100,
+  "source_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "task_success_rate": null,
+  "weight_kind": "seeded_initialization"
+}

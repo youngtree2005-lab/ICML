@@ -1,0 +1,44 @@
+{
+  "sample_utc": "2026-12-03T12:28:47.847068+00:00",
+  "distro": "Ubuntu 20.04.6 LTS",
+  "machine": "x86_64",
+  "system_python": "3.8.10",
+  "source_gcc": "9.4.0",
+  "ninja": "1.11.1.git.kitware.jobserver-1",
+  "nvcc": [
+    "Cuda compilation tools, release 12.8, V12.8.93",
+    "Build cuda_12.8.r12.8/compiler.35583870_0"
+  ],
+  "physical_gpu_fields": [
+    "index",
+    "name",
+    "driver",
+    "memory_total_mib",
+    "memory_free_mib"
+  ],
+  "physical_gpus": [
+    [
+      "4",
+      "NVIDIA GeForce RTX 5090",
+      "580.95.05",
+      "32607",
+      "32110"
+    ],
+    [
+      "5",
+      "NVIDIA GeForce RTX 5090",
+      "580.95.05",
+      "32607",
+      "32110"
+    ]
+  ],
+  "filesystem_available_bytes": 5144662237184,
+  "filesystem_available_scope": "scratch filesystem, not a personal quota",
+  "source_commits": {
+    "original_3dgs": "54c035f7834b564019656c3e3fcc3646292f727d",
+    "libero_bc": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+  },
+  "libero_tree": "99f4ada3f1d62e026fc9ff2390eb4ff8a1760e60",
+  "source_metadata_pack_sha256": "25177fcebcab8d7021f63213c381019837460d340b105b053f43b5ccfe065df1",
+  "mesa_deb_sha256": "e0ac0f44feabbd8754622e8de5337c5fafb5af6ea0666543075472397a6461a7"
+}

@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "${RUN}/tools/lock_python_bootstrap.py", line 49, in <module>
+    main()
+  File "${RUN}/tools/lock_python_bootstrap.py", line 39, in main
+    records = [f.result() for f in [pool.submit(lookup, *row) for row in packages]]
+  File "${RUN}/tools/lock_python_bootstrap.py", line 39, in <listcomp>
+    records = [f.result() for f in [pool.submit(lookup, *row) for row in packages]]
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 444, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 389, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.8/concurrent/futures/thread.py", line 57, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "${RUN}/tools/lock_python_bootstrap.py", line 14, in lookup
+    entries = json.load(res)["distributions"]
+  File "/usr/lib/python3.8/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+  File "/usr/lib/python3.8/http/client.py", line 472, in read
+    s = self._safe_read(self.length)
+  File "/usr/lib/python3.8/http/client.py", line 613, in _safe_read
+    data = self.fp.read(amt)
+  File "/usr/lib/python3.8/socket.py", line 669, in readinto
+    return self._sock.recv_into(b)
+  File "/usr/lib/python3.8/ssl.py", line 1270, in recv_into
+    return self.read(nbytes, buffer)
+  File "/usr/lib/python3.8/ssl.py", line 1128, in read
+    return self._sslobj.read(len, buffer)
+socket.timeout: The read operation timed out

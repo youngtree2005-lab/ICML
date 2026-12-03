@@ -1,0 +1,152 @@
+{
+  "bc_accept": {
+    "queued_utc": "2026-12-03T12:19:49Z",
+    "finished_utc": "2026-12-03T12:22:09Z",
+    "exit": 20
+  },
+  "bc_compare": {
+    "queued_utc": "2026-12-03T12:30:41Z",
+    "finished_utc": "2026-12-03T12:44:49Z",
+    "exit": 0
+  },
+  "bc_fetch": {
+    "queued_utc": "2026-12-03T12:06:06Z",
+    "finished_utc": "2026-12-03T12:08:20Z",
+    "exit": 0
+  },
+  "bc_install": {
+    "queued_utc": "2026-12-03T12:06:06Z",
+    "finished_utc": "2026-12-03T12:22:06Z",
+    "exit": 20
+  },
+  "bc_pinned": {
+    "queued_utc": "2026-12-03T12:22:02Z",
+    "finished_utc": "2026-12-03T12:44:35Z",
+    "exit": 0
+  },
+  "bc_rebuild_accept": {
+    "queued_utc": "2026-12-03T12:22:02Z",
+    "finished_utc": "2026-12-03T12:44:49Z",
+    "exit": 0
+  },
+  "bc_source": {
+    "queued_utc": "2026-12-03T12:01:10Z",
+    "finished_utc": "2026-12-03T12:02:03Z",
+    "exit": 0
+  },
+  "bootstrap_lock": {
+    "queued_utc": "2026-12-03T12:15:25Z",
+    "finished_utc": "2026-12-03T12:15:57Z",
+    "exit": 1
+  },
+  "bootstrap_lock_retry": {
+    "queued_utc": "2026-12-03T12:18:01Z",
+    "finished_utc": "2026-12-03T12:19:13Z",
+    "exit": 0
+  },
+  "cuda_tools": {
+    "queued_utc": "2026-12-03T12:01:10Z",
+    "finished_utc": "2026-12-03T12:01:17Z",
+    "exit": 0
+  },
+  "gs_accept": {
+    "queued_utc": "2026-12-03T12:19:49Z",
+    "finished_utc": "2026-12-03T12:22:13Z",
+    "exit": 20
+  },
+  "gs_build": {
+    "queued_utc": "2026-12-03T12:06:06Z",
+    "finished_utc": "2026-12-03T12:22:10Z",
+    "exit": 20
+  },
+  "gs_compare": {
+    "queued_utc": "2026-12-03T12:30:41Z",
+    "finished_utc": "2026-12-03T13:00:06Z",
+    "exit": 0
+  },
+  "gs_fetch": {
+    "queued_utc": "2026-12-03T12:06:06Z",
+    "finished_utc": "2026-12-03T12:07:39Z",
+    "exit": 0
+  },
+  "gs_install": {
+    "queued_utc": "2026-12-03T12:06:06Z",
+    "finished_utc": "2026-12-03T12:22:06Z",
+    "exit": 20
+  },
+  "gs_native_pinned": {
+    "queued_utc": "2026-12-03T12:22:02Z",
+    "finished_utc": "2026-12-03T12:45:53Z",
+    "exit": 0
+  },
+  "gs_pinned": {
+    "queued_utc": "2026-12-03T12:22:02Z",
+    "finished_utc": "2026-12-03T12:44:13Z",
+    "exit": 0
+  },
+  "gs_rebuild_accept": {
+    "queued_utc": "2026-12-03T12:22:02Z",
+    "finished_utc": "2026-12-03T13:00:02Z",
+    "exit": 0
+  },
+  "gs_scene": {
+    "queued_utc": "2026-12-03T12:01:10Z",
+    "finished_utc": "2026-12-03T12:59:47Z",
+    "exit": 0
+  },
+  "gs_source": {
+    "queued_utc": "2026-12-03T12:01:10Z",
+    "finished_utc": "2026-12-03T12:01:51Z",
+    "exit": 0
+  },
+  "handoff_inputs": {
+    "queued_utc": "2026-12-03T12:53:24Z",
+    "finished_utc": "2026-12-03T12:59:49Z",
+    "exit": 0
+  },
+  "metric_weights": {
+    "queued_utc": "2026-12-03T12:01:10Z",
+    "finished_utc": "2026-12-03T12:04:30Z",
+    "exit": 0
+  },
+  "private_mesa": {
+    "queued_utc": "2026-12-03T12:01:10Z",
+    "finished_utc": "2026-12-03T12:01:18Z",
+    "exit": 0
+  },
+  "python_env": {
+    "queued_utc": "2026-12-03T12:01:10Z",
+    "finished_utc": "2026-12-03T12:22:02Z",
+    "exit": 143
+  },
+  "python_pinned": {
+    "queued_utc": "2026-12-03T12:22:02Z",
+    "finished_utc": "2026-12-03T12:22:11Z",
+    "exit": 0
+  },
+  "torch_fetch": {
+    "queued_utc": "2026-12-03T12:06:06Z",
+    "finished_utc": "2026-12-03T12:42:36Z",
+    "exit": 0
+  },
+  "torch_install": {
+    "queued_utc": "2026-12-03T12:06:06Z",
+    "finished_utc": "2026-12-03T12:22:02Z",
+    "exit": 20
+  },
+  "torch_mirror": {
+    "queued_utc": "2026-12-03T12:18:01Z",
+    "finished_utc": "2026-12-03T12:18:35Z",
+    "exit": 0
+  },
+  "torch_pinned": {
+    "queued_utc": "2026-12-03T12:22:02Z",
+    "finished_utc": "2026-12-03T12:44:08Z",
+    "exit": 0
+  },
+  "wheel_manifest": {
+    "queued_utc": "2026-12-03T12:06:06Z",
+    "finished_utc": "2026-12-03T12:07:31Z",
+    "exit": 0
+  }
+}

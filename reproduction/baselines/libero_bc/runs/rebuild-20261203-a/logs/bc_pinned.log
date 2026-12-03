@@ -1,0 +1,186 @@
+Looking in links: ${RUN}/cache/bc-wheels, ${RUN}/cache/torch-wheels
+Processing ./cache/bc-wheels/setuptools-68.2.2-py3-none-any.whl
+Processing ./cache/bc-wheels/wheel-0.45.1-py3-none-any.whl
+Installing collected packages: wheel, setuptools
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 65.5.0
+    Uninstalling setuptools-65.5.0:
+      Successfully uninstalled setuptools-65.5.0
+Successfully installed setuptools-68.2.2 wheel-0.45.1
+Looking in links: ${RUN}/cache/bc-wheels, ${RUN}/cache/torch-wheels
+Requirement already satisfied: torch==2.7.1+cu128 in ./envs/libero_bc/lib/python3.10/site-packages (2.7.1+cu128)
+Requirement already satisfied: torchvision==0.22.1+cu128 in ./envs/libero_bc/lib/python3.10/site-packages (0.22.1+cu128)
+Requirement already satisfied: pillow==9.5.0 in ./envs/libero_bc/lib/python3.10/site-packages (9.5.0)
+Processing ./cache/bc-wheels/mujoco-2.3.7-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Processing ./cache/bc-wheels/h5py-3.8.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Processing ./cache/bc-wheels/scipy-1.10.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Processing ./cache/bc-wheels/numba-0.56.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/bc-wheels/llvmlite-0.39.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Processing ./cache/bc-wheels/huggingface_hub-0.17.3-py3-none-any.whl
+Processing ./cache/bc-wheels/PyOpenGL-3.1.7-py3-none-any.whl
+Processing ./cache/bc-wheels/protobuf-3.20.3-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl
+Processing ./cache/bc-wheels/hydra_core-1.2.0-py3-none-any.whl
+Processing ./cache/bc-wheels/numpy-1.22.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Processing ./cache/bc-wheels/wandb-0.13.1-py2.py3-none-any.whl
+Processing ./cache/bc-wheels/easydict-1.9.tar.gz
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Processing ./cache/bc-wheels/transformers-4.21.1-py3-none-any.whl
+Processing ./cache/bc-wheels/opencv_python-4.6.0.66-cp36-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Processing ./cache/bc-wheels/robomimic-0.2.0.tar.gz
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Processing ./cache/bc-wheels/einops-0.4.1-py3-none-any.whl
+Processing ./cache/bc-wheels/thop-0.1.1.post2209072238-py3-none-any.whl
+Processing ./cache/bc-wheels/robosuite-1.4.0-py3-none-any.whl
+Processing ./cache/bc-wheels/bddl-1.0.1.tar.gz
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Processing ./cache/bc-wheels/future-0.18.2.tar.gz
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Processing ./cache/bc-wheels/matplotlib-3.5.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Processing ./cache/bc-wheels/cloudpickle-2.1.0-py3-none-any.whl
+Processing ./cache/bc-wheels/gym-0.25.2.tar.gz
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: nvidia-cublas-cu12==12.8.3.14 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (12.8.3.14)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.55 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (12.8.55)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.57 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (12.8.57)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.0.11 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (1.13.0.11)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.6.3 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (0.6.3)
+Requirement already satisfied: triton==3.3.1 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (3.3.1)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.55 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (10.3.9.55)
+Requirement already satisfied: fsspec in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (2026.9.0)
+Requirement already satisfied: sympy>=1.13.3 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (1.14.0)
+Requirement already satisfied: networkx in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (3.4.2)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.7.53 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (12.5.7.53)
+Requirement already satisfied: nvidia-cudnn-cu12==9.7.1.26 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (9.7.1.26)
+Requirement already satisfied: jinja2 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (3.1.6)
+Requirement already satisfied: nvidia-nccl-cu12==2.26.2 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (2.26.2)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.57 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (12.8.57)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.41 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (11.3.3.41)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.61 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (12.8.61)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.61 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (12.8.61)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.2.55 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (11.7.2.55)
+Requirement already satisfied: typing-extensions>=4.10.0 in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (4.16.0)
+Requirement already satisfied: filelock in ./envs/libero_bc/lib/python3.10/site-packages (from torch==2.7.1+cu128) (4.1.0)
+Processing ./cache/bc-wheels/glfw-2.11.0-py2.py3-none-manylinux_2_28_x86_64.whl
+Processing ./cache/bc-wheels/absl_py-2.5.1-py3-none-any.whl
+Requirement already satisfied: setuptools in ./envs/libero_bc/lib/python3.10/site-packages (from numba==0.56.4) (68.2.2)
+Processing ./cache/bc-wheels/requests-2.34.2-py3-none-any.whl
+Processing ./cache/bc-wheels/pyyaml-6.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing ./cache/bc-wheels/packaging-26.4-py3-none-any.whl
+Processing ./cache/bc-wheels/tqdm-4.70.1-py3-none-any.whl
+Processing ./cache/bc-wheels/antlr4-python3-runtime-4.9.3.tar.gz
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Processing ./cache/bc-wheels/omegaconf-2.4.0-py3-none-any.whl
+Processing ./cache/bc-wheels/setproctitle-1.3.8-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+Processing ./cache/bc-wheels/six-1.17.0-py2.py3-none-any.whl
+Processing ./cache/bc-wheels/docker_pycreds-0.4.0-py2.py3-none-any.whl
+Processing ./cache/bc-wheels/psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl
+Processing ./cache/bc-wheels/click-8.5.1-py3-none-any.whl
+Processing ./cache/bc-wheels/gitpython-3.2.1-py3-none-any.whl
+Processing ./cache/bc-wheels/pathtools-0.1.2.tar.gz
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Processing ./cache/bc-wheels/shortuuid-1.0.13-py3-none-any.whl
+Processing ./cache/bc-wheels/sentry_sdk-3.0.2-py3-none-any.whl
+Processing ./cache/bc-wheels/promise-2.3.tar.gz
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Processing ./cache/bc-wheels/regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing ./cache/bc-wheels/tokenizers-0.12.1-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl
+Processing ./cache/bc-wheels/termcolor-3.3.0-py3-none-any.whl
+Processing ./cache/bc-wheels/tensorboard-2.20.0-py3-none-any.whl
+Processing ./cache/bc-wheels/tensorboardx-2.6.5-py3-none-any.whl
+Processing ./cache/bc-wheels/imageio-2.38.0-py3-none-any.whl
+Processing ./cache/bc-wheels/imageio_ffmpeg-0.8.2-py3-none-manylinux_2_28_x86_64.whl
+Processing ./cache/bc-wheels/egl_probe-1.0.2.tar.gz
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Processing ./cache/bc-wheels/pytest-9.2.0-py3-none-any.whl
+Processing ./cache/bc-wheels/jupytext-1.19.7-py3-none-any.whl
+Processing ./cache/bc-wheels/cycler-0.12.1-py3-none-any.whl
+Processing ./cache/bc-wheels/python_dateutil-3.0.0-py2.py3-none-any.whl
+Processing ./cache/bc-wheels/kiwisolver-1.5.1-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl
+Processing ./cache/bc-wheels/fonttools-4.65.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/bc-wheels/pyparsing-3.3.3-py3-none-any.whl
+Processing ./cache/bc-wheels/gym_notices-0.1.0-py3-none-any.whl
+Processing ./cache/bc-wheels/gitdb-4.0.12-py3-none-any.whl
+Processing ./cache/bc-wheels/tzdata-2026.6-py2.py3-none-any.whl
+Processing ./cache/bc-wheels/idna-3.20-py3-none-any.whl
+Processing ./cache/bc-wheels/urllib3-2.8.0-py3-none-any.whl
+Processing ./cache/bc-wheels/charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+Processing ./cache/bc-wheels/certifi-2026.11.20-py3-none-any.whl
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./envs/libero_bc/lib/python3.10/site-packages (from sympy>=1.13.3->torch==2.7.1+cu128) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./envs/libero_bc/lib/python3.10/site-packages (from jinja2->torch==2.7.1+cu128) (3.0.4)
+Processing ./cache/bc-wheels/mdit_py_plugins-0.7.0-py3-none-any.whl
+Processing ./cache/bc-wheels/nbformat-5.11.1-py3-none-any.whl
+Processing ./cache/bc-wheels/markdown_it_py-4.3.0-py3-none-any.whl
+Processing ./cache/bc-wheels/tomli-2.5.0-py3-none-any.whl
+Processing ./cache/bc-wheels/pygments-2.21.0-py3-none-any.whl
+Processing ./cache/bc-wheels/pluggy-1.7.0-py3-none-any.whl
+Processing ./cache/bc-wheels/exceptiongroup-1.3.2-py3-none-any.whl
+Processing ./cache/bc-wheels/iniconfig-2.3.1-py3-none-any.whl
+Processing ./cache/bc-wheels/markdown-3.10.3-py3-none-any.whl
+Processing ./cache/bc-wheels/grpcio-1.86.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Processing ./cache/bc-wheels/werkzeug-3.1.9-py3-none-any.whl
+Processing ./cache/bc-wheels/tensorboard_data_server-0.7.2-py3-none-manylinux_2_31_x86_64.whl
+Processing ./cache/bc-wheels/smmap-5.0.3-py3-none-any.whl
+Processing ./cache/bc-wheels/mdurl-0.1.2-py3-none-any.whl
+Processing ./cache/bc-wheels/jsonschema-4.26.0-py3-none-any.whl
+Processing ./cache/bc-wheels/jupyter_core-5.9.1-py3-none-any.whl
+Processing ./cache/bc-wheels/traitlets-5.16.1-py3-none-any.whl
+Processing ./cache/bc-wheels/fastjsonschema-2.22.3-py3-none-any.whl
+Processing ./cache/bc-wheels/jsonschema_specifications-2025.9.1-py3-none-any.whl
+Processing ./cache/bc-wheels/referencing-0.37.0-py3-none-any.whl
+Processing ./cache/bc-wheels/rpds_py-0.30.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Processing ./cache/bc-wheels/attrs-26.1.0-py3-none-any.whl
+Processing ./cache/bc-wheels/platformdirs-4.12.4-py3-none-any.whl
+Building wheels for collected packages: easydict, robomimic, bddl, future, gym, antlr4-python3-runtime, egl_probe, promise, pathtools
+  Building wheel for easydict (setup.py): started
+  Building wheel for easydict (setup.py): finished with status 'done'
+  Created wheel for easydict: filename=easydict-1.9-py3-none-any.whl size=6345 sha256=fdca4a8827156b6c9a74d874b30829455eeba2c3235de35554b7b2a63f78bfa6
+  Stored in directory: ${RUN}/cache/install-bc/wheels/97/39/d5/49b0d6a789a013a00d4bc8eb5a9cb74c3a601650e0f743144d
+  Building wheel for robomimic (setup.py): started
+  Building wheel for robomimic (setup.py): finished with status 'done'
+  Created wheel for robomimic: filename=robomimic-0.2.0-py3-none-any.whl size=223234 sha256=9da4189857dadc26298ed59fdbf5b973c80120e0115fd92f8f804a60d8f0e01a
+  Stored in directory: ${RUN}/cache/install-bc/wheels/cd/f4/82/f0b9f5a8e501cb7faa33779433df3b45232aa5cfcc5fe51af2
+  Building wheel for bddl (setup.py): started
+  Building wheel for bddl (setup.py): finished with status 'done'
+  Created wheel for bddl: filename=bddl-1.0.1-py3-none-any.whl size=212350 sha256=8cc5917b11a9ea8894df95c2a4b028c074b837e95afbfb5f72426c3b751da0bf
+  Stored in directory: ${RUN}/cache/install-bc/wheels/c3/77/83/4cf0389c74a448964d97e548696d0140054b755d1e6818d120
+  Building wheel for future (setup.py): started
+  Building wheel for future (setup.py): finished with status 'done'
+  Created wheel for future: filename=future-0.18.2-py3-none-any.whl size=491058 sha256=45aa6f194b633b74e1319b0b0d84473e4e144666a286174abd9a45bb2761ca95
+  Stored in directory: ${RUN}/cache/install-bc/wheels/1a/9d/11/cfcb5ec8ed74b9d8912e58d21665297642df268885eaa5b663
+  Building wheel for gym (pyproject.toml): started
+  Building wheel for gym (pyproject.toml): finished with status 'done'
+  Created wheel for gym: filename=gym-0.25.2-py3-none-any.whl size=852291 sha256=530ffc9148023d27d5b047de6cb3a3991107fe81063372c539fd77bfd0fe4a13
+  Stored in directory: ${RUN}/cache/install-bc/wheels/3b/c7/45/97842fbfe8b9a0d01f16d5d6b11f760aa52ad72b2fe25d86b6
+  Building wheel for antlr4-python3-runtime (setup.py): started
+  Building wheel for antlr4-python3-runtime (setup.py): finished with status 'done'
+  Created wheel for antlr4-python3-runtime: filename=antlr4_python3_runtime-4.9.3-py3-none-any.whl size=144555 sha256=c979525ff514df864421e3a4cb842a318194644acc7afce4ca01370eb25f1fe9
+  Stored in directory: ${RUN}/cache/install-bc/wheels/17/f3/69/2b80165641d5b5b9df5faca6446ff942be0fcc28309df13a3d
+  Building wheel for egl_probe (setup.py): started
+  Building wheel for egl_probe (setup.py): finished with status 'done'
+  Created wheel for egl_probe: filename=egl_probe-1.0.2-cp310-cp310-linux_x86_64.whl size=478665 sha256=f1fa8fd3c80f2ade19bb6271a0f9b95e849deadf20150a90422710b6297e473c
+  Stored in directory: ${RUN}/cache/install-bc/wheels/f3/12/c4/8b5a16a32746a9e20948f7dfb995965a86f5a35dacaa0c8e96
+  Building wheel for promise (setup.py): started
+  Building wheel for promise (setup.py): finished with status 'done'
+  Created wheel for promise: filename=promise-2.3-py3-none-any.whl size=21484 sha256=eb16919e4a961b8b7acc66c30e951a8033e497463720d75a11b8802df0e7234a
+  Stored in directory: ${RUN}/cache/install-bc/wheels/be/a6/3b/cf339cf802fb3a36417c0bb10ac059bc3fb8cebe4a104b74a9
+  Building wheel for pathtools (setup.py): started
+  Building wheel for pathtools (setup.py): finished with status 'done'
+  Created wheel for pathtools: filename=pathtools-0.1.2-py3-none-any.whl size=8792 sha256=11a4e7117c203d9a1ed78eee5fb123f58d24c1dde3f0d8cc802005caac10675d
+  Stored in directory: ${RUN}/cache/install-bc/wheels/a2/cf/ed/f01acabf78b78d5e3b1602dd5bce513e526f801e551bba40e3
+Successfully built easydict robomimic bddl future gym antlr4-python3-runtime egl_probe promise pathtools
+Installing collected packages: tokenizers, PyOpenGL, pathtools, gym-notices, glfw, einops, egl_probe, easydict, antlr4-python3-runtime, werkzeug, urllib3, tzdata, traitlets, tqdm, tomli, termcolor, tensorboard-data-server, smmap, six, shortuuid, setproctitle, rpds-py, regex, pyyaml, pyparsing, pygments, psutil, protobuf, pluggy, platformdirs, packaging, numpy, mdurl, markdown, llvmlite, kiwisolver, iniconfig, imageio-ffmpeg, idna, grpcio, future, fonttools, fastjsonschema, exceptiongroup, cycler, cloudpickle, Click, charset_normalizer, certifi, attrs, absl-py, tensorboardX, tensorboard, sentry-sdk, scipy, requests, referencing, python-dateutil, pytest, promise, opencv-python, omegaconf, numba, mujoco, markdown-it-py, jupyter-core, imageio, h5py, gym, gitdb, docker-pycreds, robosuite, mdit-py-plugins, matplotlib, jsonschema-specifications, hydra-core, huggingface-hub, GitPython, wandb, transformers, thop, jsonschema, robomimic, nbformat, jupytext, bddl
+  Attempting uninstall: numpy
+    Found existing installation: numpy 1.23.5
+    Uninstalling numpy-1.23.5:
+      Successfully uninstalled numpy-1.23.5
+Successfully installed Click-8.5.1 GitPython-3.2.1 PyOpenGL-3.1.7 absl-py-2.5.1 antlr4-python3-runtime-4.9.3 attrs-26.1.0 bddl-1.0.1 certifi-2026.11.20 charset_normalizer-3.5.3 cloudpickle-2.1.0 cycler-0.12.1 docker-pycreds-0.4.0 easydict-1.9 egl_probe-1.0.2 einops-0.4.1 exceptiongroup-1.3.2 fastjsonschema-2.22.3 fonttools-4.65.0 future-0.18.2 gitdb-4.0.12 glfw-2.11.0 grpcio-1.86.0 gym-0.25.2 gym-notices-0.1.0 h5py-3.8.0 huggingface-hub-0.17.3 hydra-core-1.2.0 idna-3.20 imageio-2.38.0 imageio-ffmpeg-0.8.2 iniconfig-2.3.1 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 jupyter-core-5.9.1 jupytext-1.19.7 kiwisolver-1.5.1 llvmlite-0.39.1 markdown-3.10.3 markdown-it-py-4.3.0 matplotlib-3.5.3 mdit-py-plugins-0.7.0 mdurl-0.1.2 mujoco-2.3.7 nbformat-5.11.1 numba-0.56.4 numpy-1.22.4 omegaconf-2.4.0 opencv-python-4.6.0.66 packaging-26.4 pathtools-0.1.2 platformdirs-4.12.4 pluggy-1.7.0 promise-2.3 protobuf-3.20.3 psutil-7.2.2 pygments-2.21.0 pyparsing-3.3.3 pytest-9.2.0 python-dateutil-3.0.0 pyyaml-6.0.4 referencing-0.37.0 regex-2026.9.29 requests-2.34.2 robomimic-0.2.0 robosuite-1.4.0 rpds-py-0.30.0 scipy-1.10.1 sentry-sdk-3.0.2 setproctitle-1.3.8 shortuuid-1.0.13 six-1.17.0 smmap-5.0.3 tensorboard-2.20.0 tensorboard-data-server-0.7.2 tensorboardX-2.6.5 termcolor-3.3.0 thop-0.1.1.post2209072238 tokenizers-0.12.1 tomli-2.5.0 tqdm-4.70.1 traitlets-5.16.1 transformers-4.21.1 tzdata-2026.6 urllib3-2.8.0 wandb-0.13.1 werkzeug-3.1.9
+No broken requirements found.

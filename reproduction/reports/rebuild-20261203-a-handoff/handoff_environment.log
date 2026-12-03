@@ -1,0 +1,14 @@
+original_3dgs clean_tracked source=54c035f7834b564019656c3e3fcc3646292f727d
+submodules/diff-gaussian-rasterization 9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0
+submodules/simple-knn 86710c2d4b46680c02301765dd79e465819c8f19
+submodules/fused-ssim 1272e21a282342e89537159e4bad508b19b34157
+4, NVIDIA GeForce RTX 5090, 0 MiB, 32110 MiB
+gs live packages 37
+gs native imports passed 2.7.1+cu128 0.22.1+cu128 12.8 NVIDIA GeForce RTX 5090 sum 36
+gs verification_exit=0
+libero_bc clean_tracked source=8f1084e3132a39270c3a13ebe37270a43ece2a01
+5, NVIDIA GeForce RTX 5090, 0 MiB, 32110 MiB
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+AssertionError: (115, 115)
+bc verification_exit=1

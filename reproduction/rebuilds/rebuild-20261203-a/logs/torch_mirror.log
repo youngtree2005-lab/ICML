@@ -1,0 +1,3 @@
+range deferred to primary downloader timeout
+mirror bytes in complete ranges 855638016
+The primary downloader verifies the assembled wheel against the official SHA-256.
