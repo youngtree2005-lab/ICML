@@ -1,0 +1,14 @@
+{
+  "steps_in_log": 100,
+  "examples": 3200,
+  "optimizer_step_counts_verified": true,
+  "native_cpu_strict_checkpoint_load": true,
+  "finite_trainable_parameters": 5383307,
+  "checkpoint_sha256": "a66682337a94c74de137fe09063f569102a97d1dee7a85e991408b68ee11603d",
+  "trainable_weights_sha256": "ced8134af8d1472da7c615e39820d8b2e08d04aab536ee34e2fa3d3c5583fb3f",
+  "median_update_wall_seconds": 0.1153327003121376,
+  "post_training_success_rate": null,
+  "baseline": "libero_bc",
+  "device": "CPU",
+  "tracked_upstream_source_clean": true
+}

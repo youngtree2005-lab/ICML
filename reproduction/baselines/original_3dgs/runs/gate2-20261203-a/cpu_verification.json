@@ -1,0 +1,288 @@
+{
+  "pairs": 38,
+  "resolution": [
+    980,
+    545
+  ],
+  "max_abs_psnr_delta_db": 2.8263524960436825e-06,
+  "max_abs_ssim_delta": 5.831129154387771e-05,
+  "tolerance_psnr_db": 0.0001,
+  "tolerance_ssim": 0.0005,
+  "per_pair": [
+    {
+      "camera": "00001.jpg",
+      "psnr_float64": 24.198054811705873,
+      "ssim_float64": 0.875971231393485,
+      "absolute_psnr_delta_db": 2.362976744052503e-06,
+      "absolute_ssim_delta": 8.788175911988994e-06
+    },
+    {
+      "camera": "00009.jpg",
+      "psnr_float64": 23.791210039247026,
+      "ssim_float64": 0.8808861731745781,
+      "absolute_psnr_delta_db": 1.3531352038853584e-07,
+      "absolute_ssim_delta": 4.375054639460529e-06
+    },
+    {
+      "camera": "00017.jpg",
+      "psnr_float64": 25.767309027032685,
+      "ssim_float64": 0.9231890831715194,
+      "absolute_psnr_delta_db": 1.618100888833851e-07,
+      "absolute_ssim_delta": 4.311966267489531e-06
+    },
+    {
+      "camera": "00025.jpg",
+      "psnr_float64": 22.23737841693938,
+      "ssim_float64": 0.7837767033791541,
+      "absolute_psnr_delta_db": 6.571573010205611e-07,
+      "absolute_ssim_delta": 8.46097707762894e-06
+    },
+    {
+      "camera": "00033.jpg",
+      "psnr_float64": 23.824526690605815,
+      "ssim_float64": 0.8571489899503002,
+      "absolute_psnr_delta_db": 1.0498727007757225e-06,
+      "absolute_ssim_delta": 6.452287553804226e-06
+    },
+    {
+      "camera": "00041.jpg",
+      "psnr_float64": 25.013571183341227,
+      "ssim_float64": 0.8573422382919286,
+      "absolute_psnr_delta_db": 1.509529866439152e-06,
+      "absolute_ssim_delta": 5.3693206812921446e-06
+    },
+    {
+      "camera": "00049.jpg",
+      "psnr_float64": 22.673439385052895,
+      "ssim_float64": 0.8636498073678495,
+      "absolute_psnr_delta_db": 3.5917398832907566e-07,
+      "absolute_ssim_delta": 5.044545602683748e-06
+    },
+    {
+      "camera": "00057.jpg",
+      "psnr_float64": 22.26501476911839,
+      "ssim_float64": 0.8155284082929964,
+      "absolute_psnr_delta_db": 1.2068089105810031e-07,
+      "absolute_ssim_delta": 3.143544924699704e-06
+    },
+    {
+      "camera": "00065.jpg",
+      "psnr_float64": 23.213574372696648,
+      "ssim_float64": 0.8357077319571269,
+      "absolute_psnr_delta_db": 9.904625315471094e-07,
+      "absolute_ssim_delta": 6.965880702702876e-06
+    },
+    {
+      "camera": "00073.jpg",
+      "psnr_float64": 22.764587742635346,
+      "ssim_float64": 0.8743134404780787,
+      "absolute_psnr_delta_db": 1.5670570370218684e-06,
+      "absolute_ssim_delta": 5.15922284904935e-06
+    },
+    {
+      "camera": "00081.jpg",
+      "psnr_float64": 22.297644485223135,
+      "ssim_float64": 0.8578522097197513,
+      "absolute_psnr_delta_db": 1.0836245216694351e-06,
+      "absolute_ssim_delta": 1.8845883276052966e-05
+    },
+    {
+      "camera": "00089.jpg",
+      "psnr_float64": 19.508592237469408,
+      "ssim_float64": 0.7105252473869184,
+      "absolute_psnr_delta_db": 3.681214124640064e-07,
+      "absolute_ssim_delta": 3.072551713279026e-06
+    },
+    {
+      "camera": "00097.jpg",
+      "psnr_float64": 21.4063293060811,
+      "ssim_float64": 0.8796683158655905,
+      "absolute_psnr_delta_db": 1.1047871559810574e-06,
+      "absolute_ssim_delta": 5.4035405374630585e-06
+    },
+    {
+      "camera": "00105.jpg",
+      "psnr_float64": 23.732651902343886,
+      "ssim_float64": 0.8852862060914587,
+      "absolute_psnr_delta_db": 7.61840684759818e-07,
+      "absolute_ssim_delta": 7.575665896042416e-06
+    },
+    {
+      "camera": "00113.jpg",
+      "psnr_float64": 18.81520748084767,
+      "ssim_float64": 0.7053193811799512,
+      "absolute_psnr_delta_db": 9.542109253857234e-07,
+      "absolute_ssim_delta": 4.493770457747459e-06
+    },
+    {
+      "camera": "00121.jpg",
+      "psnr_float64": 20.27761861882739,
+      "ssim_float64": 0.7409090728958333,
+      "absolute_psnr_delta_db": 2.1062426469597995e-07,
+      "absolute_ssim_delta": 2.7683238199904814e-05
+    },
+    {
+      "camera": "00129.jpg",
+      "psnr_float64": 17.466732328370526,
+      "ssim_float64": 0.6560240127710962,
+      "absolute_psnr_delta_db": 1.6041245913811508e-06,
+      "absolute_ssim_delta": 5.569252524373347e-06
+    },
+    {
+      "camera": "00137.jpg",
+      "psnr_float64": 22.283372427189935,
+      "ssim_float64": 0.7646384250862961,
+      "absolute_psnr_delta_db": 4.518383853735486e-07,
+      "absolute_ssim_delta": 6.912972175587839e-06
+    },
+    {
+      "camera": "00145.jpg",
+      "psnr_float64": 19.827875039722397,
+      "ssim_float64": 0.6967328112668052,
+      "absolute_psnr_delta_db": 2.0049553377532447e-06,
+      "absolute_ssim_delta": 2.2061532114481253e-05
+    },
+    {
+      "camera": "00153.jpg",
+      "psnr_float64": 22.458310183898305,
+      "ssim_float64": 0.7733775297526544,
+      "absolute_psnr_delta_db": 1.0103143210926646e-06,
+      "absolute_ssim_delta": 3.0763971405667334e-05
+    },
+    {
+      "camera": "00161.jpg",
+      "psnr_float64": 18.847389858842902,
+      "ssim_float64": 0.7215442533630597,
+      "absolute_psnr_delta_db": 6.376514960493296e-07,
+      "absolute_ssim_delta": 2.8503404213231498e-05
+    },
+    {
+      "camera": "00169.jpg",
+      "psnr_float64": 21.74000104108559,
+      "ssim_float64": 0.8263928729500146,
+      "absolute_psnr_delta_db": 6.373812055926464e-07,
+      "absolute_ssim_delta": 2.224860531374606e-05
+    },
+    {
+      "camera": "00177.jpg",
+      "psnr_float64": 22.917637886404627,
+      "ssim_float64": 0.9184773429637664,
+      "absolute_psnr_delta_db": 2.7996305291821955e-06,
+      "absolute_ssim_delta": 8.179306436262301e-06
+    },
+    {
+      "camera": "00185.jpg",
+      "psnr_float64": 21.508261275714023,
+      "ssim_float64": 0.8307665441975699,
+      "absolute_psnr_delta_db": 1.3585633205082104e-06,
+      "absolute_ssim_delta": 5.140449036544759e-06
+    },
+    {
+      "camera": "00193.jpg",
+      "psnr_float64": 18.622888488202975,
+      "ssim_float64": 0.8069175044263563,
+      "absolute_psnr_delta_db": 7.686050196298311e-08,
+      "absolute_ssim_delta": 9.695256910635663e-07
+    },
+    {
+      "camera": "00201.jpg",
+      "psnr_float64": 22.917874877685342,
+      "ssim_float64": 0.8249227270062013,
+      "absolute_psnr_delta_db": 2.3195802825171086e-06,
+      "absolute_ssim_delta": 4.662615533335135e-06
+    },
+    {
+      "camera": "00209.jpg",
+      "psnr_float64": 21.797091265676357,
+      "ssim_float64": 0.8122352633658677,
+      "absolute_psnr_delta_db": 1.1720677832727233e-06,
+      "absolute_ssim_delta": 1.4577094346046593e-06
+    },
+    {
+      "camera": "00217.jpg",
+      "psnr_float64": 21.336710918714957,
+      "ssim_float64": 0.7949281516361975,
+      "absolute_psnr_delta_db": 9.42518667557124e-07,
+      "absolute_ssim_delta": 6.375025964899805e-07
+    },
+    {
+      "camera": "00225.jpg",
+      "psnr_float64": 18.929953786311714,
+      "ssim_float64": 0.7283423649542251,
+      "absolute_psnr_delta_db": 7.424968799796261e-07,
+      "absolute_ssim_delta": 5.1153428635153375e-06
+    },
+    {
+      "camera": "00233.jpg",
+      "psnr_float64": 27.16591019495845,
+      "ssim_float64": 0.8869851327151651,
+      "absolute_psnr_delta_db": 1.3814818871082934e-06,
+      "absolute_ssim_delta": 7.739046156918228e-06
+    },
+    {
+      "camera": "00241.jpg",
+      "psnr_float64": 23.98993081598227,
+      "ssim_float64": 0.8007783709010815,
+      "absolute_psnr_delta_db": 2.197933746117542e-06,
+      "absolute_ssim_delta": 1.789946940189413e-05
+    },
+    {
+      "camera": "00249.jpg",
+      "psnr_float64": 26.237521206240277,
+      "ssim_float64": 0.887490514230761,
+      "absolute_psnr_delta_db": 2.8263524960436825e-06,
+      "absolute_ssim_delta": 3.9335775342541623e-05
+    },
+    {
+      "camera": "00257.jpg",
+      "psnr_float64": 24.14594813674934,
+      "ssim_float64": 0.8558222549629368,
+      "absolute_psnr_delta_db": 2.7328484009103704e-07,
+      "absolute_ssim_delta": 2.397125242570297e-05
+    },
+    {
+      "camera": "00265.jpg",
+      "psnr_float64": 14.651042635931407,
+      "ssim_float64": 0.558613289403416,
+      "absolute_psnr_delta_db": 3.023010144431737e-07,
+      "absolute_ssim_delta": 2.1944517863969892e-06
+    },
+    {
+      "camera": "00273.jpg",
+      "psnr_float64": 20.341031413591928,
+      "ssim_float64": 0.794775995697263,
+      "absolute_psnr_delta_db": 2.5219549470989477e-06,
+      "absolute_ssim_delta": 1.1470828768511687e-05
+    },
+    {
+      "camera": "00281.jpg",
+      "psnr_float64": 17.11286391691701,
+      "ssim_float64": 0.7794450341979581,
+      "absolute_psnr_delta_db": 1.531081036176829e-06,
+      "absolute_ssim_delta": 5.831129154387771e-05
+    },
+    {
+      "camera": "00289.jpg",
+      "psnr_float64": 20.801972977766003,
+      "ssim_float64": 0.8120175843622048,
+      "absolute_psnr_delta_db": 2.2724781381100456e-06,
+      "absolute_ssim_delta": 1.3465498129860975e-06
+    },
+    {
+      "camera": "00297.jpg",
+      "psnr_float64": 21.018302194853867,
+      "ssim_float64": 0.8118407002796707,
+      "absolute_psnr_delta_db": 7.226266021120864e-07,
+      "absolute_ssim_delta": 1.4556277793897898e-05
+    }
+  ],
+  "metrics_means_checked": [
+    "SSIM",
+    "PSNR",
+    "LPIPS"
+  ],
+  "lpips_validation": "Official per-view VGG outputs and their arithmetic mean.",
+  "baseline": "original_3dgs",
+  "device": "CPU",
+  "tracked_upstream_source_clean": true
+}

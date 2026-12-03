@@ -1,0 +1,399 @@
+Looking for config file in ${RUN}/baselines/original_3dgs/attempt-1/model/cfg_args
+Config file found: ${RUN}/baselines/original_3dgs/attempt-1/model/cfg_args
+Rendering ${RUN}/baselines/original_3dgs/attempt-1/model
+Loading trained model at iteration 30000 [03/12 21:23:22]
+------------LLFF HOLD------------- [03/12 21:23:23]
+
+Reading camera 1/301
+Reading camera 2/301
+Reading camera 3/301
+Reading camera 4/301
+Reading camera 5/301
+Reading camera 6/301
+Reading camera 7/301
+Reading camera 8/301
+Reading camera 9/301
+Reading camera 10/301
+Reading camera 11/301
+Reading camera 12/301
+Reading camera 13/301
+Reading camera 14/301
+Reading camera 15/301
+Reading camera 16/301
+Reading camera 17/301
+Reading camera 18/301
+Reading camera 19/301
+Reading camera 20/301
+Reading camera 21/301
+Reading camera 22/301
+Reading camera 23/301
+Reading camera 24/301
+Reading camera 25/301
+Reading camera 26/301
+Reading camera 27/301
+Reading camera 28/301
+Reading camera 29/301
+Reading camera 30/301
+Reading camera 31/301
+Reading camera 32/301
+Reading camera 33/301
+Reading camera 34/301
+Reading camera 35/301
+Reading camera 36/301
+Reading camera 37/301
+Reading camera 38/301
+Reading camera 39/301
+Reading camera 40/301
+Reading camera 41/301
+Reading camera 42/301
+Reading camera 43/301
+Reading camera 44/301
+Reading camera 45/301
+Reading camera 46/301
+Reading camera 47/301
+Reading camera 48/301
+Reading camera 49/301
+Reading camera 50/301
+Reading camera 51/301
+Reading camera 52/301
+Reading camera 53/301
+Reading camera 54/301
+Reading camera 55/301
+Reading camera 56/301
+Reading camera 57/301
+Reading camera 58/301
+Reading camera 59/301
+Reading camera 60/301
+Reading camera 61/301
+Reading camera 62/301
+Reading camera 63/301
+Reading camera 64/301
+Reading camera 65/301
+Reading camera 66/301
+Reading camera 67/301
+Reading camera 68/301
+Reading camera 69/301
+Reading camera 70/301
+Reading camera 71/301
+Reading camera 72/301
+Reading camera 73/301
+Reading camera 74/301
+Reading camera 75/301
+Reading camera 76/301
+Reading camera 77/301
+Reading camera 78/301
+Reading camera 79/301
+Reading camera 80/301
+Reading camera 81/301
+Reading camera 82/301
+Reading camera 83/301
+Reading camera 84/301
+Reading camera 85/301
+Reading camera 86/301
+Reading camera 87/301
+Reading camera 88/301
+Reading camera 89/301
+Reading camera 90/301
+Reading camera 91/301
+Reading camera 92/301
+Reading camera 93/301
+Reading camera 94/301
+Reading camera 95/301
+Reading camera 96/301
+Reading camera 97/301
+Reading camera 98/301
+Reading camera 99/301
+Reading camera 100/301
+Reading camera 101/301
+Reading camera 102/301
+Reading camera 103/301
+Reading camera 104/301
+Reading camera 105/301
+Reading camera 106/301
+Reading camera 107/301
+Reading camera 108/301
+Reading camera 109/301
+Reading camera 110/301
+Reading camera 111/301
+Reading camera 112/301
+Reading camera 113/301
+Reading camera 114/301
+Reading camera 115/301
+Reading camera 116/301
+Reading camera 117/301
+Reading camera 118/301
+Reading camera 119/301
+Reading camera 120/301
+Reading camera 121/301
+Reading camera 122/301
+Reading camera 123/301
+Reading camera 124/301
+Reading camera 125/301
+Reading camera 126/301
+Reading camera 127/301
+Reading camera 128/301
+Reading camera 129/301
+Reading camera 130/301
+Reading camera 131/301
+Reading camera 132/301
+Reading camera 133/301
+Reading camera 134/301
+Reading camera 135/301
+Reading camera 136/301
+Reading camera 137/301
+Reading camera 138/301
+Reading camera 139/301
+Reading camera 140/301
+Reading camera 141/301
+Reading camera 142/301
+Reading camera 143/301
+Reading camera 144/301
+Reading camera 145/301
+Reading camera 146/301
+Reading camera 147/301
+Reading camera 148/301
+Reading camera 149/301
+Reading camera 150/301
+Reading camera 151/301
+Reading camera 152/301
+Reading camera 153/301
+Reading camera 154/301
+Reading camera 155/301
+Reading camera 156/301
+Reading camera 157/301
+Reading camera 158/301
+Reading camera 159/301
+Reading camera 160/301
+Reading camera 161/301
+Reading camera 162/301
+Reading camera 163/301
+Reading camera 164/301
+Reading camera 165/301
+Reading camera 166/301
+Reading camera 167/301
+Reading camera 168/301
+Reading camera 169/301
+Reading camera 170/301
+Reading camera 171/301
+Reading camera 172/301
+Reading camera 173/301
+Reading camera 174/301
+Reading camera 175/301
+Reading camera 176/301
+Reading camera 177/301
+Reading camera 178/301
+Reading camera 179/301
+Reading camera 180/301
+Reading camera 181/301
+Reading camera 182/301
+Reading camera 183/301
+Reading camera 184/301
+Reading camera 185/301
+Reading camera 186/301
+Reading camera 187/301
+Reading camera 188/301
+Reading camera 189/301
+Reading camera 190/301
+Reading camera 191/301
+Reading camera 192/301
+Reading camera 193/301
+Reading camera 194/301
+Reading camera 195/301
+Reading camera 196/301
+Reading camera 197/301
+Reading camera 198/301
+Reading camera 199/301
+Reading camera 200/301
+Reading camera 201/301
+Reading camera 202/301
+Reading camera 203/301
+Reading camera 204/301
+Reading camera 205/301
+Reading camera 206/301
+Reading camera 207/301
+Reading camera 208/301
+Reading camera 209/301
+Reading camera 210/301
+Reading camera 211/301
+Reading camera 212/301
+Reading camera 213/301
+Reading camera 214/301
+Reading camera 215/301
+Reading camera 216/301
+Reading camera 217/301
+Reading camera 218/301
+Reading camera 219/301
+Reading camera 220/301
+Reading camera 221/301
+Reading camera 222/301
+Reading camera 223/301
+Reading camera 224/301
+Reading camera 225/301
+Reading camera 226/301
+Reading camera 227/301
+Reading camera 228/301
+Reading camera 229/301
+Reading camera 230/301
+Reading camera 231/301
+Reading camera 232/301
+Reading camera 233/301
+Reading camera 234/301
+Reading camera 235/301
+Reading camera 236/301
+Reading camera 237/301
+Reading camera 238/301
+Reading camera 239/301
+Reading camera 240/301
+Reading camera 241/301
+Reading camera 242/301
+Reading camera 243/301
+Reading camera 244/301
+Reading camera 245/301
+Reading camera 246/301
+Reading camera 247/301
+Reading camera 248/301
+Reading camera 249/301
+Reading camera 250/301
+Reading camera 251/301
+Reading camera 252/301
+Reading camera 253/301
+Reading camera 254/301
+Reading camera 255/301
+Reading camera 256/301
+Reading camera 257/301
+Reading camera 258/301
+Reading camera 259/301
+Reading camera 260/301
+Reading camera 261/301
+Reading camera 262/301
+Reading camera 263/301
+Reading camera 264/301
+Reading camera 265/301
+Reading camera 266/301
+Reading camera 267/301
+Reading camera 268/301
+Reading camera 269/301
+Reading camera 270/301
+Reading camera 271/301
+Reading camera 272/301
+Reading camera 273/301
+Reading camera 274/301
+Reading camera 275/301
+Reading camera 276/301
+Reading camera 277/301
+Reading camera 278/301
+Reading camera 279/301
+Reading camera 280/301
+Reading camera 281/301
+Reading camera 282/301
+Reading camera 283/301
+Reading camera 284/301
+Reading camera 285/301
+Reading camera 286/301
+Reading camera 287/301
+Reading camera 288/301
+Reading camera 289/301
+Reading camera 290/301
+Reading camera 291/301
+Reading camera 292/301
+Reading camera 293/301
+Reading camera 294/301
+Reading camera 295/301
+Reading camera 296/301
+Reading camera 297/301
+Reading camera 298/301
+Reading camera 299/301
+Reading camera 300/301
+Reading camera 301/301 [03/12 21:23:23]
+Loading Training Cameras [03/12 21:23:23]
+Loading Test Cameras [03/12 21:23:25]
+
+Rendering progress:   0%|          | 0/38 [00:00<?, ?it/s]
+Rendering progress:   3%|▎         | 1/38 [00:00<00:12,  2.96it/s]
+Rendering progress:   5%|▌         | 2/38 [00:00<00:10,  3.34it/s]
+Rendering progress:   8%|▊         | 3/38 [00:00<00:10,  3.42it/s]
+Rendering progress:  11%|█         | 4/38 [00:01<00:09,  3.52it/s]
+Rendering progress:  13%|█▎        | 5/38 [00:01<00:09,  3.57it/s]
+Rendering progress:  16%|█▌        | 6/38 [00:01<00:08,  3.59it/s]
+Rendering progress:  18%|█▊        | 7/38 [00:01<00:08,  3.59it/s]
+Rendering progress:  21%|██        | 8/38 [00:02<00:08,  3.60it/s]
+Rendering progress:  24%|██▎       | 9/38 [00:02<00:08,  3.59it/s]
+Rendering progress:  26%|██▋       | 10/38 [00:02<00:07,  3.54it/s]
+Rendering progress:  29%|██▉       | 11/38 [00:03<00:07,  3.50it/s]
+Rendering progress:  32%|███▏      | 12/38 [00:03<00:07,  3.48it/s]
+Rendering progress:  34%|███▍      | 13/38 [00:03<00:06,  3.57it/s]
+Rendering progress:  37%|███▋      | 14/38 [00:03<00:06,  3.57it/s]
+Rendering progress:  39%|███▉      | 15/38 [00:04<00:06,  3.63it/s]
+Rendering progress:  42%|████▏     | 16/38 [00:04<00:06,  3.66it/s]
+Rendering progress:  45%|████▍     | 17/38 [00:04<00:05,  3.62it/s]
+Rendering progress:  47%|████▋     | 18/38 [00:05<00:05,  3.63it/s]
+Rendering progress:  50%|█████     | 19/38 [00:05<00:05,  3.66it/s]
+Rendering progress:  53%|█████▎    | 20/38 [00:05<00:04,  3.72it/s]
+Rendering progress:  55%|█████▌    | 21/38 [00:05<00:04,  3.76it/s]
+Rendering progress:  58%|█████▊    | 22/38 [00:06<00:04,  3.73it/s]
+Rendering progress:  61%|██████    | 23/38 [00:06<00:04,  3.66it/s]
+Rendering progress:  63%|██████▎   | 24/38 [00:06<00:03,  3.57it/s]
+Rendering progress:  66%|██████▌   | 25/38 [00:06<00:03,  3.55it/s]
+Rendering progress:  68%|██████▊   | 26/38 [00:07<00:03,  3.52it/s]
+Rendering progress:  71%|███████   | 27/38 [00:07<00:03,  3.46it/s]
+Rendering progress:  74%|███████▎  | 28/38 [00:07<00:02,  3.45it/s]
+Rendering progress:  76%|███████▋  | 29/38 [00:08<00:02,  3.43it/s]
+Rendering progress:  79%|███████▉  | 30/38 [00:08<00:02,  3.33it/s]
+Rendering progress:  82%|████████▏ | 31/38 [00:08<00:02,  3.37it/s]
+Rendering progress:  84%|████████▍ | 32/38 [00:09<00:01,  3.47it/s]
+Rendering progress:  87%|████████▋ | 33/38 [00:09<00:01,  3.58it/s]
+Rendering progress:  89%|████████▉ | 34/38 [00:09<00:01,  3.52it/s]
+Rendering progress:  92%|█████████▏| 35/38 [00:09<00:00,  3.53it/s]
+Rendering progress:  95%|█████████▍| 36/38 [00:10<00:00,  3.63it/s]
+Rendering progress:  97%|█████████▋| 37/38 [00:10<00:00,  3.66it/s]
+Rendering progress: 100%|██████████| 38/38 [00:10<00:00,  3.73it/s]
+Rendering progress: 100%|██████████| 38/38 [00:10<00:00,  3.57it/s]
+
+Scene: ${RUN}/baselines/original_3dgs/attempt-1/model
+Method: ours_30000
+
+Metric evaluation progress:   0%|          | 0/38 [00:00<?, ?it/s]
+Metric evaluation progress:   3%|▎         | 1/38 [00:00<00:27,  1.35it/s]
+Metric evaluation progress:   5%|▌         | 2/38 [00:01<00:24,  1.49it/s]
+Metric evaluation progress:   8%|▊         | 3/38 [00:01<00:22,  1.53it/s]
+Metric evaluation progress:  11%|█         | 4/38 [00:02<00:21,  1.56it/s]
+Metric evaluation progress:  13%|█▎        | 5/38 [00:03<00:21,  1.57it/s]
+Metric evaluation progress:  16%|█▌        | 6/38 [00:03<00:20,  1.57it/s]
+Metric evaluation progress:  18%|█▊        | 7/38 [00:04<00:19,  1.58it/s]
+Metric evaluation progress:  21%|██        | 8/38 [00:05<00:18,  1.58it/s]
+Metric evaluation progress:  24%|██▎       | 9/38 [00:05<00:18,  1.59it/s]
+Metric evaluation progress:  26%|██▋       | 10/38 [00:06<00:17,  1.59it/s]
+Metric evaluation progress:  29%|██▉       | 11/38 [00:07<00:17,  1.58it/s]
+Metric evaluation progress:  32%|███▏      | 12/38 [00:07<00:16,  1.58it/s]
+Metric evaluation progress:  34%|███▍      | 13/38 [00:08<00:15,  1.58it/s]
+Metric evaluation progress:  37%|███▋      | 14/38 [00:08<00:15,  1.58it/s]
+Metric evaluation progress:  39%|███▉      | 15/38 [00:09<00:14,  1.58it/s]
+Metric evaluation progress:  42%|████▏     | 16/38 [00:10<00:13,  1.58it/s]
+Metric evaluation progress:  45%|████▍     | 17/38 [00:10<00:13,  1.59it/s]
+Metric evaluation progress:  47%|████▋     | 18/38 [00:11<00:12,  1.59it/s]
+Metric evaluation progress:  50%|█████     | 19/38 [00:12<00:11,  1.59it/s]
+Metric evaluation progress:  53%|█████▎    | 20/38 [00:12<00:11,  1.59it/s]
+Metric evaluation progress:  55%|█████▌    | 21/38 [00:13<00:10,  1.59it/s]
+Metric evaluation progress:  58%|█████▊    | 22/38 [00:13<00:10,  1.59it/s]
+Metric evaluation progress:  61%|██████    | 23/38 [00:14<00:09,  1.59it/s]
+Metric evaluation progress:  63%|██████▎   | 24/38 [00:15<00:08,  1.59it/s]
+Metric evaluation progress:  66%|██████▌   | 25/38 [00:15<00:08,  1.59it/s]
+Metric evaluation progress:  68%|██████▊   | 26/38 [00:16<00:07,  1.59it/s]
+Metric evaluation progress:  71%|███████   | 27/38 [00:17<00:06,  1.59it/s]
+Metric evaluation progress:  74%|███████▎  | 28/38 [00:17<00:06,  1.59it/s]
+Metric evaluation progress:  76%|███████▋  | 29/38 [00:18<00:05,  1.59it/s]
+Metric evaluation progress:  79%|███████▉  | 30/38 [00:19<00:05,  1.56it/s]
+Metric evaluation progress:  82%|████████▏ | 31/38 [00:19<00:04,  1.54it/s]
+Metric evaluation progress:  84%|████████▍ | 32/38 [00:20<00:03,  1.55it/s]
+Metric evaluation progress:  87%|████████▋ | 33/38 [00:20<00:03,  1.56it/s]
+Metric evaluation progress:  89%|████████▉ | 34/38 [00:21<00:02,  1.57it/s]
+Metric evaluation progress:  92%|█████████▏| 35/38 [00:22<00:01,  1.57it/s]
+Metric evaluation progress:  95%|█████████▍| 36/38 [00:22<00:01,  1.58it/s]
+Metric evaluation progress:  97%|█████████▋| 37/38 [00:23<00:00,  1.58it/s]
+Metric evaluation progress: 100%|██████████| 38/38 [00:24<00:00,  1.58it/s]
+Metric evaluation progress: 100%|██████████| 38/38 [00:24<00:00,  1.57it/s]
+  SSIM :    0.8076467
+  PSNR :   21.7869835
+  LPIPS:    0.2143042
+
+{"source_commit": "54c035f7834b564019656c3e3fcc3646292f727d", "physical_gpu": 4, "resolution": [980, 545], "iteration": 30000, "scene": "Tanks and Temples / Train", "test_views": 38, "registered_views": 301, "split_sha256": "be480fd9290c58fda36756b708f87b9c611e02f40b1706aae3356fc73524f48c", "metrics": {"SSIM": {"official_mean": 0.8076466917991638, "mean_from_views": 0.8076466243518027, "view_sd": 0.07695528718977086, "descriptive_view_se": 0.012483796051450596, "min": 0.5586110949516296, "max": 0.9231933951377869}, "PSNR": {"official_mean": 21.786983489990234, "mean_from_views": 21.786983289216693, "view_sd": 2.616835170941082, "descriptive_view_se": 0.4245067202950243, "min": 14.651042938232422, "max": 27.165908813476562}, "LPIPS": {"official_mean": 0.21430422365665436, "mean_from_views": 0.21430423228364243, "view_sd": 0.05723638347072814, "descriptive_view_se": 0.009284967467006806, "min": 0.12889207899570465, "max": 0.4060669541358948}}, "stages": [{"script": "render.py", "seconds": 15.312078228220344, "torch_peak_allocated_mib": 775.43896484375}, {"script": "metrics.py", "seconds": 25.315262973308563, "torch_peak_allocated_mib": 1299.26171875}], "local_training_steps": 0, "gt_matches_original_jpeg": true, "torch": "2.7.1+cu128", "scope": "Census of the 38 held-out cameras of one scene. Across-view spread is descriptive."}

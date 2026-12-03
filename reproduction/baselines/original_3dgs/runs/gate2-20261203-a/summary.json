@@ -1,0 +1,55 @@
+{
+  "source_commit": "54c035f7834b564019656c3e3fcc3646292f727d",
+  "physical_gpu": 4,
+  "resolution": [
+    980,
+    545
+  ],
+  "iteration": 30000,
+  "scene": "Tanks and Temples / Train",
+  "test_views": 38,
+  "registered_views": 301,
+  "split_sha256": "be480fd9290c58fda36756b708f87b9c611e02f40b1706aae3356fc73524f48c",
+  "metrics": {
+    "SSIM": {
+      "official_mean": 0.8076466917991638,
+      "mean_from_views": 0.8076466243518027,
+      "view_sd": 0.07695528718977086,
+      "descriptive_view_se": 0.012483796051450596,
+      "min": 0.5586110949516296,
+      "max": 0.9231933951377869
+    },
+    "PSNR": {
+      "official_mean": 21.786983489990234,
+      "mean_from_views": 21.786983289216693,
+      "view_sd": 2.616835170941082,
+      "descriptive_view_se": 0.4245067202950243,
+      "min": 14.651042938232422,
+      "max": 27.165908813476562
+    },
+    "LPIPS": {
+      "official_mean": 0.21430422365665436,
+      "mean_from_views": 0.21430423228364243,
+      "view_sd": 0.05723638347072814,
+      "descriptive_view_se": 0.009284967467006806,
+      "min": 0.12889207899570465,
+      "max": 0.4060669541358948
+    }
+  },
+  "stages": [
+    {
+      "script": "render.py",
+      "seconds": 15.312078228220344,
+      "torch_peak_allocated_mib": 775.43896484375
+    },
+    {
+      "script": "metrics.py",
+      "seconds": 25.315262973308563,
+      "torch_peak_allocated_mib": 1299.26171875
+    }
+  ],
+  "local_training_steps": 0,
+  "gt_matches_original_jpeg": true,
+  "torch": "2.7.1+cu128",
+  "scope": "Census of the 38 held-out cameras of one scene. Across-view spread is descriptive."
+}

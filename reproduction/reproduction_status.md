@@ -1,5 +1,9 @@
 # 服务器复现状态
 
+## Gate 2 已完成的两项实验
+
+3DGS 已完成 Train 的 38 视角原分辨率评估。LIBERO BC 已完成单任务 100 次优化器更新与 CPU 权重回载。训练后闭环成功率待测。[完整报告](reports/gate2-20261203-a.md)
+
 ## 2026-12-03 双基线重建验收
 
 物理 GPU 4 的 3DGS 单视角渲染和物理 GPU 5 的 LIBERO 真实演示前向与 Gate 1 精确匹配。两个独立环境分别核对 37 和 115 个已安装包。后续全场景评估与策略训练仍待单独批准。[重建报告](reports/rebuild-20261203-a.md) · [复核记录](reports/rebuild-20261203-a-handoff/README.md)

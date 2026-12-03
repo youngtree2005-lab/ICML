@@ -1,0 +1,13 @@
+{
+  "physical_gpu": 5,
+  "visible_device_count_requested": 1,
+  "utc_start": "2026-12-03T13:26:05.011906+00:00",
+  "utc_end": "2026-12-03T13:27:49.108431+00:00",
+  "elapsed_seconds": 104.09652688167989,
+  "cumulative_seconds": 104.09652688167989,
+  "exit": -15,
+  "reason": "process exited",
+  "disk_sampled_peak_bytes": 49152,
+  "device_sampled_peak_used_mib": 541,
+  "free_mib_before": 32110
+}

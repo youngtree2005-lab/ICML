@@ -1,0 +1,17 @@
+{"seconds": 0.14479470998048782, "device_used_mib": 0, "utilization_pct": 0, "directory_bytes": 53248}
+{"seconds": 1.3444091640412807, "device_used_mib": 0, "utilization_pct": 0, "directory_bytes": 57344}
+{"seconds": 2.512393858283758, "device_used_mib": 0, "utilization_pct": 0, "directory_bytes": 65536}
+{"seconds": 3.7023718766868114, "device_used_mib": 0, "utilization_pct": 0, "directory_bytes": 69632}
+{"seconds": 4.878665402531624, "device_used_mib": 1, "utilization_pct": 0, "directory_bytes": 69632}
+{"seconds": 6.127197850495577, "device_used_mib": 6153, "utilization_pct": 14, "directory_bytes": 94208}
+{"seconds": 7.2867150995880365, "device_used_mib": 6153, "utilization_pct": 77, "directory_bytes": 94208}
+{"seconds": 8.446132220327854, "device_used_mib": 6153, "utilization_pct": 63, "directory_bytes": 98304}
+{"seconds": 9.620353728532791, "device_used_mib": 6153, "utilization_pct": 66, "directory_bytes": 98304}
+{"seconds": 10.77932908013463, "device_used_mib": 6153, "utilization_pct": 63, "directory_bytes": 102400}
+{"seconds": 11.930232003331184, "device_used_mib": 6153, "utilization_pct": 66, "directory_bytes": 106496}
+{"seconds": 13.100160330533981, "device_used_mib": 6153, "utilization_pct": 69, "directory_bytes": 106496}
+{"seconds": 14.276799891144037, "device_used_mib": 6153, "utilization_pct": 79, "directory_bytes": 110592}
+{"seconds": 15.431078251451254, "device_used_mib": 6153, "utilization_pct": 65, "directory_bytes": 114688}
+{"seconds": 16.58806068636477, "device_used_mib": 6153, "utilization_pct": 67, "directory_bytes": 114688}
+{"seconds": 17.747995875775814, "device_used_mib": 6153, "utilization_pct": 0, "directory_bytes": 21766144}
+{"seconds": 18.900847803801298, "device_used_mib": 0, "utilization_pct": 0, "directory_bytes": 21766144}

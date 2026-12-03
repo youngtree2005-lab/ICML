@@ -1,0 +1,15 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python ${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/thop/profile.py:12: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if LooseVersion(torch.__version__) < LooseVersion("1.0.0"):
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+${ENVIRONMENT}/envs/libero_bc/lib/python3.10/site-packages/torch/functional.py:554: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4314.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+{"steps_in_log": 100, "examples": 3200, "optimizer_step_counts_verified": true, "native_cpu_strict_checkpoint_load": true, "finite_trainable_parameters": 5383307, "checkpoint_sha256": "a66682337a94c74de137fe09063f569102a97d1dee7a85e991408b68ee11603d", "trainable_weights_sha256": "ced8134af8d1472da7c615e39820d8b2e08d04aab536ee34e2fa3d3c5583fb3f", "median_update_wall_seconds": 0.1153327003121376, "post_training_success_rate": null, "baseline": "libero_bc", "device": "CPU", "tracked_upstream_source_clean": true}

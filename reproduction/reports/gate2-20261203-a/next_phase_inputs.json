@@ -1,0 +1,22 @@
+{
+  "registered_suite_files": 10,
+  "registered_suite_bytes": 6237050764,
+  "current_task_file_bytes": 508779600,
+  "remaining_suite_bytes_if_requested": 5728271164,
+  "verified_demos_in_current_task": 50,
+  "observation_keys_for_all_demos": [
+    "agentview_rgb",
+    "ee_ori",
+    "ee_pos",
+    "ee_states",
+    "eye_in_hand_rgb",
+    "gripper_states",
+    "joint_states"
+  ],
+  "simulator_states_available": true,
+  "initial_states_in_task": 50,
+  "upstream_default_eval_episodes": 20,
+  "rollout_horizon": 600,
+  "historical_random_policy_mean_episode_seconds": 91.82646088860929,
+  "single_task_full_update_minutes_estimated": 16.294571740413083
+}
